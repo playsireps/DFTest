@@ -1,10 +1,8 @@
-/* Service worker – CA1 Demi-fond – N'EPS numérique – Emilie BIDAULT, Romain CHAUVIRE et Quentin DELISLE
+/* Service worker – CA1 Demi-fond – N'EPS numérique – Emilie BIDAULT et Quentin DELISLE
    L'application fonctionne hors connexion. */
-const VERSION = "demi-fond-v802-alpha1";
-/* Préfixe propre à cette application : à l'activation, seuls les anciens caches portant ce préfixe sont supprimés.
-   Les caches d'une autre application publiée à la même adresse (même origine) sont laissés intacts. */
-const PREFIX = "demi-fond-";
+const VERSION = "demi-fond-test-1";
 const SHELL = [
+  "./fonts/atkinson-next.woff2",
   "./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/icon-180.png", "./lib/zxing-reader.js", "./lib/zxing_reader.wasm",
   /* Illustrations : WebP préchargées ; les JPEG de secours (iPad avant iOS 14) sont mis en cache au premier affichage */
   "./img/accueil-heros.webp",
@@ -56,14 +54,22 @@ const SHELL = [
   "./img/s-pause.webp",
   "./img/s-plaisir.webp",
   "./img/s-premiers.webp",
-  "./img/secu.webp"
+  "./img/secu.webp",
+  "./img/w-echauffement.webp",
+  "./img/seq-sequence.webp",
+  "./img/pres-appel.webp",
+  "./img/inap-role.webp",
+  "./img/bal-balise.webp",
+  "./img/ct-contrat.webp"
 ];
 
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  // cache: "reload" : chaque fichier est redemandé au serveur, jamais repris du cache HTTP du navigateur
+  // (sinon une image remplacée pourrait rester l'ancienne après la mise à jour). Option ignorée sans risque par les anciens navigateurs.
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", e => {
-  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.indexOf(PREFIX) === 0 && k !== VERSION && k !== VERSION + "-fonts").map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.indexOf("demi-fond-test-") === 0 && k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener("fetch", e => {
   const req = e.request;
@@ -90,5 +96,7 @@ self.addEventListener("fetch", e => {
       .catch(() => caches.match("./index.html")));
     return;
   }
-  e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(r => { const copy = r.clone(); caches.open(VERSION).then(c => c.put(req, copy)); return r; })));
+  // Illustrations absentes du cache (JPEG de secours) : redemandées au serveur pour ne pas garder une ancienne version
+  const fresh = url.pathname.indexOf("/img/") >= 0 ? new Request(req, { cache: "reload" }) : req;
+  e.respondWith(caches.match(req).then(hit => hit || fetch(fresh).then(r => { const copy = r.clone(); caches.open(VERSION).then(c => c.put(req, copy)); return r; })));
 });
