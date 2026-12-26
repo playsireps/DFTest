@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.8 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.9 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2162,21 +2162,21 @@ body.nt.hc .jx-top .btn.jx-o,body.nt.hc .jx-show .btn.jx-o{border-color:#fff!imp
 .jx-ts.etr .jy-e{padding-left:7px;padding-right:7px}.jx-ts.etr .jy-ek button{font-size:13.5px;letter-spacing:-.4px}.jx-ts.etr .jy-e1 b{font-size:16px}.jx-ts.etr .jy-e1,.jx-ts.etr .jy-pi{font-size:15px}
 .jy-ek{max-height:160px}.jy-co{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));grid-gap:7px;gap:7px}.jy-co button{display:block;margin:0;padding:5px 10px;text-align:center;font-size:17px}.jy-co span{display:block;font-size:15px}.jy-ra .jx-li{min-height:42px}
 .jx-bt .btn{white-space:nowrap}.jx-l3>.jy-v+.jy-sp+.jy-v{margin-right:6px}
-/* Une couleur par jeu : --g pleine (effort), --gd foncée (texte, écran à montrer), --gp pâle (récupération).
-   Échappé, griffé, rattrapé et les couleurs d'équipe gardent les mêmes teintes dans tous les jeux. */
-[data-jeu=frac]{--g:#1E5A14;--gd:#143F0D;--gp:#E3F1DA}[data-jeu=loups]{--g:#51318C;--gd:#37205F;--gp:#EBE4F7}[data-jeu=aventuriers]{--g:#0B5E78;--gd:#073F52;--gp:#DCEFF5}[data-jeu=kart]{--g:#98244A;--gd:#681733;--gp:#FAE3E8}
-.nt .jx-c{border-top:6px solid var(--g)}.nt:not(.hc) .jx-c h2,.nt[data-jeu]:not(.hc) .jx h1{color:var(--g)}.nt:not(.hc) .jx-c .btn.green,.nt:not(.hc) .jx-enc .btn.green,.nt[data-jeu]:not(.hc) .jx .btn.green{background:var(--g);border-color:var(--g);color:#fff}
-.nt:not(.hc) .jx-enc{background:var(--gp);color:var(--gd)}.nt[data-jeu]:not(.hc) .jx .jx-r{background:var(--gp);color:var(--gd)}
-.nt[data-jeu]:not(.hc) .jx [aria-pressed=true]:not(.vo){background:var(--g)!important;border-color:var(--g)!important;color:#fff!important}.nt[data-jeu]:not(.hc) .jx-o2[aria-pressed=true]{background:var(--g);border-color:var(--g)}
-.nt[data-jeu] .jx-top{background:var(--g)}.nt[data-jeu] .jx-show{background:var(--gd)}.nt[data-jeu]:not(.hc) .jx .jx-top h1{color:#fff}.nt[data-jeu] .btn.jx-go{color:var(--gd)}
+/* Une couleur par jeu, prise dans le logo : --g pleine (effort), --gd foncée, --gp pâle (récupération), --gv vive (filet).
+   Boutons, titres et sélections gardent le style général de l'application. */
+[data-jeu=frac]{--g:#256F16;--gd:#174A0D;--gp:#EAF6DC;--gv:#90D82D}[data-jeu=loups]{--g:#07346D;--gd:#052862;--gp:#E6EEF8;--gv:#F59A1B}[data-jeu=aventuriers]{--g:#0A62C4;--gd:#07468F;--gp:#E0F3FB;--gv:#63D3F6}[data-jeu=kart]{--g:#BC3A22;--gd:#86240F;--gp:#FDEAE5;--gv:#FFC2B3}
+.nt .jx-c{border-top:6px solid var(--g)}.nt[data-jeu]:not(.hc) .jx .nte-t h1,.nt[data-jeu]:not(.hc) .jx-retour h1{padding-left:12px;border-left:7px solid var(--g)}
+.nt:not(.hc) .jx-enc{background:var(--gp);border-left:7px solid var(--g);color:var(--ink)}
+.nt[data-jeu] .jx-top{background:var(--g);box-shadow:inset 0 -6px 0 var(--gv);padding-bottom:14px}.nt[data-jeu] .jx-show{background:var(--g);box-shadow:inset 0 14px 0 var(--gv);padding-top:32px}.nt[data-jeu]:not(.hc) .jx .jx-top h1{color:#fff}.nt[data-jeu] .btn.jx-go{color:var(--gd)}
 .nt[data-jeu]:not(.hc) .jx-top.pl,.nt[data-jeu]:not(.hc) .jx-show.pl{background:var(--gp);color:var(--gd)}.nt[data-jeu]:not(.hc) .jx-top.pl{box-shadow:inset 0 0 0 3px var(--g)}.nt[data-jeu]:not(.hc) .jx-show.pl{box-shadow:inset 0 0 0 14px var(--g)}
 .nt[data-jeu]:not(.hc) .pl h1,.nt[data-jeu]:not(.hc) .pl p{color:var(--gd)!important}.nt[data-jeu]:not(.hc) .pl .btn.jx-o{color:var(--gd);border-color:var(--g)}.nt[data-jeu]:not(.hc) .pl .btn.jx-go{background:var(--g);border-color:var(--g);color:#fff}
 .nt[data-jeu]:not(.hc) .jx-show.pl .jx-camp span,.nt[data-jeu]:not(.hc) .jx-show.pl .jy-rg span{background:#fff;color:var(--gd)}.nt[data-jeu]:not(.hc) .jx-show.pl .jx-camp i{background:#BFE0A6}.nt[data-jeu]:not(.hc) .jx-show.pl .jx-camp .ok i{background:#F7C948}
 .hc .jx-top.pl,.hc .jx-show.pl{background:#000!important}.hc .jx-top.pl p,.hc .jx-top h1{color:#fff!important}
-.jy-t.loup{border-color:#37205F!important;box-shadow:inset 0 0 0 2px #37205F}
+.jy-t.loup{border-color:#07346D!important;box-shadow:inset 0 0 0 2px #07346D}
 body.nt.hc .jy-t.e0 button:first-child *,body.nt.hc .jy-t.e2 button:first-child *{color:#fff!important}
-.jx-fu button{min-width:38px;margin-right:2px}.nt[data-jeu]:not(.hc) .jx-retour h1{color:var(--g)}
+.jx-fu button{min-width:38px;margin-right:2px}
 .has-dock[data-jeu=kart] .jx-play.et .jx-top{grid-template-columns:auto minmax(0,1fr);grid-gap:4px 16px;gap:4px 16px}.has-dock[data-jeu=kart] .jx-play.et .jx-tb{grid-column:1/3;-webkit-justify-content:flex-start;justify-content:flex-start}.has-dock[data-jeu=kart] .jx-play.et .jx-tb .btn{margin:0 7px 0 0!important;min-height:44px;padding:0 10px;font-size:15px}
+.nt[data-jeu] .jx-show:not(.pl) .jy-rg span,.nt[data-jeu] .jx-show:not(.pl) .jx-camp span:not(.ok){background:rgba(0,0,0,.28)}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30397,7 +30397,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.8", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.9", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -38677,7 +38677,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
        ================================================================= */
     const JX_ILL = {
         frac: ["Un camp fortifié sous la lune", `<rect width="220" height="250" fill="#16352A"/><circle cx="160" cy="62" r="34" fill="#F2E9C4"/><circle cx="150" cy="55" r="6" fill="#DDD2A4"/><circle cx="170" cy="72" r="8" fill="#DDD2A4"/><path d="M0 170q50-34 110-14t110-12v106H0z" fill="#0F251D"/><path d="M38 96h44v12H38zM44 108h32v24H44z" fill="#F59A1B"/><path d="M46 132l-10 74M74 132l10 74M42 160h36M39 184h42M44 134l38 48" stroke="#C97A10" stroke-width="5" fill="none"/><path d="M34 96L60 76l26 20z" fill="#C97A10"/><path d="M104 206v-44l9-12 9 12v44M126 206v-44l9-12 9 12v44M148 206v-44l9-12 9 12v44M170 206v-44l9-12 9 12v44M192 206v-44l9-12 9 12v44" fill="#8A5A2B"/><path d="M100 176h112M100 194h112" stroke="#5E3B1A" stroke-width="6"/><path d="M118 250v-20q-2-10 4-10t5 8l1-16q1-7 6-6t4 8l1-12q2-7 6-5t3 8l1-5q3-6 6-3t1 9l-6 34z" fill="#6F9E45"/>`],
-        loups: ["Un loup devant la pleine lune, au-dessus du village", `<rect width="220" height="250" fill="#2B2358"/><circle cx="110" cy="82" r="52" fill="#F7DFA6"/><path d="M0 188q60-40 110-34t110 26v70H0z" fill="#171238"/><path d="M40 176q10-44 44-50l4-46 18 22h12l18-22 4 46q34 6 44 50z" fill="#171238"/><path d="M88 80l18 22-14 12zM136 80l-18 22 14 12z" fill="#3A2F73"/><path d="M84 120l-14 14 16 2-8 14 18-4 16 22 16-22 18 4-8-14 16-2-14-14z" fill="#171238"/><path d="M104 138h16l-3 24q-5 6-10 0z" fill="#3A2F73"/><path d="M106 158h12l-6 8z" fill="#0B0820"/><path d="M94 122l12 5-10 3zM130 122l-12 5 10 3z" fill="#F7C948"/><path d="M14 226v-26l18-16 18 16v26zM60 232v-22l15-13 15 13v22zM132 232v-22l15-13 15 13v22zM172 226v-26l18-16 18 16v26z" fill="#4B3F8C"/><path d="M27 226v-14h10v14zM71 220h8v8h-8zM143 220h8v8h-8zM185 226v-14h10v14z" fill="#F7C948"/>`],
+        loups: ["Un loup devant la pleine lune, au-dessus du village", `<rect width="220" height="250" fill="#07346D"/><circle cx="110" cy="82" r="52" fill="#F7DFA6"/><path d="M0 188q60-40 110-34t110 26v70H0z" fill="#041B45"/><path d="M40 176q10-44 44-50l4-46 18 22h12l18-22 4 46q34 6 44 50z" fill="#041B45"/><path d="M88 80l18 22-14 12zM136 80l-18 22 14 12z" fill="#14519C"/><path d="M84 120l-14 14 16 2-8 14 18-4 16 22 16-22 18 4-8-14 16-2-14-14z" fill="#041B45"/><path d="M104 138h16l-3 24q-5 6-10 0z" fill="#14519C"/><path d="M106 158h12l-6 8z" fill="#020E26"/><path d="M94 122l12 5-10 3zM130 122l-12 5 10 3z" fill="#F7C948"/><path d="M14 226v-26l18-16 18 16v26zM60 232v-22l15-13 15 13v22zM132 232v-22l15-13 15 13v22zM172 226v-26l18-16 18 16v26z" fill="#0A62C4"/><path d="M27 226v-14h10v14zM71 220h8v8h-8zM143 220h8v8h-8zM185 226v-14h10v14z" fill="#F7C948"/>`],
         aventuriers: ["Un train relie des gares sur une carte", `<rect width="220" height="250" fill="#D8E8F5"/><path d="M-10 60q70 30 110 0t130 20M-10 210q60-50 120-20t120-30" stroke="#A9C8E2" stroke-width="16" fill="none"/><path d="M36 206L86 132l74-28 32-62" stroke="#07346D" stroke-width="16" fill="none" stroke-linejoin="round"/><path d="M36 206L86 132l74-28 32-62" stroke="#ffffff" stroke-width="4" stroke-dasharray="9 7" fill="none"/><path d="M86 132l70 76" stroke="#287B18" stroke-width="12" fill="none"/><g fill="#ffffff" stroke="#07346D" stroke-width="6"><circle cx="36" cy="206" r="12"/><circle cx="160" cy="104" r="12"/><circle cx="192" cy="42" r="12"/><circle cx="156" cy="208" r="12"/></g><g transform="translate(54 104)"><rect width="64" height="38" rx="9" fill="#F59A1B"/><rect x="8" y="8" width="20" height="13" rx="3" fill="#ffffff"/><rect x="35" y="8" width="20" height="13" rx="3" fill="#ffffff"/><circle cx="16" cy="40" r="7" fill="#07346D"/><circle cx="48" cy="40" r="7" fill="#07346D"/></g>`],
         kart: ["Un kart sur un circuit", `<rect width="220" height="250" fill="#5DA846"/><path d="M-20 250Q30 120 140 130T260 20" stroke="#ffffff" stroke-width="92" fill="none"/><path d="M-20 250Q30 120 140 130T260 20" stroke="#4A5563" stroke-width="80" fill="none"/><path d="M-20 250Q30 120 140 130T260 20" stroke="#ffffff" stroke-width="4" stroke-dasharray="16 14" fill="none"/><path d="M26 20v84" stroke="#07346D" stroke-width="6"/><path d="M29 22h64v44H29z" fill="#ffffff"/><path d="M29 22h16v11H29zM61 22h16v11H61zM45 33h16v11H45zM77 33h16v11H77zM29 44h16v11H29zM61 44h16v11H61zM45 55h16v11H45zM77 55h16v11H77z" fill="#172B42"/><g transform="translate(72 132) rotate(-14)"><rect x="4" y="16" width="80" height="24" rx="10" fill="#D93025"/><path d="M30 16l8-12h16l6 12z" fill="#B3241B"/><circle cx="46" cy="0" r="11" fill="#F59A1B"/><circle cx="20" cy="42" r="12" fill="#172B42"/><circle cx="70" cy="42" r="12" fill="#172B42"/><circle cx="20" cy="42" r="4.5" fill="#ffffff"/><circle cx="70" cy="42" r="4.5" fill="#ffffff"/></g>`]
     };
