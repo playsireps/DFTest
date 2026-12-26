@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.4 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.5 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -30299,7 +30299,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.4", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.5", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -38521,6 +38521,54 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
                 non();
         }
     });
+
+    /* =================================================================
+       OUTILS : FC et vitesse. L'écran entier était reconstruit à chaque champ quitté : le champ suivant était
+       effacé pendant la saisie. Désormais le calcul suit la frappe et le champ en cours n'est jamais remplacé.
+       ================================================================= */
+    const OUTIL = { fc: ["tFc", () => renderTFc(), fcState], sp: ["tSpeed", () => renderTSpeed(), spState] };
+    function autour(vieux, neuf, a, b) {
+        while (vieux !== a && neuf !== b) {
+            const x = Array.from(vieux.childNodes).find(n => n.contains(a)), y = Array.from(neuf.childNodes).find(n => n.contains(b));
+            Array.from(vieux.childNodes).forEach(n => { if (n !== x) vieux.removeChild(n); });
+            let apres = false;
+            Array.from(neuf.childNodes).forEach(n => { if (n === y) apres = true; else vieux.insertBefore(n, apres ? null : x); });
+            vieux = x;
+            neuf = y;
+        }
+    }
+    function recalcul(k, champ) {
+        const m = $("#main"), t = document.createElement("div"), y = window.scrollY;
+        m.id = "main-vu";
+        t.id = "main";
+        t.hidden = true;
+        m.parentNode.insertBefore(t, m);
+        try { OUTIL[k][1](); }
+        finally {
+            m.parentNode.removeChild(t);
+            m.id = "main";
+        }
+        const b = t.querySelector(`[data-${k}="${champ.dataset[k]}"]`);
+        if (b)
+            autour(m, t, champ, b);
+        window.scrollTo(0, y);
+    }
+    const champOutil = t => { const d = t.dataset || {}, k = d.fc ? "fc" : d.sp ? "sp" : ""; return k && ui.view === OUTIL[k][0] ? k : ""; };
+    document.addEventListener("input", e => {
+        const t = e.target, k = champOutil(t);
+        if (!k || t.tagName === "SELECT")
+            return;
+        OUTIL[k][2]()[t.dataset[k]] = t.value;
+        persist();
+        recalcul(k, t);
+    });
+    /* Le résultat est déjà à jour : quitter le champ ne reconstruit plus l'écran */
+    window.addEventListener("change", e => { const t = e.target, k = champOutil(t); if (k && t.tagName !== "SELECT" && String(OUTIL[k][2]()[t.dataset[k]]) === t.value) {
+        e.stopPropagation();
+        /* Champ vidé : on y remet la valeur calculée, une fois le geste terminé */
+        if (t.value === "")
+            setTimeout(() => { const a = document.activeElement; if (!t.isConnected || a === t || champOutil(t) !== k) return; if (a && champOutil(a) === k) recalcul(k, a); else render(); }, 300);
+    } }, true);
 
     render();
 })();
