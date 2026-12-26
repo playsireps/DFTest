@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.5 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.6 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2079,6 +2079,13 @@ body.nte-open{overflow:hidden}
 .nte-av{border:2px solid #F59A1B;border-radius:10px;padding:12px 16px;line-height:1.45}.nte-sug .nte-o3 button{min-height:52px;text-align:center}.nte-sug .nte-g2{margin-bottom:12px}.nte-sug pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15px;line-height:1.45;background:var(--surface-2,#F5F8FB);border:1px solid var(--line);border-radius:8px;padding:14px;margin:0 0 20px}.hc .nte-sug pre{background:#fff}
 .nte-sug a.btn{display:-webkit-inline-flex;display:inline-flex;-webkit-align-items:center;align-items:center;text-decoration:none}.nte-sug [aria-disabled=true]{opacity:.5;pointer-events:none}.nte-ck[hidden]{display:none}.nte-sug .nte-ck{line-height:1.3}.nte-sug .nte-ck input{-webkit-flex:none;flex:none}.nt-hs{margin:4px 0 0}
 @media (max-width:760px){.nt.is-prof #tb-right .nt-sug{display:none}}
+
+/* Outils FC et vitesse : tableaux sur fond clair (le style d'origine, blanc, est prévu pour le chronomètre à fond sombre) */
+.tb-card .sw-laps{color:#172B42}.tb-card .sw-laps td{border-bottom:1px solid #C3CFDC}.tb-card .sw-laps th{color:#3D5066;border-bottom:2px solid #07346D}
+.hc .tb-card .sw-laps,.hc .tb-card .sw-laps th,.hc .tb-card .sw-laps td{color:inherit}
+.tb-card .prun-b.sec{background:#fff;color:#07346D;border:2px solid #07346D}
+body.hc .tb-card .sp-time{background:#000;color:#fff}body.hc .tb-card .fc-tap,body.hc .tb-card .fc-tap small{background:#fff;color:#000}
+.tb-card .prun-b:not(.sec),body.hc .tb-card .prun-b:not(.sec){color:#fff}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30299,7 +30306,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.5", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.6", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
