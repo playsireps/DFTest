@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.3 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.4 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2074,6 +2074,11 @@ body.nte-open{overflow:hidden}
 .nte.serre .nte-o3 button{-webkit-align-content:center;align-content:center}.nte.serre .nte-b .nte-q{display:none}.nte.serre .fin .nte-q{display:block}
 .nte-l.tr.l-v .nte-r{grid-template-columns:minmax(0,1fr) auto 38px}.nt .nte-l.tr .nte-e select{color:transparent;padding:0;-webkit-appearance:none;appearance:none;background-image:none}.nt .nte-l.tr .nte-e option{color:#172B42}.nte-l.tr .nte-e i{left:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border:1px solid #8CA0B5}
 @media (max-width:640px){.nte.serre .nte-o3 button{display:block}}
+
+/* Suggestions et améliorations */
+.nte-av{border:2px solid #F59A1B;border-radius:10px;padding:12px 16px;line-height:1.45}.nte-sug .nte-o3 button{min-height:52px;text-align:center}.nte-sug .nte-g2{margin-bottom:12px}.nte-sug pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15px;line-height:1.45;background:var(--surface-2,#F5F8FB);border:1px solid var(--line);border-radius:8px;padding:14px;margin:0 0 20px}.hc .nte-sug pre{background:#fff}
+.nte-sug a.btn{display:-webkit-inline-flex;display:inline-flex;-webkit-align-items:center;align-items:center;text-decoration:none}.nte-sug [aria-disabled=true]{opacity:.5;pointer-events:none}.nte-ck[hidden]{display:none}.nte-sug .nte-ck{line-height:1.3}.nte-sug .nte-ck input{-webkit-flex:none;flex:none}.nt-hs{margin:4px 0 0}
+@media (max-width:760px){.nt.is-prof #tb-right .nt-sug{display:none}}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30294,7 +30299,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.3", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.4", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -38374,6 +38379,148 @@ catch (e) { }
     });
     document.addEventListener("toggle", e => { const k = e.target.dataset && e.target.dataset.nd; if (k) NE().det[k] = e.target.open; }, true);
     document.addEventListener("keydown", e => { if (e.key === "Escape" && NE().fiche && !NE().page && ui.view === "prep" && !($("#modalRoot") || {}).firstChild) N1.ferme(); });
+
+    /* =================================================================
+       SUGGESTIONS ET AMÉLIORATIONS : prépare un message dans la messagerie, n'envoie rien
+       ================================================================= */
+/* Suggestions et améliorations : prépare un message, n'envoie rien. Même principe et même fiche que Prof Pilote. */
+const SUG_ADR = 'playsir.eps@gmail.com';
+const SUG_TYPES = [['correction', 'Correction', 'Signaler une erreur', 'Ce qui ne va pas, en une ou deux phrases.'], ['amelioration', 'Amélioration', 'Proposer une amélioration', 'Le besoin dans votre pratique, et comment vous imaginez la fonction.'], ['autre', 'Autre', 'Autre message', 'Question, retour d’usage, remerciement…']];
+const SUG_IMP = { correction: ['Gravité', [['bloquant', 'Bloquant : je ne peux pas continuer'], ['genant', 'Gênant : je contourne le problème'], ['mineur', 'Mineur : détail, faute, affichage']]], amelioration: ['Importance', [['indispensable', 'Indispensable pour ma pratique'], ['utile', 'Utile'], ['confort', 'Confort']]] };
+const sugJour = () => { const d = new Date(), z = n => ('0' + n).slice(-2); return d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate()); };
+const sugRef = p => p + '-' + sugJour().replace(/-/g, '') + '-' + (Math.random().toString(36) + '0000').slice(2, 6).toUpperCase();
+const sugNeuf = (p, partie) => ({ type: 'amelioration', partie: partie || 'general', imp: 'utile', q: {}, objet: '', msg: '', fait: '', attendu: '', env: true, faux: false, ref: sugRef(p) });
+const sugPlat = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+/* Prénoms et noms des classes réelles repérés dans le texte. Un nom de famille compte seulement avec une majuscule (« petit » reste un mot). */
+const sugNoms = (st, eleves) => { const P = {}, N = {}, vus = {}; eleves.forEach(x => { [[x.p, P], [x.n, N]].forEach(k => String(k[0] || '').split(/[^A-Za-zÀ-ÖØ-öø-ÿŒœ]+/).forEach(m => { if (m.length > 2) k[1][sugPlat(m)] = 1; })); });
+  (st.objet + ' ' + st.msg + ' ' + st.fait + ' ' + st.attendu).split(/[^A-Za-zÀ-ÖØ-öø-ÿŒœ]+/).forEach(m => { const k = sugPlat(m); if (m.length > 2 && (P[k] === 1 || (N[k] === 1 && m[0] !== m[0].toLowerCase()))) vus[m] = 1; }); return Object.keys(vus); };
+const sugEnv = () => { const u = navigator.userAgent, m = /(Firefox|FxiOS|Edg|CriOS|Chrome)\/(\d+)/.exec(u) || /(Version)\/(\d+).*Safari/.exec(u), n = { Edg: 'Edge', CriOS: 'Chrome', FxiOS: 'Firefox', Version: 'Safari' }, pad = /iPad/.test(u) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), app = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  return (m ? (n[m[1]] || m[1]) + ' ' + m[2] : 'inconnu') + ' · ' + (pad ? 'iPad' : /iPhone/.test(u) ? 'iPhone' : /Android/.test(u) ? 'Android' : 'ordinateur') + ' · écran ' + window.innerWidth + ' × ' + window.innerHeight + ' · ' + (app ? 'application installée' : 'navigateur'); };
+const sugPartie = (cfg, id) => { let r = 'Général'; cfg.parties.forEach(g => g[1].forEach(p => { if (p[0] === id) r = (g[0] === 'Général' ? '' : g[0] + ' › ') + p[1]; })); return r; };
+const sugGroupe = (cfg, id) => { let r = ''; cfg.parties.forEach(g => g[1].forEach(p => { if (p[0] === id) r = g[0]; })); return r; };
+const sugQuestions = (cfg, st) => cfg.questions.filter(q => q.pour.indexOf(st.partie) >= 0 || q.pour.indexOf(sugGroupe(cfg, st.partie)) >= 0);
+const sugMessage = (cfg, st) => { const t = SUG_TYPES.filter(x => x[0] === st.type)[0], pa = sugPartie(cfg, st.partie), I = SUG_IMP[st.type], im = I && I[1].filter(x => x[0] === st.imp)[0], qs = sugQuestions(cfg, st).filter(q => (st.q[q.id] || '').trim());
+  const objet = '[' + cfg.nom + ' ' + cfg.version + '] ' + t[1] + ' · ' + pa.split(' › ').pop() + ' · ' + st.ref + (st.objet.trim() ? ' · ' + st.objet.trim() : '');
+  const corps = ['Bonjour,', '', st.msg.trim()].concat(st.type === 'correction' && st.fait.trim() ? ['', 'Ce que j’ai fait :', st.fait.trim()] : [], st.type === 'correction' && st.attendu.trim() ? ['', 'Ce que j’attendais :', st.attendu.trim()] : [], ['', '', '=== FICHE ' + cfg.nom.toUpperCase() + ' (ne pas modifier) ===', 'application: ' + cfg.nom, 'version: ' + cfg.version + (cfg.date ? ' (' + cfg.date + ')' : ''), 'reference: ' + st.ref, 'type: ' + st.type, 'partie: ' + st.partie + ' (' + pa + ')'], im ? [(st.type === 'correction' ? 'gravite' : 'importance') + ': ' + im[0]] : [], qs.map(q => q.id + ': ' + st.q[q.id].trim()), st.env ? ['environnement: ' + sugEnv()] : [], ['date: ' + sugJour(), '=== FIN DE FICHE ===']).join('\n');
+  return { objet: objet, corps: corps, tout: 'À : ' + SUG_ADR + '\nObjet : ' + objet + '\n\n' + corps, lien: 'mailto:' + SUG_ADR + '?subject=' + encodeURIComponent(objet) + '&body=' + encodeURIComponent(corps.replace(/\n/g, '\r\n')) }; };
+/* '' si le message est prêt, sinon ce qu'il reste à faire */
+const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (st.vus || []).indexOf(x) < 0); if (n.length) st.faux = false; return n.length ? { noms: n, txt: 'Votre message contient ' + n.map(x => '« ' + x + ' »').join(', ') + ', comme un élève de vos classes. Remplacez par un exemple inventé.' } : st.msg.trim().length < 10 ? { txt: 'Écrivez au moins quelques mots pour préparer le message.' } : null; };
+
+    const SUG = { nom: "Demi-fond", get version() { return APP_INFO.version; }, get date() { return APP_INFO.date; },
+        parties: [["Général", [["general", "Général"], ["accueil", "Accueil et menu"], ["reglages", "Réglages, affichage, contraste"], ["sauvegarde", "Sauvegarde et partage"], ["installation", "Installation, hors connexion"]]],
+            ["Ma classe", [["appel", "Appel"], ["vma-equipes", "VMA et équipes"], ["attendus", "Attendus et projets"], ["fiche", "Fiche de l'élève"], ["groupes", "Groupes 1 et 2"], ["import", "Ajouter ou importer des élèves"]]],
+            ["Je conçois", [["lecon", "Leçon du jour"], ["sequence", "Séquence"], ["courses", "Courses, séries, piste et plots"], ["echauffement", "Échauffement"]]],
+            ["J'anime", [["tuiles", "Vue Tuiles"], ["liste", "Vue Liste"], ["piste", "Piste"], ["chrono", "Chrono et signaux sonores"], ["penalites", "Pénalités et barème"], ["tests-vma", "Tests de VMA"], ["jeux", "Jeux et fractionnés"]]],
+            ["J'évalue", [["resultats", "Résultats"], ["evaluation", "Évaluation"], ["carnet", "Carnet de l'élève"], ["exports", "Fiches PDF et tableaux"], ["nteacher", "Envoi à N'Teacher"]]],
+            ["Tablette de l'élève", [["qr", "QR codes et échanges entre tablettes"], ["espace-eleve", "Espace élève : avant, pendant, après"], ["observation", "Observation d'un camarade"], ["entrainement", "Entraînement personnel"], ["boite", "Boîte à outils"]]]],
+        questions: [{ id: "course", lab: "Type de course", pour: ["J'anime", "courses", "lecon", "resultats", "attendus"], opts: ["Durée fixée, on compte les plots", "Distance fixée, on mesure le temps", "Passage de balise", "Test de VMA", "Jeu ou fractionné"] },
+            { id: "effectif", lab: "Nombre d'élèves", pour: ["J'anime", "Ma classe", "resultats"], opts: ["20 ou moins", "De 21 à 30", "De 31 à 40", "Plus de 40"] },
+            { id: "moment", lab: "À quel moment ?", pour: ["J'anime", "Tablette de l'élève"], opts: ["Avant la course", "Pendant la course", "Entre deux courses", "Après la course"] },
+            { id: "tablette", lab: "Tablette concernée", pour: ["Tablette de l'élève"], opts: ["Tablette de l'enseignant", "Tablette de l'élève", "Les deux"] },
+            { id: "source", lab: "Origine de la liste", pour: ["import"], opts: ["N'Teacher", "Pronote ou autre logiciel", "Tableur", "Saisie à la main"] }] };
+    let sugD = "";
+    function sugDou() {
+        const v = ui.view, s = ui.sub, N = ui.nte || {};
+        if (v === "course")
+            return (S.settings.gridView || "tiles") === "tiles" ? "tuiles" : "liste";
+        if (v === "vma")
+            return "tests-vma";
+        if (v === "exos")
+            return "jeux";
+        if (v === "bilans")
+            return s === "export" ? "exports" : "resultats";
+        if (v === "piliers")
+            return "evaluation";
+        if (v === "carnetcfg")
+            return "carnet";
+        if (v === "echange")
+            return "qr";
+        if (v === "projet")
+            return "attendus";
+        if (v === "prep" && s === "eleves")
+            return ui.dgOn ? "groupes" : N.page === "imp" ? "import" : N.page === "ret" ? "nteacher" : { appel: "appel", vma: "vma-equipes", att: "attendus" }[N.tab] || "appel";
+        return v === "prep" ? { lecon: "lecon", prog: "sequence", cycle: "sequence", courses: "courses", warm: "echauffement", points: "penalites", sons: "chrono", obs: "evaluation" }[s] || "" : "";
+    }
+    const SG = () => { if (!ui.sug) ui.sug = sugNeuf("DF", sugD || "general"); else if (sugD && !ui.sug.msg && !ui.sug.objet) ui.sug.partie = sugD; sugD = ""; return ui.sug; };
+    const sugE = () => S.classes.filter(k => !k.demo).reduce((a, k) => a.concat(k.students.map(s => ({ p: s.prenom, n: s.nom }))), []);
+    function sugSuite() {
+        const st = SG(), m = sugMessage(SUG, st), q = sugManque(st, sugE()), l = $("#sgL");
+        $("#sgA").textContent = m.tout;
+        $("#sgM").textContent = q ? q.txt : "";
+        $("#sgM").className = q && q.noms ? "nte-er" : "nte-q";
+        $("#sgX").hidden = !(st.faux || (q && q.noms));
+        $("#sgX input").checked = st.faux;
+        $("#sgC").disabled = !!q;
+        if (q) {
+            l.removeAttribute("href");
+            l.setAttribute("aria-disabled", "true");
+        }
+        else {
+            l.setAttribute("href", m.lien);
+            l.removeAttribute("aria-disabled");
+        }
+    }
+    function renderSug() {
+        const st = SG(), t = SUG_TYPES.filter(x => x[0] === st.type)[0], I = SUG_IMP[st.type], ch = (l, c) => `<label class="nte-ch"><span>${l}</span>${c}</label>`, op = (L, v) => L.map(x => `<option value="${esc(x[0])}" ${x[0] === v ? "selected" : ""}>${esc(x[1])}</option>`).join(""), zone = (k, l, r, a) => ch(l, `<textarea id="sg-${k}" data-sg="${k}" rows="${r}" maxlength="${k === "msg" ? 1500 : 500}" placeholder="${a || ""}">${esc(st[k])}</textarea>`);
+        $("#main").innerHTML = `<div class="nte nte-sug"><div class="nte-t"><h1>Suggestions et améliorations</h1></div><p>Une erreur, une idée, un besoin ? Écrivez à PlaysirEPS, qui crée Demi-fond.</p>
+    <p class="nte-av"><b>Aucune donnée d'élève dans votre message.</b> Prenez un exemple inventé. Demi-fond n'envoie rien : le message s'ouvre dans votre messagerie, vous le relisez et vous l'envoyez.</p>
+    <div class="nte-o3" role="group" aria-label="Type de message">${SUG_TYPES.map(x => `<button id="sgt-${x[0]}" data-action="sugT" data-v="${x[0]}" aria-pressed="${x[0] === st.type}"><b>${x[2]}</b></button>`).join("")}</div>
+    <div class="nte-2 l"><section><div class="nte-g2">${ch("Partie de l'application", `<select id="sg-partie" data-sg="partie">${SUG.parties.map(g => `<optgroup label="${esc(g[0])}">${op(g[1], st.partie)}</optgroup>`).join("")}</select>`)}${I ? ch(I[0], `<select id="sg-imp" data-sg="imp">${op(I[1], st.imp)}</select>`) : ""}${sugQuestions(SUG, st).map(q => ch(q.lab, `<select id="sg-q${q.id}" data-sq="${q.id}">${op([["", "Sans précision"]].concat(q.opts.map(o => [o, o])), st.q[q.id] || "")}</select>`)).join("")}${ch("Objet, facultatif", `<input type="text" id="sg-objet" data-sg="objet" maxlength="100" autocomplete="off" value="${esc(st.objet)}" placeholder="En quelques mots">`)}</div>
+      ${zone("msg", "Message", 6, esc(t[3]))}${st.type === "correction" ? zone("fait", "Ce que vous avez fait, facultatif", 3) + zone("attendu", "Ce que vous attendiez, facultatif", 2) : ""}
+      <label class="nte-ck"><input type="checkbox" data-sg="env" ${st.env ? "checked" : ""}> Joindre le navigateur, le type d'appareil et la taille de l'écran</label>
+      <p id="sgM" role="status"></p><label class="nte-ck" id="sgX"><input type="checkbox" data-sg="faux" ${st.faux ? "checked" : ""}> Ce n'est pas un élève : c'est un mot ordinaire ou un exemple inventé</label>
+      <div class="nte-b"><a class="btn green" id="sgL">Ouvrir dans ma messagerie</a><button class="btn ghost" id="sgC" data-action="sugC">Copier le message</button><button class="linkbtn" data-action="sugN">Écrire un autre message</button></div></section>
+    <section><h2>Aperçu de ce qui sera envoyé</h2><pre id="sgA" tabindex="0" aria-label="Aperçu du message"></pre><h2>Contact direct</h2><p><a href="mailto:${SUG_ADR}">${SUG_ADR}</a></p><p class="nte-q">Référence à rappeler : ${esc(st.ref)}. Projet indépendant : le délai de réponse n'est pas garanti.</p></section></div></div>`;
+        sugSuite();
+    }
+    const reSug = () => { const y = window.scrollY, a = document.activeElement && document.activeElement.id; renderSug(); window.scrollTo(0, y); const b = a && document.getElementById(a); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } };
+    UNI_REF.params.push(["params", "sugg", "Suggestions et améliorations", "Signaler une erreur ou proposer une idée au créateur"]);
+    const renderParams0 = renderParams;
+    renderParams = function () { return ui.sub === "sugg" && isProf() ? renderSug() : renderParams0(); };
+    const goS = go;
+    go = function (view, sub) { if (view === "params" && sub === "sugg" && !(ui.view === "params" && ui.sub === "sugg")) sugD = sugDou(); return goS(view, sub); };
+    const renderTopS = renderTop;
+    renderTop = function () {
+        renderTopS();
+        if (!isProf() || !ui.unlocked)
+            return;
+        if (ui.view === "params" && ui.sub === "sugg") {
+            $("#tb-main").textContent = "Suggestions";
+            $("#tb-sub").textContent = cls().name;
+        }
+        const r = $('#tbNav [data-view="uni"][data-sub="params"]');
+        if (r)
+            r.insertAdjacentHTML("beforebegin", '<button class="btn small nt-sug" data-action="go" data-view="params" data-sub="sugg" title="Signaler une erreur ou proposer une idée">Suggestions</button>');
+    };
+    const cockpitS = renderCockpit;
+    renderCockpit = function () { cockpitS(); const h = $("#main .nt-home"); if (h) h.insertAdjacentHTML("beforeend", '<p class="nt-hs"><button class="linkbtn" data-action="go" data-view="params" data-sub="sugg">Une erreur, une idée ? Suggestions et améliorations</button></p>'); };
+    const sugLire = e => { const n = e.target, d = n.dataset || {}, k = d.sg || d.sq; if (!k || !ui.sug) return; if (d.sq) ui.sug.q[k] = n.value; else ui.sug[k] = n.type === "checkbox" ? n.checked : n.value; if (k === "faux") ui.sug.vus = n.checked ? sugNoms(ui.sug, sugE()) : []; if (k === "partie") reSug(); else sugSuite(); };
+    document.addEventListener("input", e => { if (e.target.tagName !== "SELECT" && e.target.type !== "checkbox") sugLire(e); });
+    document.addEventListener("change", sugLire);
+    document.addEventListener("click", e => {
+        const el = e.target.closest && e.target.closest("[data-action]"), a = el && el.getAttribute("data-action");
+        if (!a || !isProf() || !ui.sug)
+            return;
+        if (a === "sugT") {
+            if (ui.sug.type !== el.dataset.v) {
+                ui.sug.type = el.dataset.v;
+                ui.sug.imp = el.dataset.v === "correction" ? "genant" : "utile";
+            }
+            reSug();
+        }
+        else if (a === "sugN") {
+            ui.sug = sugNeuf("DF", ui.sug.partie);
+            renderSug();
+            window.scrollTo(0, 0);
+        }
+        else if (a === "sugC") {
+            const non = () => { const s = window.getSelection(), r = document.createRange(); r.selectNodeContents($("#sgA")); s.removeAllRanges(); s.addRange(r); toast("Texte sélectionné : copiez-le avec votre appareil."); };
+            if (navigator.clipboard)
+                navigator.clipboard.writeText(sugMessage(SUG, ui.sug).tout).then(() => toast("Message copié : collez-le dans votre messagerie."), non);
+            else
+                non();
+        }
+    });
 
     render();
 })();
