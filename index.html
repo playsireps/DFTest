@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.12 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.13 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2184,6 +2184,11 @@ body.nt.hc .jy-t.e0 button:first-child *,body.nt.hc .jy-t.e2 button:first-child 
 @media (min-width:1001px){.jx-c{min-height:226px}.jx-g{grid-gap:14px;gap:14px}}
 @media (min-width:1001px) and (max-width:1100px){.jx-c{grid-template-columns:186px minmax(0,1fr)}.jx-c>div:last-child{padding:12px 12px 10px 14px}.jx-cb>*{margin-right:4px!important}.jx-cb .btn{padding:0 13px}}
 .pv-pages{-webkit-flex:1;flex:1;min-height:0;overflow:auto;-webkit-overflow-scrolling:touch;padding:14px 10px 30px;background:#4A5D73;text-align:center}.pv-pages canvas{display:block;width:100%;max-width:900px;margin:0 auto 14px;background:#fff}
+.kx{display:block;width:100%;height:auto;font-family:"Atkinson Next",Arial,sans-serif;filter:none}.kx.off{opacity:.45}
+[data-jeu=kart] .gf-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}.k-pick{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.k-flip{width:270px}.k-flip-in{width:270px;aspect-ratio:600/850;height:382px}.k-back{background:#07346D url(img/jeu-kart-endurance.jpg) 60% 40%/cover;justify-content:flex-end;font-size:0;overflow:hidden}.k-back b{width:100%;padding:14px 0;background:#07346D;border-top:5px solid #F59A1B;font-size:20px;text-align:center}
+.jy-mv{display:block;width:84px;margin-right:12px;-webkit-flex:none;flex:none}
+@media (max-width:620px){[data-jeu=kart] .gf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30404,7 +30409,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.12", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.13", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -39322,7 +39327,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         JY("kart").ec = id;
         modal(`<div class="jx-cas"><h2>${kyNom(E.E, ec)}, ${kCoinsEc(P, ec)} pièce${pl(kCoinsEc(P, ec))}</h2>${tp ? `<p>Pilote : ${jyNom(ps)}, VMA ${fmt(ps.vma)}. 50 m en ${fmt(tp)} s, tour de ${tl} m en ${fmtT(tp * tl / 50, false)}.</p>` : ""}
       <div class="jy-ro un">${ec.members.map(sid => { const r = KROLES[kRoleOf(ec, sid, P.gp)]; return `<div><span><b>${esc(kName(sid))}</b><small>${r[1]} : ${r[2].toLowerCase()}</small></span>${pm("kCoin", `data-sid="${sid}"`, 1, P.coins[sid] || 0, "une pièce à " + esc(kName(sid)))}</div>`; }).join("")}<div><span><b>Fair-play</b><small>Points de l'écurie</small></span>${pm("kFair", `data-ec="${ec.id}"`, 1, P.fair[ec.id] || 0, "un point de fair-play")}</div></div>
-      <h3>Cartes en main, ${h.length} sur 3</h3>${h.map((c, i) => { const k = kCard(c); return k ? `<div class="jy-mc"><span><b>${esc(k.name)}</b>${k.cost ? ` (coûte ${k.cost})` : ""}<br>${esc(k.effet)}</span><button class="btn green" data-action="kPlay" data-ec="${ec.id}" data-i="${i}">Jouer</button><button class="btn ghost" data-action="kDiscard" data-ec="${ec.id}" data-i="${i}">Défausser</button></div>` : ""; }).join("") || `<p class="nte-q">Aucune carte. Un tour parfait en fait gagner une.</p>`}
+      <h3>Cartes en main, ${h.length} sur 3</h3>${h.map((c, i) => { const k = kCard(c); return k ? `<div class="jy-mc"><i class="jy-mv">${kCardHtml(k, { small: true })}</i><span><b>${esc(k.name)}</b>${k.cost ? ` (coûte ${k.cost})` : ""}<br>${esc(k.effet)}</span><button class="btn green" data-action="kPlay" data-ec="${ec.id}" data-i="${i}">Jouer</button><button class="btn ghost" data-action="kDiscard" data-ec="${ec.id}" data-i="${i}">Défausser</button></div>` : ""; }).join("") || `<p class="nte-q">Aucune carte. Un tour parfait en fait gagner une.</p>`}
       <div class="jy-b"><button class="btn green" data-action="modalClose">Fermer</button></div></div>`, "jx-modal jy-fiche");
     }
     function kyPlay(E) {
@@ -39637,6 +39642,263 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
             d.pages.forEach((p, i) => { const e = document.createElement("div"), c = pvPage(d, p, I, W); c.setAttribute("role", "img"); c.setAttribute("aria-label", `Page ${i + 1} sur ${n}`); e.appendChild(c); z.appendChild(e); });
         });
     };
+
+    /* =================================================================
+       CARTES DE KART'ENDURANCE : un seul dessin pour l'écran (SVG) et pour le PDF (canevas).
+       Les données des cartes ne changent pas : nom, effet, coût, image importée et réglages restent ceux de l'enseignant.
+       ================================================================= */
+    const KX_F = { bonus: ["#256F16", "#174A0D", "#EAF6DC", "#90D82D", "#3E9A2A"], malus: ["#BC3A22", "#86240F", "#FDEAE5", "#F7C948", "#E0573B"], kart: ["#0A62C4", "#07468F", "#E0F3FB", "#63D3F6", "#3A8BE0"], circuit: ["#07346D", "#052862", "#E6EEF8", "#F59A1B", "#1D5196"] };
+    const KX_S = { bonus: "M20 7v26M7 20h26", malus: "M20 5l17 30H3zM20 16v8M20 29v.5", kart: "M34 20A14 14 0 1 1 6 20A14 14 0 1 1 34 20M24 20A4 4 0 1 1 16 20A4 4 0 1 1 24 20M20 24v10M16 19L7 15M24 19l9-4", circuit: "M9 36V5M9 7h24l-6 8 6 8H9" };
+    const KX_I = { "🍄": "champ", "⭐": "etoile", "🌟": "dore", "💨": "aspi", "🔧": "stand", "📯": "klaxon", "🚀": "fusee", "🪶": "plume", "🤝": "relais", "🍌": "banane", "🐢": "cverte", "🔴": "crouge", "🔵": "cbleue", "🦑": "encre", "⚡": "eclair", "💣": "bombe", "🌫️": "brouillard", "⏱️": "regulier", "🔥": "turbo", "🐇": "lievre", "🌈": "c3", "🏰": "c4" };
+    /* Résumé, consigne et gain : seulement si l'effet est encore celui d'origine */
+    const KX_T = {
+        "Accélération de 50 m à 110 % de VMA, puis se recaler sur son allure : +2 pièces.": ["50 m plus vite", "À 110 % de VMA, puis se recaler sur son allure.", "+2 pièces"],
+        "Immunité contre les malus pendant 2 tours.": ["Protégé 2 tours", "Immunité contre les malus."],
+        "3 accélérations de 30 m, +1 pièce pour chacune bien recalée.": ["3 accélérations", "De 30 m chacune, bien recalées ensuite.", "+1 pièce chacune"],
+        "Un coéquipier sert de lièvre pendant 1 tour ; les pièces sont partagées.": ["Suis ton lièvre"],
+        "30 s de récupération active sans perdre de pièces.": ["Récupère 30 s", "Récupération active, sans perdre de pièces."],
+        "Annule un malus joué contre ton écurie.": ["Malus annulé"],
+        "Le mécanicien annonce les temps de passage pendant 2 tours.": ["Temps annoncés"],
+        "Une erreur de passage est pardonnée.": ["Erreur pardonnée"],
+        "Un coéquipier court 1 tour à ta place.": ["On te remplace"],
+        "La cible fait un demi-tour sur elle-même au plot, puis relance.": ["Demi-tour au plot"],
+        "La cible prédit son temps au tour : ± 2 s, sinon −1 pièce.": ["Prédis ton temps"],
+        "La cible court 1 tour sans bip, au ressenti.": ["Un tour sans bip"],
+        "Le leader fait la prochaine manche à +5 % de VMA.": ["Le leader à +5 %"],
+        "Le mécanicien de la cible reste muet pendant 2 tours.": ["Mécanicien muet"],
+        "Les autres écuries passent à l'allure 3 000 m pendant 1 tour.": ["Allure 3 000 m"],
+        "La cible estime sa FC : ± 10 bpm, sinon −1 pièce.": ["Estime ta FC"],
+        "La cible n'a plus que des repères tous les 100 m.": ["Repères cachés"],
+        "Même temps à chaque tour : +1 pièce si tous les tours sont à ± 2 s.": ["Tours réguliers", "Même temps à chaque tour : tous les tours à ± 2 s.", "+1 pièce"],
+        "Negative split : la 2e moitié de course plus rapide que la 1re.": ["Finir plus vite"],
+        "Tu emmènes un coéquipier à son allure contrat.": ["Emmène-le"],
+        "30 s / 30 s à 100-105 % de VMA.": ["30 s / 30 s", ""],
+        "3 × 3 min à 85-90 % de VMA.": ["3 × 3 min", ""],
+        "10 à 12 min à 80 % de VMA.": ["10 à 12 min", ""],
+        "Évaluation finale.": ["Évaluation finale", ""]
+    };
+    const KX_P = '"Atkinson Next",Arial,sans-serif', KX_E = '"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif', kxMes = document.createElement("canvas").getContext("2d");
+    const kxL = (t, z, w) => { kxMes.font = `${w || 400} ${z}px ${KX_P}`; return kxMes.measureText(t).width; };
+    const kxMix = (h, k, v) => "#" + [1, 3, 5].map(i => Math.round(parseInt(h.slice(i, i + 2), 16) * (1 - k) + v * k).toString(16).padStart(2, "0")).join("");
+    function kxCoul(c) {
+        const o = KFAM[c.fam] || KFAM.bonus, h = c.color;
+        if (!h || !/^#[0-9a-f]{6}$/i.test(h) || h.toUpperCase() === o.c.toUpperCase())
+            return KX_F[c.fam] || KX_F.bonus;
+        return [h, kxMix(h, .35, 0), kxMix(h, .88, 255), kxMix(h, .5, 255), kxMix(h, .2, 255)];
+    }
+    /* insécables : « 100 % », « 30 s », « mot : » */
+    const kxNb = t => String(t).replace(/ ([»:;!?%])/g, "\u00a0$1").replace(/« /g, "«\u00a0").replace(/([±×+−-]?\d+) (s|m|min|bpm|tours?|pièces?)\b/g, "$1\u00a0$2").replace(/([±×]) /g, "$1\u00a0");
+    const kxCoupe = (t, z, w, l) => { const R = []; let c = ""; kxNb(t).split(" ").forEach(m => { const q = c ? c + " " + m : m; if (c && kxL(q, z, w) > l) { R.push(c); c = m; } else c = q; }); if (c) R.push(c); return R; };
+    const kxSec = s => s < 60 || s % 60 && s < 120 ? s + " s" : s % 60 ? durLabel(s) : s / 60 + " min";
+    function kxTexte(c) {
+        const d = KX_T[c.effet || ""], T = d ? [d[0], d[1] == null ? c.effet : d[1], d[2] || ""] : ["", c.effet || "", ""];
+        if (c.fam === "circuit") {
+            const q = kCirc(c), o = K_CIRC0[c.name], m = o && q.reps === o[0] && q.work === o[1] && q.rec === o[2], r = `${q.reps} × ${kxSec(q.work)} à ${q.pct[0]}${q.pct[1] !== q.pct[0] ? "-" + q.pct[1] : ""} % de VMA${q.reps > 1 && q.rec ? `, récupération ${kxSec(q.rec)}` : ""}.`;
+            if (d && !m && d[0] !== "Évaluation finale")
+                T[0] = `${q.reps} × ${kxSec(q.work)}`;
+            T[1] = (T[1] ? T[1] + " " : "") + r;
+        }
+        return T;
+    }
+    /* Liste de tracés dans un repère de 600 × 850 (soit 60 × 85 mm) */
+    function kxTraits(c, eco) {
+        const K = kxCoul(c), g = K[0], gd = K[1], gp = K[2], gv = K[3], g2 = K[4], L = [], b = eco ? 24 : 12, fam = (KFAM[c.fam] || KFAM.bonus).n, W = 600 - 2 * b, app = (KAPP[c.app] || KAPP.moteur)[1].replace("Méthodologique", "Méthode");
+        const R = (x, y, w, h, f, r) => L.push({ k: "r", x, y, w, h, f, r: r || 0 }), P = (d, f, s, w, t) => L.push({ k: "p", d, f, s, w: w || 0, t }), T = (t, x, y, z, w, f, a, m) => { const l = m ? kxL(t, z, w) : 0; L.push({ k: "t", t, x, y, z: l > m ? z * m / l : z, w, f, a: a || "middle" }); };
+        const piece = (x, y, r) => { P(`M${x - r} ${y}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0`, "#F7C948", "#052862", r * .18); P(`M${x - r * .62} ${y}a${r * .62} ${r * .62} 0 1 0 ${r * 1.24} 0a${r * .62} ${r * .62} 0 1 0 ${-r * 1.24} 0`, "none", "#D9930A", r * .15); };
+        R(0, 0, 600, 850, g, 40);
+        const ya = eco ? 100 : 12, ha = eco ? 296 : 385;
+        R(b, ya, W, ha, eco ? gp : g);
+        if (!eco) {
+            const S1 = [];
+            for (let i = 0; i < 18; i++) {
+                const a = i * 20 * Math.PI / 180, e = a + 10 * Math.PI / 180;
+                S1.push(`M300 190L${(300 + 700 * Math.cos(a)).toFixed(1)} ${(190 + 700 * Math.sin(a)).toFixed(1)}L${(300 + 700 * Math.cos(e)).toFixed(1)} ${(190 + 700 * Math.sin(e)).toFixed(1)}Z`);
+            }
+            L.push({ k: "c", x: b, y: ya, w: W, h: ha, in: [{ k: "p", d: S1.join(""), f: g2 }, { k: "p", d: "M0 345Q300 262 600 322V420H0z", f: "#F76650" }, { k: "p", d: "M0 370Q300 288 600 344M0 402Q300 322 600 374", f: "none", s: "#fff", w: 5 }] });
+        }
+        const ax = eco ? 113 : 95, ay = eco ? 108 : 66, aw = eco ? 374 : 410, ah = aw * 484 / 640, art = KX_I[c.ico];
+        if (c.img)
+            L.push({ k: "i", src: c.img, x: ax + 40, y: ay, w: aw - 80, h: ah, fit: true });
+        else if (art)
+            L.push({ k: "i", src: `img/kart/${c.fam === "circuit" ? ({ champ: "c1", etoile: "c2" })[art] || art : art}.png`, x: ax, y: ay, w: aw, h: ah });
+        else
+            L.push({ k: "t", t: c.ico || "🎴", x: 300, y: ay + ah * .8, z: 230, w: 400, f: "#172B42", a: "middle", e: 1 });
+        if (eco) {
+            P(KX_S[c.fam] || KX_S.bonus, "none", "#fff", 6, [b + 8, 28, 1.25]);
+            T(fam.toUpperCase(), b + 70, 72, 48, 800, "#fff", "start");
+        }
+        else {
+            const w = kxL(fam, 34, 800) + 102;
+            P(`M12 12H${12 + w}V34q0 32-32 32H12z`, gd);
+            P(KX_S[c.fam] || KX_S.bonus, "none", "#fff", 6, [28, 21, .9]);
+            T(fam, 74, 51, 34, 800, "#fff", "start");
+        }
+        if (c.cost > 0) {
+            const w = 78 + kxL(String(c.cost), 46, 800), x = 600 - b - (eco ? 4 : 16) - w, y = eco ? 29 : 26;
+            R(x, y, w, 58, "#ffffff", 29);
+            piece(x + 31, y + 29, 24);
+            T(String(c.cost), x + 62, y + 46, 46, 800, "#052862", "start");
+        }
+        const yn = eco ? 396 : 397, hn = eco ? 82 : 103;
+        if (!eco)
+            R(b, yn, W, 9, gv);
+        R(b, eco ? yn : yn + 9, W, eco ? hn : hn - 9, eco ? g : gd);
+        T(c.name || "Nouvelle carte", 300, yn + (eco ? 57 : 72), eco ? 49 : 53, 800, "#fff", "middle", W - 30);
+        const y0 = yn + hn, y1 = eco ? 768 : 776;
+        R(b, y0, W, y1 - y0, "#ffffff");
+        const X = kxTexte(c);
+        let k = 1, A, B, H;
+        for (; k > .5; k -= .06) {
+            A = X[0] ? kxCoupe(X[0], 52 * k, 800, W - 40) : [];
+            B = X[1] ? kxCoupe(X[1], (X[0] ? 37.5 : 42) * k, 400, W - 44) : [];
+            H = A.length * 57 * k + B.length * (X[0] ? 47 : 52) * k + (A.length && B.length ? 8 : 0) + (X[2] ? 66 : 0);
+            if (H <= y1 - y0 - 18)
+                break;
+        }
+        let y = y0 + (y1 - y0 - H) / 2;
+        A.forEach(t => { T(t, 300, y + 45 * k, 52 * k, 800, gd); y += 57 * k; });
+        if (A.length && B.length)
+            y += 8;
+        const zb = (X[0] ? 37.5 : 42) * k, lb = (X[0] ? 47 : 52) * k;
+        B.forEach(t => { T(t, 300, y + lb * .76, zb, 400, "#172B42"); y += lb; });
+        if (X[2]) {
+            const w = kxL(X[2], 42, 800) + 88, x = 300 - w / 2;
+            R(x, y + 9, w, 55, eco ? g : gp, 27);
+            if (eco)
+                R(x + 4, y + 13, w - 8, 47, "#ffffff", 23);
+            piece(x + 32, y + 36.5, 21);
+            T(X[2], x + 62, y + 51, 42, 800, gd, "start");
+        }
+        const yf = y1, hf = 850 - b - yf;
+        R(b, yf, W, hf, gp);
+        T([c.byEl ? "Carte d'élèves" : app, KLVL[c.lvl], c.dur].filter(Boolean).join("  •  "), 300, yf + hf / 2 + 10, 30, 600, gd, "middle", W - 30);
+        return L;
+    }
+    function kxSvg(c, cl) {
+        const f = o => {
+            if (o.k === "r")
+                return `<rect x="${o.x}" y="${o.y}" width="${o.w}" height="${o.h}" fill="${o.f}"${o.r ? ` rx="${o.r}"` : ""}/>`;
+            if (o.k === "p")
+                return `<path d="${o.d}" fill="${o.f}"${o.s ? ` stroke="${o.s}" stroke-width="${o.w}" stroke-linecap="round" stroke-linejoin="round"` : ""}${o.t ? ` transform="translate(${o.t[0]} ${o.t[1]}) scale(${o.t[2]})"` : ""}/>`;
+            if (o.k === "t")
+                return `<text x="${o.x}" y="${o.y.toFixed(1)}" font-size="${(+o.z).toFixed(1)}" font-weight="${o.w}" fill="${o.f}" text-anchor="${o.a}"${o.e ? ` style='font-family:${KX_E}'` : ""}>${esc(o.t)}</text>`;
+            if (o.k === "i")
+                return `<image x="${o.x}" y="${o.y}" width="${o.w}" height="${o.h}" href="${esc(o.src)}" xlink:href="${esc(o.src)}" preserveAspectRatio="xMidYMid meet"/>`;
+            return `<svg x="${o.x}" y="${o.y}" width="${o.w}" height="${o.h}" viewBox="${o.x} ${o.y} ${o.w} ${o.h}">${o.in.map(f).join("")}</svg>`;
+        };
+        const t = kxTexte(c);
+        return `<svg class="kx ${cl || ""} ${c.on === false ? "off" : ""}" viewBox="0 0 600 850" role="img" aria-label="${esc(`${(KFAM[c.fam] || KFAM.bonus).n}, ${c.name || "Nouvelle carte"}. ${t.filter(Boolean).join(". ")}${c.cost > 0 ? ` Coûte ${c.cost} pièces.` : ""}`)}">${kxTraits(c).map(f).join("")}</svg>`;
+    }
+    kCardHtml = function (c, o) { return c ? kxSvg(c, o && o.small ? "sm" : "") : ""; };
+    kFiche = function (c) { const x = c.cond || c.consigne, v = c.vars || c.variante; return kxSvg(c) + (x || v ? `<p class="nte-q">${x ? `<b>Consigne :</b> ${esc(x)} ` : ""}${v ? `<b>Variante :</b> ${esc(v)}` : ""}</p>` : ""); };
+
+    /* ---------- PDF à découper ---------- */
+    const kxImg = src => new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+    const kxRond = (g, x, y, w, h, r) => { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); };
+    function kxCanevas(g, L, I) {
+        L.forEach(o => {
+            g.save();
+            if (o.k === "r") {
+                g.fillStyle = o.f;
+                if (o.r) { kxRond(g, o.x, o.y, o.w, o.h, Math.min(o.r, o.h / 2)); g.fill(); }
+                else g.fillRect(o.x, o.y, o.w, o.h);
+            }
+            else if (o.k === "p") {
+                if (o.t) { g.translate(o.t[0], o.t[1]); g.scale(o.t[2], o.t[2]); }
+                const p = new Path2D(o.d);
+                if (o.f !== "none") { g.fillStyle = o.f; g.fill(p); }
+                if (o.s) { g.strokeStyle = o.s; g.lineWidth = o.w; g.lineCap = g.lineJoin = "round"; g.stroke(p); }
+            }
+            else if (o.k === "t") {
+                g.font = `${o.w} ${o.z}px ${o.e ? KX_E : KX_P}`;
+                g.fillStyle = o.f;
+                g.textAlign = o.a === "middle" ? "center" : "left";
+                g.fillText(o.t, o.x, o.y);
+            }
+            else if (o.k === "i") {
+                const i = I[o.src];
+                if (i) { const k = Math.min(o.w / i.width, o.h / i.height), w = i.width * k, h = i.height * k; g.drawImage(i, o.x + (o.w - w) / 2, o.y + (o.h - h) / 2, w, h); }
+            }
+            else { g.beginPath(); g.rect(o.x, o.y, o.w, o.h); g.clip(); kxCanevas(g, o.in, I); }
+            g.restore();
+        });
+    }
+    function kxDos(g, im) {
+        g.save();
+        kxRond(g, 0, 0, 600, 850, 40);
+        g.clip();
+        g.fillStyle = "#07346D";
+        g.fillRect(0, 0, 600, 850);
+        if (im) { const k = im.width / 720, w = 600 * k; g.drawImage(im, (im.width - w) * .62, im.height * .235, w, 600 * k, 0, 0, 600, 600); }
+        g.fillStyle = "#F59A1B";
+        g.beginPath(); g.moveTo(0, 556); g.lineTo(600, 502); g.lineTo(600, 850); g.lineTo(0, 850); g.fill();
+        g.fillStyle = "#07346D";
+        g.beginPath(); g.moveTo(0, 569); g.lineTo(600, 515); g.lineTo(600, 850); g.lineTo(0, 850); g.fill();
+        g.fillStyle = "#fff";
+        g.textAlign = "center";
+        g.font = `800 84px ${KX_P}`;
+        g.fillText("Kart'", 300, 660);
+        g.fillText("Endurance", 300, 744);
+        for (let i = 0; i < 24; i++)
+            for (let j = 0; j < 2; j++) { g.fillStyle = (i + j) % 2 ? "#052862" : "#fff"; g.fillRect(i * 25, 800 + j * 25, 25, 25); }
+        g.restore();
+    }
+    function kxPdf(eco) {
+        const C = KS().cards.filter(c => c.on !== false);
+        if (!C.length)
+            return toast("Aucune carte active.");
+        toast("Préparation des cartes…");
+        const D = C.map(c => kxTraits(c, eco)), src = {}, pol = document.fonts && document.fonts.load ? Promise.all([400, 600, 800].map(w => document.fonts.load(`${w} 40px "Atkinson Next"`))).catch(() => 0) : Promise.resolve();
+        D.forEach(L => L.forEach(o => { if (o.k === "i") src[o.src] = null; }));
+        src["img/jeu-kart-endurance.jpg"] = null;
+        return pol.then(() => Promise.all(Object.keys(src).map(s => kxImg(s).then(i => src[s] = i)))).then(() => {
+            const doc = new PDFDoc(), W = 1860, H = 2631, k = W / 210, cv = document.createElement("canvas"), g = cv.getContext("2d");
+            cv.width = W;
+            cv.height = H;
+            const page = (n, dos, nom) => {
+                g.setTransform(1, 0, 0, 1, 0, 0);
+                g.fillStyle = "#fff";
+                g.fillRect(0, 0, W, H);
+                g.strokeStyle = "#A1B4CC";
+                g.lineWidth = 2;
+                if (g.setLineDash)
+                    g.setLineDash([16, 16]);
+                for (let i = 0; i <= 3; i++) { g.beginPath(); g.moveTo((10.5 + i * 63) * k, 0); g.lineTo((10.5 + i * 63) * k, H); g.moveTo(0, (16.5 + i * 88) * k); g.lineTo(W, (16.5 + i * 88) * k); g.stroke(); }
+                if (g.setLineDash)
+                    g.setLineDash([]);
+                D.slice(n, n + 9).forEach((L, i) => {
+                    /* dos : colonnes inversées pour le recto verso, retournement sur le bord long */
+                    const q = dos ? 2 - i % 3 : i % 3;
+                    g.setTransform(k / 10, 0, 0, k / 10, (12 + q * 63) * k, (18 + Math.floor(i / 3) * 88) * k);
+                    if (dos)
+                        kxDos(g, src["img/jeu-kart-endurance.jpg"]);
+                    else
+                        kxCanevas(g, L, src);
+                });
+                const b = atob(cv.toDataURL("image/jpeg", .9).split(",")[1]), u = new Uint8Array(b.length);
+                for (let i = 0; i < b.length; i++)
+                    u[i] = b.charCodeAt(i);
+                doc.addJpeg(nom, u, W, H);
+                doc.addPage();
+                doc.image(nom, 0, 0, 210, 297);
+            };
+            for (let n = 0; n < D.length; n += 9) {
+                page(n, false, "F" + n);
+                if (!eco)
+                    page(n, true, "B" + n);
+            }
+            download(`kart-endurance_cartes${eco ? "_eco" : ""}.pdf`, doc.blob("Kart'Endurance, cartes à découper"));
+        });
+    }
+    window.addEventListener("click", e => {
+        const el = e.target.closest && e.target.closest('[data-action="kPdfCards"]');
+        if (!el || !isProf() || !ui.unlocked)
+            return;
+        e.stopPropagation();
+        const o = (c, t, d) => `<button class="jx-o2" data-action="jx" data-k="kxPdf" data-c="${c}"><b>${t}</b><span>${d}</span></button>`, L = [o("couleur", "En couleurs", "Avec le dos des cartes. Recto verso, retournement sur le bord long."), o("eco", "Économie d'encre", "Fond clair, sans dos. Se lit aussi en noir et blanc.")];
+        modal(`<div class="jx-cas"><h2>Cartes à découper</h2>${(ui.rgEco ? L.reverse() : L).join("")}<div class="jy-b"><button class="btn ghost" data-action="modalClose">Annuler</button></div></div>`, "jx-modal");
+    }, true);
+    J1.kxPdf = el => { const eco = el.dataset.c === "eco"; ui.rgEco = eco; closeModal(); kxPdf(eco); };
 
     render();
 })();

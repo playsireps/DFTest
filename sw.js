@@ -1,12 +1,37 @@
 /* Service worker – CA1 Demi-fond – N'EPS numérique – Emilie BIDAULT et Quentin DELISLE
    L'application fonctionne hors connexion. */
-const VERSION = "demi-fond-test-12";
+const VERSION = "demi-fond-test-13";
 const SHELL = [
   "./fonts/atkinson-next.woff2",
   "./img/jeu-zombie-frac.webp", "./img/jeu-zombie-frac-fond.jpg", "./img/jeu-zombie-frac-titre.jpg",
   "./img/jeu-gare-aux-loups.webp", "./img/jeu-gare-aux-loups-fond.jpg", "./img/jeu-gare-aux-loups-titre.jpg",
   "./img/jeu-run-express.webp", "./img/jeu-run-express-fond.jpg", "./img/jeu-run-express-titre.jpg",
   "./img/jeu-kart-endurance.webp", "./img/jeu-kart-endurance-fond.jpg", "./img/jeu-kart-endurance-titre.jpg",
+  "./img/kart/aspi.png",
+  "./img/kart/banane.png",
+  "./img/kart/bombe.png",
+  "./img/kart/brouillard.png",
+  "./img/kart/c1.png",
+  "./img/kart/c2.png",
+  "./img/kart/c3.png",
+  "./img/kart/c4.png",
+  "./img/kart/cbleue.png",
+  "./img/kart/champ.png",
+  "./img/kart/crouge.png",
+  "./img/kart/cverte.png",
+  "./img/kart/dore.png",
+  "./img/kart/eclair.png",
+  "./img/kart/encre.png",
+  "./img/kart/etoile.png",
+  "./img/kart/fusee.png",
+  "./img/kart/klaxon.png",
+  "./img/kart/lievre.png",
+  "./img/kart/plume.png",
+  "./img/kart/regulier.png",
+  "./img/kart/relais.png",
+  "./img/kart/stand.png",
+  "./img/kart/turbo.png",
+  "./img/jeu-kart-endurance.jpg",
   "./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/icon-180.png", "./lib/zxing-reader.js", "./lib/zxing_reader.wasm",
   /* Illustrations : WebP préchargées ; les JPEG de secours (iPad avant iOS 14) sont mis en cache au premier affichage */
   "./img/accueil-heros.webp",
