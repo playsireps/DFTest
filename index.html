@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.10 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.11 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -27799,7 +27799,7 @@ class PDFDoc {
         this.pages.forEach(c => {
             const body = c.join("\n");
             const cs = add(`<< /Length ${body.length} >>\nstream\n${body}\nendstream`);
-            kids.push(add(`<< /Type /Page /Parent ${pages} 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 ${f1} 0 R /F2 ${f2} 0 R >>${xo} >> /Contents ${cs} 0 R >>`));
+            kids.push(add(`<< /Type /Page /Parent ${pages} 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 ${f1} 0 R /F2 ${f2} 0 R >>${xo} /ExtGState << /G0 << /ca 1 >> /G1 << /ca 0.8 >> /G2 << /ca 0.62 >> >> >> /Contents ${cs} 0 R >>`));
         });
         objs[cat - 1] = `<< /Type /Catalog /Pages ${pages} 0 R >>`;
         objs[pages - 1] = `<< /Type /Pages /Kids [${kids.map(k => k + " 0 R").join(" ")}] /Count ${kids.length} >>`;
@@ -30403,7 +30403,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.10", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.11", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -39302,7 +39302,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
       <div class="jx-h"><h2>Écuries</h2><button class="btn ghost" data-action="kEcEdit" aria-pressed="${!!ui.kEcEdit}">${ui.kEcEdit ? "Terminé" : "Composer les écuries"}</button></div>
       ${ui.kEcEdit ? `<div class="jy-ed">${kEcEditor(E.E)}</div>` : `<div class="jy-eq">${E.E.map(ec => `<div style="border-left-color:${ec.color}"><b>${kyNom(E.E, ec)}</b> ${ec.members.map(m => esc(kName(m))).join(", ")}</div>`).join("")}</div>`}
       <h2 class="jy-h">Cartes, leçons et bilan</h2>${jyLiens("kTab", [["lecons", "Leçons", "Circuit, pioche, objectifs"], ["biblio", "Cartes", "Modifier, créer, imprimer"], ["bilan", "Suivi et bilan", "Ressenti, FC, classements"]])}</section>
-    ${jyDroite("kart", `<div class="jx-li"><span>Pioche</span><span><b>${(P.deck || []).length}</b> carte${pl((P.deck || []).length)} <button class="linkbtn" data-action="kReshuffle">Refaire</button></span></div>`, "")}</div></div>`;
+    ${jyDroite("kart", `<div class="jx-li"><span>Pioche</span><span><b>${(P.deck || []).length}</b> carte${pl((P.deck || []).length)} <button class="linkbtn" data-action="kReshuffle">Refaire</button></span></div>`, jyDoc("sheetPdf", 'data-v="kart"', "Fiche élève", "PDF à distribuer"))}</div></div>`;
     }
     function kyCarte(E, ec) {
         const P = E.P, pil = kPilot(ec, P.gp), s = cls().students.find(x => x.id === pil), h = P.hands[ec.id] || [], tp = ky50(E, s), abs = s && E.on.indexOf(s.id) < 0;
@@ -39392,6 +39392,137 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         $("#jyRes").innerHTML = t.dataset.kp ? kyRes(kyEtat()) : rySeg(ryEtat());
     });
     window.addEventListener("change", e => { if (jyFr(e.target)) e.stopPropagation(); }, true);
+
+    /* =================================================================
+       RÈGLES DES JEUX EN PDF : l'image du jeu en filigrane sur chaque page.
+       Textes d'origine ; seul le mode d'emploi suit les nouveaux écrans.
+       ================================================================= */
+    const RG_C = { frac: ["#256F16", "#174A0D", "#90D82D"], loups: ["#07346D", "#052862", "#F59A1B"], aventuriers: ["#0A62C4", "#07468F", "#63D3F6"], kart: ["#BC3A22", "#86240F", "#FFC2B3"] };
+    const rgTxt = t => String(t).replace(/✓/g, "V").replace(/✗/g, "X").replace(/≈/g, "~").replace(/[−–]/g, "-").replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{200D}]/gu, "").replace(/ {2,}/g, " ").replace(/ ([.,])/g, "$1").trim();
+    SHEETS.frac.app = [
+        "Préparer : choisir la mission, « Court » ou « Long », puis la forme (30/30, 15/15, 8 × 200 m, pyramides…). « Régler plus finement » change la durée ou la distance, les répétitions, le % de VMA, la récupération et les séries.",
+        "La cible de chaque élève est calculée d'après sa VMA et affichée sur sa tuile : distance à parcourir (forme en temps) ou temps à réaliser (forme en distance).",
+        "Départ : le minuteur enchaîne fuites et planques, avec les bips des 3 dernières secondes, le grognement et le coup de sifflet. Les messages radio sont lus à voix haute si la case est cochée.",
+        "Après chaque fuite, toucher la tuile de l'élève : échappé, griffé, rattrapé, puis vide. « Tous échappés » note toute la classe ; il reste à corriger les exceptions. « Annuler » revient en arrière.",
+        "Appui long sur une tuile, ou « Cas particulier » : petite forme (cibles à -10 % de VMA), zombie chasseur (cibles à +10 %), abandon, correction des fuites passées.",
+        "L'infection et l'antidote se calculent tout seuls. Chaque fuite réussie rapporte une ressource ; les constructions se débloquent à 15, 35, 55, 75 et 90 % des ressources possibles.",
+        "« Montrer aux élèves » affiche le temps et le camp en grand, sans aucun nom. « Piste » affiche la piste à côté des tuiles.",
+        "Le % de cibles atteintes compte dans l'évaluation (critère « cibles des fractionnés »), et l'abandon dans « exercices sans abandon »."
+    ];
+    SHEETS.loups.app = SHEETS.loups.app.map(t => /^Animer/.test(rgTxt(t)) ? "Préparer : choisir la leçon, ajuster le nombre de rôles (répartition conseillée), tirer au hasard, puis « Passer la tablette » : chaque élève voit son rôle 5 s." : /^Tableau du village/.test(rgTxt(t)) ? "Jouer : le minuteur enchaîne nuits et jours avec le signal et les annonces vocales. Onglet Village : toucher un nom change son statut (humain, mordu, guéri, révélé), toucher « Vote » change son droit de vote. « Voir les rôles » est protégé par le code. Onglet Vote : à main levée ou secret, avec révélation de la carte. Onglet Défis : réussis, ratés, missions tirées au hasard. Onglet Indices et journal : journal horodaté exportable. « Montrer aux élèves » affiche le temps en grand, sans nom ni rôle." : t);
+    SHEETS.aventuriers.app = SHEETS.aventuriers.app.map(t => /^Avant la partie/.test(rgTxt(t)) ? t.replace("Avant la partie", "Préparer") : /^Pendant la partie/.test(rgTxt(t)) ? "Jouer : 1. toucher l'équipe qui vient saisir, 2. toucher le coureur, 3. toucher sur la carte une ligne du nombre de tronçons courus, puis confirmer. « Équipe suivante » revient à toutes les équipes." : /^Le classement/.test(rgTxt(t)) ? t + " « Montrer aux élèves » l'affiche en grand, sans nom d'élève." : t);
+    SHEETS.kart.app = SHEETS.kart.app.map(t => /^Jouer/.test(rgTxt(t)) ? "Préparer : choisir la leçon, le % de VMA, l'intervalle du bip et la durée de la manche. « Composer les écuries » permet de changer les noms, couleurs, élèves et VMA." : /^Pour chaque écurie/.test(rgTxt(t)) ? "Jouer : pour chaque écurie, le pilote du Grand Prix et son temps au 50 m, avec « Passage +1 », « Tour parfait » (+1 et tirage d'une carte) et « Ressenti +2 ». Toucher le nom de l'écurie : pièces de chaque élève, cartes en main (jouer ou défausser) et fair-play. « GP suivant » fait tourner les rôles. « Annuler » revient en arrière." : t);
+    const rgOctets = n => fetch(`img/${n}.jpg`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(b => new Uint8Array(b));
+    function rgPdf(kind, fond, titre, z, eleve) {
+        const F = SHEETS[kind], C = RG_C[kind], doc = new PDFDoc(), M = 14, CW = 182, BAS = 282, haut = 56;
+        doc.addJpeg("Logo", Uint8Array.from(atob(LOGO_B64), ch => ch.charCodeAt(0)), 440, 440);
+        /* Sans fond : version économie d'encre, page et bandeau blancs */
+        const eco = !fond, enc = eco ? C[0] : "#ffffff";
+        if (!eco)
+            doc.addJpeg("Fond", fond, 1024, 1448);
+        doc.addJpeg("Titre", titre, 1024, 646);
+        const page = doc.addPage, voile = (g, f) => { doc.c.push("/" + g + " gs"); f(); doc.c.push("/G0 gs"); };
+        doc.addPage = function () { page.call(doc); if (!eco) doc.image("Fond", 0, 0, 210, 297); return doc; };
+        doc.addPage();
+        {
+            doc.image("Titre", 120, 0, 90, 56.8);
+            doc.fill("#ffffff").poly([[0, 0], [139, 0], [123, haut + .8], [0, haut + .8]], true, "F");
+            doc.fill(eco ? "#ffffff" : C[0]).poly([[0, 0], [136.5, 0], [120.5, haut + .8], [0, haut + .8]], true, "F");
+            doc.fill(C[2]).rect(0, haut, 210, 2, "F");
+            doc.fill("#ffffff").rrect(M, 7, 17, 17, 3.6, "F");
+            doc.image("Logo", M + 1, 8, 15, 15);
+            doc.text(eleve ? "Fiche élève" : "Règles du jeu", M + 21, 14.6, { size: 11, bold: true, color: enc });
+            doc.text(eleve ? "Je lis, puis je joue" : "et mode d'emploi", M + 21, 20, { size: 10, color: enc });
+            const T = F.t.split(" · ");
+            doc.text(rgTxt(T[0]), M, 40, { size: 27, bold: true, color: enc, max: 106 });
+            doc.text(T[1] ? rgTxt(T[1]).replace(/^./, x => x.toUpperCase()) : "CA1 Demi-fond", M, 48, { size: 11.5, color: enc, max: 100 });
+        }
+        let y = haut + 7;
+        /* Coupe aux espaces simples : « mot » et « mot : » restent entiers */
+        const coupe = (t, w) => { const R = []; let c = ""; t.replace(/« /g, "«\u00a0").replace(/ ([»:;!?%])/g, "\u00a0$1").split(" ").forEach(m => { const q = c ? c + " " + m : m; if (c && doc.tw(q, z, false) > w) { R.push(c); c = m; } else c = q; }); if (c) R.push(c); return R; }, lh = z * .473;
+        /* Encadré blanc légèrement transparent : le filigrane reste visible, le texte reste net */
+        const bloc = (t, lignes, num) => {
+            const L = [];
+            lignes.forEach((x, i) => coupe(rgTxt(x), CW - 17).forEach((l, j) => L.push([j ? "" : num ? (i + 1) + "." : num === null ? "" : "•", l])));
+            const h = 7.6 + z * .11 + L.length * lh + .8, dx = num === null ? 6 : 10.5;
+            if (y + h > BAS) {
+                doc.addPage();
+                y = 16;
+                doc.coupure = (doc.coupure || "") + t;
+            }
+            voile("G1", () => doc.fill("#ffffff").rect(M, y, CW, h, "F"));
+            if (eco)
+                doc.stroke("#C3CFDC").lw(.3).rect(M, y, CW, h, "S");
+            doc.fill(C[0]).rect(M, y, 1.6, h, "F");
+            doc.text(t, M + 6, y + 5.6, { size: z + 1.4, bold: true, color: C[0] });
+            L.forEach((l, i) => { if (l[0]) doc.text(l[0], M + 6, y + 6.3 + lh + i * lh, { size: z, bold: true, color: C[0] }); doc.text(l[1], M + dx, y + 6.3 + lh + i * lh, { size: z }); });
+            y += h + 3;
+        };
+        bloc("But du jeu", [F.but], null);
+        bloc("Organisation", F.orga);
+        bloc("Déroulement", F.der, true);
+        bloc("Règles et points", F.regles);
+        bloc("Rôles", F.roles);
+        bloc("Pour réussir", F.reussir);
+        if (F.variantes)
+            bloc("Variantes pour adapter le jeu", F.variantes);
+        if (F.app && !eleve)
+            bloc("Dans l'application", F.app);
+        /* Zombie Frac' : les cibles de la classe, comme avant */
+        const E = sortStudents(runners(), "nom").filter(s => s.vma);
+        if (kind === "frac" && E.length) {
+            const c = exData("frac").cfg, U = Array.from(new Set(fracReps(c))).slice(0, 5), l5 = 5.2, W = [50, 18, 14].concat(U.map(() => (CW - 82) / U.length)), H = ["Élève", "VMA", "%"].concat(U.map(v => c.mode === "dist" ? v + " m" : durLabel(v)));
+            const tete = () => { doc.fill(C[0]).rect(M, y, CW, 6, "F"); let x = M; H.forEach((t, i) => { doc.text(t, x + 2, y + 4.2, { size: 8, bold: true, color: "#ffffff", max: W[i] - 3 }); x += W[i]; }); y += 6; };
+            if (y + 30 > BAS) {
+                doc.addPage();
+                y = 16;
+            }
+            voile("G1", () => doc.fill("#ffffff").rect(M, y, CW, 8, "F"));
+            doc.text("Cibles de la classe : " + rgTxt(fracSummary(c)), M + 2, y + 5.4, { size: 9.5, bold: true, color: C[0], max: CW - 4 });
+            y += 8;
+            tete();
+            E.forEach((s, i) => {
+                if (y + l5 > BAS) {
+                    doc.addPage();
+                    y = 16;
+                    tete();
+                }
+                voile(eco ? "G0" : i % 2 ? "G2" : "G1", () => doc.fill(eco && i % 2 ? "#F1F5F9" : "#ffffff").rect(M, y, CW, l5, "F"));
+                let x = M;
+                [s.prenom + " " + s.nom, fmt(s.vma), fracPct(c, s.id) + " %"].concat(U.map(v => fracTarget(c, v, s).txt)).forEach((v, j) => { doc.text(String(v), x + 2, y + 3.75, { size: 8.4, bold: j === 0, max: W[j] - 3 }); x += W[j]; });
+                y += l5;
+            });
+        }
+        const N = doc.pages.length;
+        doc.pages.forEach((c, i) => {
+            doc.c = c;
+            voile("G1", () => doc.fill("#ffffff").rect(0, 286, 210, 11, "F"));
+            doc.fill(C[0]).rect(0, 286, 210, .7, "F");
+            doc.text(`N'EPS numérique · CA1 Demi-fond · ${rgTxt(F.t.split(" · ")[0])}${eleve ? " · fiche élève" : ""}`, M, 292, { size: 8, color: C[1] });
+            doc.text(`page ${i + 1} / ${N}`, 196, 292, { size: 8, color: C[1], align: "right" });
+        });
+        return doc;
+    }
+    /* Le choix se fait à chaque impression ; le dernier est proposé en premier */
+    window.addEventListener("click", e => {
+        const el = e.target.closest && e.target.closest('[data-action="rulesPdf"],[data-action="sheetPdf"]'), k = el && el.dataset.v;
+        if (!el || el.disabled || !RG_C[k] || !isProf() || !ui.unlocked)
+            return;
+        e.stopPropagation();
+        const f = el.dataset.action === "sheetPdf", o = (c, t, d) => `<button class="jx-o2" data-action="jx" data-k="rgPdf" data-v="${k}" data-c="${c}" data-f="${f ? 1 : ""}"><b>${t}</b><span>${d}</span></button>`, L = [o("couleur", "En couleurs", "Image du jeu en filigrane. Pour l'écran ou l'affichage."), o("eco", "Économie d'encre", "Page blanche avec le bandeau illustré. Pour les photocopies.")];
+        modal(`<div class="jx-cas"><h2>${f ? "Fiche élève" : "Règles"} de ${rgTxt(SHEETS[k].t.split(" · ")[0])}</h2>${(ui.rgEco ? L.reverse() : L).join("")}<div class="jy-b"><button class="btn ghost" data-action="modalClose">Annuler</button></div></div>`, "jx-modal");
+    }, true);
+    J1.rgPdf = el => {
+        const k = el.dataset.v, f = !!el.dataset.f, eco = el.dataset.c === "eco", n = JX_ILL[k][0];
+        ui.rgEco = eco;
+        closeModal();
+        /* Si l'image manque, le PDF sort quand même, dans sa version d'origine */
+        Promise.all([eco ? null : rgOctets(n + "-fond"), rgOctets(n + "-titre")]).then(r => {
+            /* Le texte le plus grand possible, sans ajouter de page ni déplacer un encadré sur la suivante */
+            const D = [9.2, 9.6, 10, 10.4, 10.8, 11.2, 11.6, 12].map(z => rgPdf(k, r[0], r[1], z, f)), p = D[0].pages.length;
+            return D.filter(d => d.pages.length === p && d.coupure === D[0].coupure).pop().blob(f ? "Fiche élève" : "Règles du jeu");
+        }).catch(() => buildSheetsPdf([k], f ? {} : { guide: true })).then(b => download(`${f ? "fiche" : "regles"}_${k}${eco ? "_eco" : ""}.pdf`, b));
+    };
 
     render();
 })();
