@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.16 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.17 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2220,6 +2220,7 @@ body.nt.hc .jy-t.e0 button:first-child *,body.nt.hc .jy-t.e2 button:first-child 
 @media (min-aspect-ratio:4/3) and (max-height:500px){.nt[data-jeu] .jx-show .jx-s2 p{font-size:9vmin}.nt[data-jeu] .jx-show .jx-s2 .ap{font-size:4.6vmin}.nt[data-jeu] .jx-show .jx-s3 p{margin-bottom:4px}.nt[data-jeu] .jx-show .jy-rg span{margin-bottom:3px;padding:2px 8px;font-size:13px}.nt[data-jeu] .jx-show{padding-top:20px;padding-bottom:6px}}
 @media (min-aspect-ratio:4/3) and (max-height:500px){.nt[data-jeu] .jx-show .jx-s1 .btn{min-height:36px!important;height:36px;min-width:0!important;padding:0 12px!important;font-size:13px!important}.nt[data-jeu] .jx-show .jx-s1 span,.nt[data-jeu] .jx-show .jx-s1 b{white-space:nowrap}}
 @media (min-aspect-ratio:4/3) and (min-height:900px){.nt[data-jeu]:not(.hc) .jx-show .jx-s1{font-size:3.1vmin}.nt[data-jeu] .jx-show .jx-s1 .btn{min-height:5.6vmin!important;padding:0 2.4vmin!important;font-size:2.2vmin!important}}
+.lx-k{margin:0 0 10px 16px}.lx-k select{width:100%}.lx-k .nte-ck{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;min-height:44px;margin-top:4px}.lx-k input{margin-right:8px}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30440,7 +30441,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.16", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.17", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -39339,7 +39340,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
       <div class="jx-h"><h2>Écuries</h2><button class="btn ghost" data-action="kEcEdit" aria-pressed="${!!ui.kEcEdit}">${ui.kEcEdit ? "Terminé" : "Composer les écuries"}</button></div>
       ${ui.kEcEdit ? `<div class="jy-ed">${kEcEditor(E.E)}</div>` : `<div class="jy-eq">${E.E.map(ec => `<div style="border-left-color:${ec.color}"><b>${kyNom(E.E, ec)}</b> ${ec.members.map(m => esc(kName(m))).join(", ")}</div>`).join("")}</div>`}
       <h2 class="jy-h">Cartes, leçons et bilan</h2>${jyLiens("kTab", [["lecons", "Leçons", "Circuit, pioche, objectifs"], ["biblio", "Cartes", "Modifier, créer, imprimer"], ["bilan", "Suivi et bilan", "Ressenti, FC, classements"]])}</section>
-    ${jyDroite("kart", `<div class="jx-li"><span>Pioche</span><span><b>${(P.deck || []).length}</b> carte${pl((P.deck || []).length)} <button class="linkbtn" data-action="kReshuffle">Refaire</button></span></div>`, jyDoc("sheetPdf", 'data-v="kart"', "Fiche élève", "PDF à distribuer"))}</div></div>`;
+    ${jyDroite("kart", `<div class="jx-li"><span>Pioche</span><span><b>${(P.deck || []).length}</b> carte${pl((P.deck || []).length)} <button class="linkbtn" data-action="kReshuffle">Refaire</button></span></div>`, jyDoc("sheetPdf", 'data-v="kart"', "Fiche élève", "PDF à distribuer") + jyDoc("kPdfCards", "", "Cartes à découper", "Pioche de la leçon ou toutes les cartes"))}</div></div>`;
     }
     function kyCarte(E, ec) {
         const P = E.P, pil = kPilot(ec, P.gp), s = cls().students.find(x => x.id === pil), h = P.hands[ec.id] || [], tp = ky50(E, s), abs = s && E.on.indexOf(s.id) < 0;
@@ -39877,12 +39878,6 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
             for (let j = 0; j < 2; j++) { g.fillStyle = (i + j) % 2 ? "#052862" : "#fff"; g.fillRect(i * 25, 800 + j * 25, 25, 25); }
         g.restore();
     }
-    function kxPdf(eco) {
-        const C = KS().cards.filter(c => c.on !== false);
-        if (!C.length)
-            return toast("Aucune carte active.");
-        kxFeuilles(C.map(c => kxTraits(c, eco)), eco ? null : kxDos, "img/jeu-kart-endurance.jpg", `kart-endurance_cartes${eco ? "_eco" : ""}.pdf`, "Kart'Endurance, cartes à découper");
-    }
     function kxFeuilles(D, dosF, fond, fichier, titre) {
         toast("Préparation des cartes…");
         const src = {}, pol = document.fonts && document.fonts.load ? Promise.all([400, 600, 800].map(w => document.fonts.load(`${w} 40px "Atkinson Next"`))).catch(() => 0) : Promise.resolve();
@@ -39932,10 +39927,57 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         if (!el || !isProf() || !ui.unlocked)
             return;
         e.stopPropagation();
-        const o = (c, t, d) => `<button class="jx-o2" data-action="jx" data-k="kxPdf" data-c="${c}"><b>${t}</b><span>${d}</span></button>`, L = [o("couleur", "En couleurs", "Avec le dos des cartes. Recto verso, retournement sur le bord long."), o("eco", "Économie d'encre", "Fond clair, sans dos. Se lit aussi en noir et blanc.")];
-        modal(`<div class="jx-cas"><h2>Cartes à découper</h2>${(ui.rgEco ? L.reverse() : L).join("")}<div class="jy-b"><button class="btn ghost" data-action="modalClose">Annuler</button></div></div>`, "jx-modal");
+        const l = ui.kTab === "lecons" ? ui.kL : kSess().lesson;
+        ui.kxP = { q: ui.kTab === "biblio" ? "tout" : "lecon", l: KS().lessons.some(x => x.id === l) ? l : (KS().lessons[0] || {}).id, c: null };
+        kxChoix();
     }, true);
-    J1.kxPdf = el => { const eco = el.dataset.c === "eco"; ui.rgEco = eco; closeModal(); kxPdf(eco); };
+    /* pioche d'une leçon : mêmes cartes et même nombre d'exemplaires que le tirage, dans l'ordre de la page Cartes */
+    function kxPioche(L) {
+        const n = L && L.cards || {};
+        return KS().cards.filter(c => c.on !== false && c.fam !== "circuit" && n[c.id] > 0).map(c => [c, n[c.id]]);
+    }
+    /* carte Circuit : cochée d'office seulement si elle ne coûte pas une feuille de plus */
+    const kxAvecC = (X, L) => X.c == null ? kxPioche(L).reduce((a, x) => a + x[1], 0) % 9 > 0 : X.c;
+    function kxListe() {
+        const X = ui.kxP, A = KS().cards.filter(c => c.on !== false);
+        if (X.q !== "lecon")
+            return A;
+        const L = KS().lessons.find(l => l.id === X.l), C = [], z = L && kxAvecC(X, L) && kCard(L.circuit);
+        kxPioche(L).forEach(x => { for (let i = 0; i < x[1]; i++) C.push(x[0]); });
+        if (z)
+            C.push(z);
+        return C;
+    }
+    function kxChoix() {
+        const X = ui.kxP, Ls = KS().lessons, L = Ls.find(l => l.id === X.l), R = kxPioche(L), n = R.reduce((a, x) => a + x[1], 0), na = KS().cards.filter(c => c.on !== false).length, z = L && kCard(L.circuit), N = kxListe().length, f = Math.ceil(N / 9);
+        const fam = Object.keys(KFAM).map(k => [KFAM[k].n, R.filter(x => x[0].fam === k).reduce((a, x) => a + x[1], 0)]).filter(x => x[1]).map(x => `${x[0]} × ${x[1]}`).join(", ");
+        const o = (v, t, d, dis) => `<button class="jx-o2" data-action="jx" data-k="kxQ" data-c="${v}" aria-pressed="${X.q === v}" ${dis ? "disabled" : ""}><b>${t}</b><span>${d}</span></button>`;
+        const b = (c, t, v) => `<button class="btn ${v ? "green" : ""}" data-action="jx" data-k="kxPdf" data-c="${c}" ${N ? "" : "disabled"}>${t}</button>`;
+        modal(`<div class="jx-cas lx-c"><h2>Cartes à découper</h2>
+          ${o("lecon", "La pioche d'une leçon", n ? `${n} carte${pl(n)}, en bon nombre : ${fam}` : "Cette leçon n'a pas de carte dans sa pioche.", !Ls.length)}
+          ${X.q === "lecon" ? `<div class="lx-k"><label class="f">Leçon<select id="kxLecon">${Ls.map((l, i) => `<option value="${l.id}" ${l.id === X.l ? "selected" : ""}>S${i + 1}, ${esc(l.title)}</option>`).join("")}</select></label>${z ? `<label class="nte-ck"><input type="checkbox" id="kxCirc" ${kxAvecC(X, L) ? "checked" : ""}> Ajouter la carte ${esc(z.name)}</label>` : ""}</div>` : ""}
+          ${o("tout", "Toutes les cartes", `${na} carte${pl(na)}, un exemplaire de chaque`, !na)}
+          <p class="nte-q"><b>${N} carte${pl(N)}, ${f} feuille${pl(f)}.</b> En couleurs : dos illustré, recto verso, retournement sur le bord long. Économie d'encre : recto seul, lisible en noir et blanc. Taille réelle (100 %).</p>
+          <div class="jy-b">${b("couleur", "En couleurs", !ui.rgEco)}${b("eco", "Économie d'encre", ui.rgEco)}<button class="btn ghost" data-action="modalClose">Annuler</button></div></div>`, "jx-modal");
+    }
+    window.addEventListener("change", e => {
+        const t = e.target;
+        if (!ui.kxP || t.id !== "kxLecon" && t.id !== "kxCirc")
+            return;
+        if (t.id === "kxLecon")
+            ui.kxP.l = t.value;
+        else
+            ui.kxP.c = t.checked;
+        kxChoix();
+    }, true);
+    J1.kxQ = el => { ui.kxP.q = el.dataset.c; kxChoix(); };
+    J1.kxPdf = el => {
+        const eco = el.dataset.c === "eco", vu = {}, C = kxListe();
+        ui.rgEco = eco;
+        closeModal();
+        if (C.length)
+            kxFeuilles(C.map(c => vu[c.id] = vu[c.id] || kxTraits(c, eco)), eco ? null : kxDos, "img/jeu-kart-endurance.jpg", `kart-endurance_${ui.kxP.q === "lecon" ? "pioche" : "cartes"}${eco ? "_eco" : ""}.pdf`, "Kart'Endurance, cartes à découper");
+    };
 
     /* =================================================================
        CARTES DE GARE AUX LOUPS : même principe. Tout est au recto, le dos est identique pour garder le rôle secret.
