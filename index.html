@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.13 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.14 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2189,6 +2189,12 @@ body.nt.hc .jy-t.e0 button:first-child *,body.nt.hc .jy-t.e2 button:first-child 
 .k-flip{width:270px}.k-flip-in{width:270px;aspect-ratio:600/850;height:382px}.k-back{background:#07346D url(img/jeu-kart-endurance.jpg) 60% 40%/cover;justify-content:flex-end;font-size:0;overflow:hidden}.k-back b{width:100%;padding:14px 0;background:#07346D;border-top:5px solid #F59A1B;font-size:20px;text-align:center}
 .jy-mv{display:block;width:84px;margin-right:12px;-webkit-flex:none;flex:none}
 @media (max-width:620px){[data-jeu=kart] .gf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+[data-jeu=loups] .gf-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}[data-jeu=loups] .kc-cell .nte-q{margin:8px 0 0}
+@media (max-width:620px){[data-jeu=loups] .gf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lgc.lx{aspect-ratio:600/850;max-width:280px;height:auto}.lx .lgc-f{padding:0;background:none;box-shadow:none;border-radius:0;display:block}.lx .lgc-in{padding-bottom:141.67%;height:0}
+.lx .lgc-b{border:0;padding:0!important;border-radius:16px;overflow:hidden;background:#07346D url(img/jeu-gare-aux-loups.jpg) 50% 6%/112% auto no-repeat;justify-content:flex-end}.lx .lgc-b b{width:100%;padding:14px 0 18px;background:#07346D;border-top:5px solid #F59A1B;color:#fff!important;font-size:26px!important;line-height:1.15}
+.lg-reveal .kx{max-height:62vh}
+.lx-c .jx-o2[aria-pressed=true]{border-color:#07346D!important;background:#E6EEF8!important;color:#07346D!important}.lx-c .jx-o2[aria-pressed=true] *{color:inherit!important}.lx-r{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;margin:0 0 10px 16px}.lx-r>span{-webkit-flex:1;flex:1;font-size:15px}.lx-r>b{min-width:42px;text-align:center;font-size:20px}.lx-r .btn{min-width:48px}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30409,7 +30415,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.13", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.14", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -39147,7 +39153,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
       <div class="jy-b"><button class="btn ${E.tires ? "ghost" : "green"}" data-action="lgDeal">${E.tires ? "Refaire le tirage" : "Tirer les rôles au hasard"}</button><button class="btn ghost" data-action="lgPass" ${E.tires ? "" : "disabled"}>Passer la tablette</button><button class="btn ghost" data-action="lgSuggestBtn">Répartition conseillée</button></div>
       <p class="nte-q">Conseil : un loup pour 5 à 6 élèves, un gardien du temps pour 6 coureurs. ${E.tires ? `Rôles vus : ${vus} sur ${E.tires}.` : "Les rôles ne sont pas encore tirés."}</p>
       <h2 class="jy-h">Cartes, leçons et suivi</h2>${jyLiens("lgTab", [["lecons", "Leçons", "Nuits, cartes, objectifs"], ["cartes", "Cartes", "Rôles, défis, règles"], ["plots", "Plots par signal", "L'allure de chacun"], ["grilles", "Grilles", "Gardiens du temps, carnet"], ["params", "Paramètres", "Signal, tolérance, sons"]])}</section>
-    ${jyDroite("loups", `<label class="nte-ck jx-li"><input type="checkbox" id="lgVoice" ${LG().voice ? "checked" : ""}> Annonces à voix haute</label>${jyDoc("lgTest", "", "Tester le signal", `Toutes les ${LG().sig} secondes pendant la nuit`)}`, jyDoc("sheetPdf", 'data-v="loups"', "Fiche élève", "PDF à distribuer") + (L ? jyDoc("lgFiche", `data-id="${L.id}"`, "Fiche de séance", "PDF de la leçon choisie") : ""))}</div></div>`;
+    ${jyDroite("loups", `<label class="nte-ck jx-li"><input type="checkbox" id="lgVoice" ${LG().voice ? "checked" : ""}> Annonces à voix haute</label>${jyDoc("lgTest", "", "Tester le signal", `Toutes les ${LG().sig} secondes pendant la nuit`)}`, jyDoc("sheetPdf", 'data-v="loups"', "Fiche élève", "PDF à distribuer") + (L ? jyDoc("lgFiche", `data-id="${L.id}"`, "Fiche de séance", "PDF de la leçon choisie") : "") + jyDoc("lgPdfCards", "", "Cartes à imprimer", "Rôles de la partie, défis, missions"))}</div></div>`;
     }
     function lyTuile(E, s, plots) {
         const stt = E.P.status[s.id] || "humain", S1 = LY_ST[stt], v = lgVoteRight(E.P, s.id), c = lgCard(E.P.roles[s.id]), voit = ui.lgSecret || stt === "revele", loup = ui.lgSecret && lgCampOf(E.P, s.id) === "loups", n = plots[s.id];
@@ -39774,7 +39780,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         T([c.byEl ? "Carte d'élèves" : app, KLVL[c.lvl], c.dur].filter(Boolean).join("  •  "), 300, yf + hf / 2 + 10, 30, 600, gd, "middle", W - 30);
         return L;
     }
-    function kxSvg(c, cl) {
+    function kxVue(L, cl, nom) {
         const f = o => {
             if (o.k === "r")
                 return `<rect x="${o.x}" y="${o.y}" width="${o.w}" height="${o.h}" fill="${o.f}"${o.r ? ` rx="${o.r}"` : ""}/>`;
@@ -39786,9 +39792,9 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
                 return `<image x="${o.x}" y="${o.y}" width="${o.w}" height="${o.h}" href="${esc(o.src)}" xlink:href="${esc(o.src)}" preserveAspectRatio="xMidYMid meet"/>`;
             return `<svg x="${o.x}" y="${o.y}" width="${o.w}" height="${o.h}" viewBox="${o.x} ${o.y} ${o.w} ${o.h}">${o.in.map(f).join("")}</svg>`;
         };
-        const t = kxTexte(c);
-        return `<svg class="kx ${cl || ""} ${c.on === false ? "off" : ""}" viewBox="0 0 600 850" role="img" aria-label="${esc(`${(KFAM[c.fam] || KFAM.bonus).n}, ${c.name || "Nouvelle carte"}. ${t.filter(Boolean).join(". ")}${c.cost > 0 ? ` Coûte ${c.cost} pièces.` : ""}`)}">${kxTraits(c).map(f).join("")}</svg>`;
+        return `<svg class="kx ${cl}" viewBox="0 0 600 850" role="img" aria-label="${esc(nom)}">${L.map(f).join("")}</svg>`;
     }
+    const kxSvg = (c, cl) => kxVue(kxTraits(c), `${cl || ""} ${c.on === false ? "off" : ""}`, `${(KFAM[c.fam] || KFAM.bonus).n}, ${c.name || "Nouvelle carte"}. ${kxTexte(c).filter(Boolean).join(". ")}${c.cost > 0 ? ` Coûte ${c.cost} pièces.` : ""}`);
     kCardHtml = function (c, o) { return c ? kxSvg(c, o && o.small ? "sm" : "") : ""; };
     kFiche = function (c) { const x = c.cond || c.consigne, v = c.vars || c.variante; return kxSvg(c) + (x || v ? `<p class="nte-q">${x ? `<b>Consigne :</b> ${esc(x)} ` : ""}${v ? `<b>Variante :</b> ${esc(v)}` : ""}</p>` : ""); };
 
@@ -39847,10 +39853,13 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         const C = KS().cards.filter(c => c.on !== false);
         if (!C.length)
             return toast("Aucune carte active.");
+        kxFeuilles(C.map(c => kxTraits(c, eco)), eco ? null : kxDos, "img/jeu-kart-endurance.jpg", `kart-endurance_cartes${eco ? "_eco" : ""}.pdf`, "Kart'Endurance, cartes à découper");
+    }
+    function kxFeuilles(D, dosF, fond, fichier, titre) {
         toast("Préparation des cartes…");
-        const D = C.map(c => kxTraits(c, eco)), src = {}, pol = document.fonts && document.fonts.load ? Promise.all([400, 600, 800].map(w => document.fonts.load(`${w} 40px "Atkinson Next"`))).catch(() => 0) : Promise.resolve();
+        const src = {}, pol = document.fonts && document.fonts.load ? Promise.all([400, 600, 800].map(w => document.fonts.load(`${w} 40px "Atkinson Next"`))).catch(() => 0) : Promise.resolve();
         D.forEach(L => L.forEach(o => { if (o.k === "i") src[o.src] = null; }));
-        src["img/jeu-kart-endurance.jpg"] = null;
+        src[fond] = null;
         return pol.then(() => Promise.all(Object.keys(src).map(s => kxImg(s).then(i => src[s] = i)))).then(() => {
             const doc = new PDFDoc(), W = 1860, H = 2631, k = W / 210, cv = document.createElement("canvas"), g = cv.getContext("2d");
             cv.width = W;
@@ -39871,7 +39880,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
                     const q = dos ? 2 - i % 3 : i % 3;
                     g.setTransform(k / 10, 0, 0, k / 10, (12 + q * 63) * k, (18 + Math.floor(i / 3) * 88) * k);
                     if (dos)
-                        kxDos(g, src["img/jeu-kart-endurance.jpg"]);
+                        dosF(g, src[fond]);
                     else
                         kxCanevas(g, L, src);
                 });
@@ -39884,10 +39893,10 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
             };
             for (let n = 0; n < D.length; n += 9) {
                 page(n, false, "F" + n);
-                if (!eco)
+                if (dosF)
                     page(n, true, "B" + n);
             }
-            download(`kart-endurance_cartes${eco ? "_eco" : ""}.pdf`, doc.blob("Kart'Endurance, cartes à découper"));
+            download(fichier, doc.blob(titre));
         });
     }
     window.addEventListener("click", e => {
@@ -39899,6 +39908,213 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         modal(`<div class="jx-cas"><h2>Cartes à découper</h2>${(ui.rgEco ? L.reverse() : L).join("")}<div class="jy-b"><button class="btn ghost" data-action="modalClose">Annuler</button></div></div>`, "jx-modal");
     }, true);
     J1.kxPdf = el => { const eco = el.dataset.c === "eco"; ui.rgEco = eco; closeModal(); kxPdf(eco); };
+
+    /* =================================================================
+       CARTES DE GARE AUX LOUPS : même principe. Tout est au recto, le dos est identique pour garder le rôle secret.
+       ================================================================= */
+    const LX_C = { loups: KX_F.circuit, humains: KX_F.bonus, neutre: ["#B4560A", "#7A3904", "#FDF0DC", "#F7C948", "#D27A1E"] };
+    const LX_T = { role: "Rôle", defi: "Défi", regle: "Règle", mission: "Mission" };
+    const LX_S = { loups: "M27 6a15 15 0 1 0 8 22A13 13 0 0 1 27 6z", humains: "M5 20L20 6l15 14M10 17v17h20V17M17 34V24h6v10", neutre: "M20 6v28M11 34h18M8 11h24M8 11l-5 12h10zM32 11l-5 12h10z" };
+    /* titre court et illustration : seulement si la règle ou l'icône sont encore celles d'origine */
+    const LX_H = { loup: "Mords sans te trahir", villageois: "Cours, observe, vote", voyante: "Regarde une carte", sorciere: "Deux potions", chasseur: "Démasque un loup", gardien: "Chronomètre et note", maire: "Mène le débat", lievre: "Guide l'allure", morsure: "Au plot à chaque signal", hurlement: "Cours sans repères", traque: "Rejoins ta cible", lune: "Tout le village à 100 %", mission: "Une mission cachée", balle: "Relais à trois", "voyante-d": "Pile sur le plot", tir: "Finir plus vite", potions: "Vie ou mort", oeil: "Repère les indices", bucher: "Le vote du jour", contamination: "Personne n'est éliminé", accusation: "Une preuve de course", etoile: "Bonus de la classe", m1: "Accélère, puis reviens", m2: "Colle un autre loup", m3: "Un plot d'avance", m4: "Ralentis, puis rattrape", m5: "Double, puis laisse passer" };
+    const LX_I = { "🐺": "loup", "👤": "villageois", "🔮": "voyante", "🧪": "sorciere", "🏹": "chasseur", "⏱️": "gardien", "🎩": "maire", "🐇": "lievre", "🌕": "hurlement", "🐾": "traque", "🔴": "lune", "🤫": "mission", "🥈": "balle", "👁️": "oeil", "🔥": "bucher", "🧛": "contamination", "🗣️": "accusation", "⭐": "etoile" };
+    let lxOrig = null;
+    const lxCle = c => { const m = c.type === "mission" && /^Mission ([1-5])$/.exec(c.titre || ""); return m ? "m" + m[1] : c.key || ""; };
+    function lxDef() {
+        if (!lxOrig) {
+            lxOrig = {};
+            lgDefaultCards().forEach(c => { lxOrig[lxCle(c)] = c; });
+        }
+        return lxOrig;
+    }
+    function lxCoul(c) {
+        const h = String(c.color || "").toUpperCase();
+        if (h === "#8B1A1A")
+            return KX_F.malus;
+        if (!/^#[0-9A-F]{6}$/.test(h) || ["#2B1E5C", "#3F7D3A", "#B8860B", "#9C6B12"].indexOf(h) >= 0)
+            return LX_C[c.camp] || LX_C.neutre;
+        return [h, kxMix(h, .35, 0), kxMix(h, .88, 255), kxMix(h, .5, 255), kxMix(h, .2, 255)];
+    }
+    function lxTraits(c, eco, z) {
+        z = z || 0;
+        const K = lxCoul(c), g = K[0], gd = K[1], gp = K[2], gv = K[3], g2 = K[4], L = [], b = eco ? 24 : 12, W = 600 - 2 * b, cle = lxCle(c), or = lxDef()[cle], camp = LG_CAMPS[c.camp] ? c.camp : "neutre";
+        const R = (x, y, w, h, f, r) => L.push({ k: "r", x, y, w, h, f, r: r || 0 }), P = (d, f, s, w, t) => L.push({ k: "p", d, f, s, w: w || 0, t }), T = (t, x, y, q, w, f, a, m) => { const l = m ? kxL(t, q, w) : 0; L.push({ k: "t", t, x, y, z: l > m ? q * m / l : q, w, f, a: a || "middle" }); };
+        R(0, 0, 600, 850, g, 40);
+        const ya = eco ? 92 : 12, ha = (eco ? 258 : 318) - z;
+        R(b, ya, W, ha, eco ? gp : g);
+        if (!eco) {
+            let d = "";
+            for (let i = 0; i < 18; i++) {
+                const a = i * 20 * Math.PI / 180, e = a + 10 * Math.PI / 180;
+                d += `M300 165L${(300 + 700 * Math.cos(a)).toFixed(1)} ${(165 + 700 * Math.sin(a)).toFixed(1)}L${(300 + 700 * Math.cos(e)).toFixed(1)} ${(165 + 700 * Math.sin(e)).toFixed(1)}Z`;
+            }
+            L.push({ k: "c", x: b, y: ya, w: W, h: ha, in: [{ k: "p", d, f: g2 }, { k: "p", d: "M0 285Q300 212 600 262V420H0z", f: "#F76650" }, { k: "p", d: "M0 308Q300 236 600 285M0 336Q300 266 600 312", f: "none", s: "#fff", w: 5 }] });
+        }
+        const aw = (eco ? 326 : 376) - z * 1.3, ah = aw * 484 / 640, ay = eco ? 96 : 42, art = or && or.ico === c.ico ? cle : LX_I[c.ico];
+        if (c.img)
+            L.push({ k: "i", src: c.img, x: 300 - aw / 2, y: ay, w: aw, h: ah });
+        else if (art)
+            L.push({ k: "i", src: `img/loups/${art}.png`, x: 300 - aw / 2, y: ay, w: aw, h: ah });
+        else
+            L.push({ k: "t", t: c.ico || "🌙", x: 300, y: ay + ah * .82, z: ah * .78, w: 400, f: "#172B42", a: "middle", e: 1 });
+        const ty = LX_T[c.type] || LX_T.role, ca = LG_CAMPS[camp].n;
+        if (eco) {
+            P(LX_S[camp], "none", "#fff", 5, [b + 8, 24, 1.2]);
+            T(ty.toUpperCase(), b + 68, 67, 46, 800, "#fff", "start");
+            T(ca, 586 - b - kxL(ca, 34, 800), 64, 34, 800, "#fff", "start");
+        }
+        else {
+            const w = kxL(ty, 34, 800) + 102, v = kxL(ca, 34, 800);
+            P(`M12 12H${12 + w}V34q0 32-32 32H12z`, gd);
+            P(LX_S[camp], "none", "#fff", 5, [28, 21, .9]);
+            T(ty, 74, 51, 34, 800, "#fff", "start");
+            R(532 - v, 22, v + 36, 50, "#ffffff", 25);
+            T(ca, 550 - v, 59, 34, 800, gd, "start");
+        }
+        const yn = (eco ? 350 : 330) - z, hn = eco ? 78 : 92;
+        if (!eco)
+            R(b, yn, W, 9, gv);
+        R(b, eco ? yn : yn + 9, W, eco ? hn : hn - 9, eco ? g : gd);
+        T(c.titre || "Nouvelle carte", 300, yn + (eco ? 55 : 67), 50, 800, "#fff", "middle", W - 30);
+        const y0 = yn + hn, y1 = eco ? 770 : 778;
+        R(b, y0, W, y1 - y0, "#ffffff");
+        const h = or && or.desc === c.desc ? LX_H[cle] || "" : "", cond = (c.cond && c.type === "role" && c.key !== "sorciere" && !/^Réussi/.test(c.cond) ? "Réussite : " : "") + String(c.cond || "").replace("→ +1 ", "→\u00a0+1\u00a0"), ch = [c.pct ? c.pct + (/^\d.*%$/.test(c.pct) ? " de VMA" : "") : "", c.dur].filter(Boolean).map(kxNb), hp = ch.length ? 58 : 0;
+        let k = 1, A, B, C, H;
+        for (; k > .4; k -= .04) {
+            A = h ? kxCoupe(h, 48 * k, 800, W - 36) : [];
+            B = c.desc ? kxCoupe(c.desc, 35 * k, 400, W - 40) : [];
+            C = cond ? kxCoupe(cond, 33 * k, 600, W - 76) : [];
+            H = hp + A.length * 54 * k + B.length * 42 * k + (C.length ? C.length * 40 * k + 34 : 12);
+            if (H <= y1 - y0 - 22)
+                break;
+        }
+        if (k < .93 && z < 70)
+            return lxTraits(c, eco, z + 35);
+        let y = y0 + (y1 - y0 - H) / 2;
+        A.forEach(t => { T(t, 300, y + 42 * k, 48 * k, 800, gd); y += 54 * k; });
+        if (hp) {
+            const w = ch.map(t => kxL(t, 32, 800) + 40), r = Math.min(1, (W - 20) / (w.reduce((p, q) => p + q, 0) + 14 * (w.length - 1)));
+            let x = 300 - (w.reduce((p, q) => p + q, 0) + 14 * (w.length - 1)) * r / 2;
+            ch.forEach((t, i) => { R(x, y + 7, w[i] * r, 46, g, 23); T(t, x + w[i] * r / 2, y + 41, 32 * r, 800, "#fff"); x += (w[i] + 14) * r; });
+            y += hp;
+        }
+        y += 4;
+        B.forEach(t => { T(t, 300, y + 32 * k, 35 * k, 400, "#172B42"); y += 42 * k; });
+        if (C.length) {
+            y += 8;
+            const hc = C.length * 40 * k + 22;
+            R(b + 14, y, W - 28, hc, eco ? g : gp, 18);
+            if (eco)
+                R(b + 18, y + 4, W - 36, hc - 8, "#ffffff", 15);
+            y += 11;
+            C.forEach(t => { T(t, 300, y + 30 * k, 33 * k, 600, gd); y += 40 * k; });
+        }
+        R(b, y1, W, 850 - b - y1, gp);
+        T([(c.app || []).map(a => ({ moteur: "Moteur", metho: "Méthode", social: "Social" })[a]).filter(Boolean).join(" et "), LG_LVL[c.lvl], { nuit: "1 par nuit", partie: "1 par partie" }[c.freq]].filter(Boolean).join("  •  "), 300, y1 + (850 - b - y1) / 2 + 10, 28, 600, gd, "middle", W - 24);
+        return L;
+    }
+    const lxSvg = c => kxVue(lxTraits(c), c.on === false ? "off" : "", `${LG_TYPES[c.type] || "Carte"}, ${(LG_CAMPS[c.camp] || LG_CAMPS.neutre).n} : ${c.titre || "Nouvelle carte"}. ${c.desc || ""} ${c.cond || ""}`);
+    lgCardHtml = function (c, o) {
+        if (!c)
+            return "";
+        if (o && o.noflip)
+            return lxSvg(c);
+        return `<div class="lgc lx ${o && o.flip ? "flip" : ""}" data-action="lgFlip" role="button" aria-label="${esc(c.titre || "Nouvelle carte")} : toucher pour voir le dos"><div class="lgc-in"><div class="lgc-f">${lxSvg(c)}</div><div class="lgc-b"><b>Gare<br>aux loups</b></div></div></div>`;
+    };
+    lgFiche = function (c) {
+        const x = [c.appTxt ? ["Apprentissage", c.appTxt] : 0, c.vars ? ["Variantes", c.vars] : 0, c.nb ? ["Nombre conseillé", c.nb + " pour 24 élèves"] : 0].filter(Boolean);
+        return lxSvg(c) + (x.length ? `<p class="nte-q">${x.map(t => `<b>${t[0]} :</b> ${esc(t[1])}`).join("<br>")}</p>` : "");
+    };
+    const lgCartes0 = lgCartes;
+    lgCartes = function () { return lgCartes0().replace("Touchez une carte pour la retourner (règle au verso).", "Tout est au recto ; à l'impression, le dos est le même pour toutes les cartes."); };
+
+    function lxDos(g, im) {
+        g.save();
+        kxRond(g, 0, 0, 600, 850, 40);
+        g.clip();
+        g.fillStyle = "#07346D";
+        g.fillRect(0, 0, 600, 850);
+        if (im) { const w = im.width * .86; g.drawImage(im, (im.width - w) / 2 + im.width * .0125, im.height * .02, w, w, 0, 0, 600, 600); }
+        g.fillStyle = "#F59A1B";
+        g.beginPath(); g.moveTo(0, 556); g.lineTo(600, 502); g.lineTo(600, 850); g.lineTo(0, 850); g.fill();
+        g.fillStyle = "#07346D";
+        g.beginPath(); g.moveTo(0, 569); g.lineTo(600, 515); g.lineTo(600, 850); g.lineTo(0, 850); g.fill();
+        g.fillStyle = "#fff";
+        g.textAlign = "center";
+        g.font = `800 84px ${KX_P}`;
+        g.fillText("Gare", 300, 660);
+        g.fillText("aux loups", 300, 744);
+        for (let i = 0; i < 24; i++)
+            for (let j = 0; j < 2; j++) { g.fillStyle = (i + j) % 2 ? "#052862" : "#F59A1B"; g.fillRect(i * 25, 800 + j * 25, 25, 25); }
+        g.restore();
+    }
+    function lxDosEco(g) {
+        g.save();
+        kxRond(g, 0, 0, 600, 850, 40);
+        g.clip();
+        g.fillStyle = "#fff";
+        g.fillRect(0, 0, 600, 850);
+        g.strokeStyle = "#8FA3BF";
+        g.lineWidth = 3;
+        const p = new Path2D(LX_S.loups);
+        for (let r = 0; r < 20; r++)
+            for (let x = r % 2 ? -10 : -36; x < 640; x += 52) { g.save(); g.translate(x, r * 46 - 20); g.scale(.8, .8); g.stroke(p); g.restore(); }
+        g.fillStyle = "#fff";
+        g.fillRect(60, 330, 480, 190);
+        g.strokeStyle = "#07346D";
+        g.lineWidth = 8;
+        kxRond(g, 60, 330, 480, 190, 24);
+        g.stroke();
+        kxRond(g, 6, 6, 588, 838, 36);
+        g.stroke();
+        g.fillStyle = "#07346D";
+        g.textAlign = "center";
+        g.font = `800 72px ${KX_P}`;
+        g.fillText("Gare", 300, 414);
+        g.fillText("aux loups", 300, 488);
+        g.restore();
+    }
+
+    /* ---------- choix des cartes à imprimer ---------- */
+    const lxLecon = () => ui.lgTab === "lecons" && LG().lessons.find(l => l.id === ui.lgL) || lgLesson(lgParty());
+    /* rôles de la partie, dans le nombre réglé sur la page Préparer */
+    function lxRoles() {
+        const P = lgParty(), L = lgLesson(P), N = P.counts || lgSuggest(runners().length, L);
+        return lgInLesson(L, "role").map(c => [c, N[c.key || c.id] || 0]).filter(x => x[1] > 0);
+    }
+    const lxLoup = () => LG().cards.find(c => c.key === "loup" && c.on !== false) || LG().cards.find(c => c.type === "role" && c.camp === "loups" && c.on !== false);
+    function lxChoix() {
+        const X = ui.lxP, R = lxRoles(), n = R.reduce((a, x) => a + x[1], 0), L = lxLecon(), nl = lgInLesson(L).length, na = LG().cards.filter(c => c.on !== false).length;
+        const o = (k, v, t, d, dis) => `<button class="jx-o2" data-action="jx" data-k="${k}" data-c="${v}" ${dis ? "disabled" : ""} ${k === "lxQ" ? `aria-pressed="${X.q === v}"` : ""}><b>${t}</b><span>${d}</span></button>`;
+        const tot = X.q === "roles" ? n + (lxLoup() ? X.r : 0) : X.q === "lecon" ? nl : na;
+        modal(`<div class="jx-cas lx-c"><h2>Cartes à imprimer</h2>
+          ${o("lxQ", "roles", "Les rôles de la partie", n ? `${n} carte${pl(n)} : ${R.map(x => `${esc(x[0].titre)} × ${x[1]}`).join(", ")}` : "Réglez d'abord le nombre de rôles sur la page Préparer.", !n)}
+          ${X.q === "roles" && lxLoup() ? `<div class="lx-r"><span><b>Loups-Garous de réserve</b><br>Pour les élèves mordus, qui changent de carte</span><button class="btn ghost" data-action="jx" data-k="lxR" data-c="-1" aria-label="Moins de loups de réserve" ${X.r ? "" : "disabled"}>−</button><b>${X.r}</b><button class="btn ghost" data-action="jx" data-k="lxR" data-c="1" aria-label="Plus de loups de réserve" ${X.r > 39 ? "disabled" : ""}>+</button></div>` : ""}
+          ${o("lxQ", "lecon", "Les cartes de la leçon", `${esc(L ? L.title : "")} : ${nl} carte${pl(nl)}, un exemplaire de chaque`, !nl)}
+          ${o("lxQ", "tout", "Toutes les cartes", `${na} carte${pl(na)}, un exemplaire de chaque`, !na)}
+          <p class="nte-q"><b>${tot} carte${pl(tot)}, ${Math.ceil(tot / 9)} feuille${pl(Math.ceil(tot / 9))} recto verso.</b> Retournement sur le bord long, taille réelle (100 %).</p>
+          <div class="jy-b"><button class="btn green" data-action="jx" data-k="lxPdf" data-c="couleur" ${tot ? "" : "disabled"}>En couleurs</button><button class="btn" data-action="jx" data-k="lxPdf" data-c="eco" ${tot ? "" : "disabled"}>Économie d'encre</button><button class="btn ghost" data-action="modalClose">Annuler</button></div></div>`, "jx-modal");
+    }
+    lgCardsPdf = function () {
+        const R = lxRoles(), l = R.filter(x => x[0].camp === "loups").reduce((a, x) => a + x[1], 0);
+        ui.lxP = { q: ui.lgTab === "lecons" ? "lecon" : R.length ? "roles" : "tout", r: l };
+        lxChoix();
+    };
+    J1.lxQ = el => { ui.lxP.q = el.dataset.c; lxChoix(); };
+    J1.lxR = el => { ui.lxP.r = Math.max(0, Math.min(40, ui.lxP.r + +el.dataset.c)); lxChoix(); };
+    J1.lxPdf = el => {
+        const eco = el.dataset.c === "eco", X = ui.lxP, C = [], loup = lxLoup();
+        if (X.q === "roles") {
+            lxRoles().forEach(x => { for (let i = 0; i < x[1]; i++) C.push(x[0]); });
+            for (let i = 0; loup && i < X.r; i++)
+                C.push(loup);
+        }
+        else
+            (X.q === "lecon" ? lgInLesson(lxLecon()) : LG().cards.filter(c => c.on !== false)).forEach(c => C.push(c));
+        closeModal();
+        const vu = {};
+        kxFeuilles(C.map(c => vu[c.id] = vu[c.id] || lxTraits(c, eco)), eco ? lxDosEco : lxDos, "img/jeu-gare-aux-loups.jpg", `gare-aux-loups_cartes${eco ? "_eco" : ""}.pdf`, "Gare aux loups, cartes à découper");
+    };
 
     render();
 })();

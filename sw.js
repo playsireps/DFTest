@@ -1,6 +1,6 @@
 /* Service worker – CA1 Demi-fond – N'EPS numérique – Emilie BIDAULT et Quentin DELISLE
    L'application fonctionne hors connexion. */
-const VERSION = "demi-fond-test-13";
+const VERSION = "demi-fond-test-14";
 const SHELL = [
   "./fonts/atkinson-next.woff2",
   "./img/jeu-zombie-frac.webp", "./img/jeu-zombie-frac-fond.jpg", "./img/jeu-zombie-frac-titre.jpg",
@@ -31,7 +31,34 @@ const SHELL = [
   "./img/kart/relais.png",
   "./img/kart/stand.png",
   "./img/kart/turbo.png",
-  "./img/jeu-kart-endurance.jpg",
+  "./img/loups/accusation.png",
+  "./img/loups/balle.png",
+  "./img/loups/bucher.png",
+  "./img/loups/chasseur.png",
+  "./img/loups/contamination.png",
+  "./img/loups/etoile.png",
+  "./img/loups/gardien.png",
+  "./img/loups/hurlement.png",
+  "./img/loups/lievre.png",
+  "./img/loups/loup.png",
+  "./img/loups/lune.png",
+  "./img/loups/m1.png",
+  "./img/loups/m2.png",
+  "./img/loups/m3.png",
+  "./img/loups/m4.png",
+  "./img/loups/m5.png",
+  "./img/loups/maire.png",
+  "./img/loups/mission.png",
+  "./img/loups/morsure.png",
+  "./img/loups/oeil.png",
+  "./img/loups/potions.png",
+  "./img/loups/sorciere.png",
+  "./img/loups/tir.png",
+  "./img/loups/traque.png",
+  "./img/loups/villageois.png",
+  "./img/loups/voyante-d.png",
+  "./img/loups/voyante.png",
+  "./img/jeu-kart-endurance.jpg", "./img/jeu-gare-aux-loups.jpg",
   "./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/icon-180.png", "./lib/zxing-reader.js", "./lib/zxing_reader.wasm",
   /* Illustrations : WebP préchargées ; les JPEG de secours (iPad avant iOS 14) sont mis en cache au premier affichage */
   "./img/accueil-heros.webp",
