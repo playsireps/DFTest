@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.17 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.18 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2221,6 +2221,42 @@ body.nt.hc .jy-t.e0 button:first-child *,body.nt.hc .jy-t.e2 button:first-child 
 @media (min-aspect-ratio:4/3) and (max-height:500px){.nt[data-jeu] .jx-show .jx-s1 .btn{min-height:36px!important;height:36px;min-width:0!important;padding:0 12px!important;font-size:13px!important}.nt[data-jeu] .jx-show .jx-s1 span,.nt[data-jeu] .jx-show .jx-s1 b{white-space:nowrap}}
 @media (min-aspect-ratio:4/3) and (min-height:900px){.nt[data-jeu]:not(.hc) .jx-show .jx-s1{font-size:3.1vmin}.nt[data-jeu] .jx-show .jx-s1 .btn{min-height:5.6vmin!important;padding:0 2.4vmin!important;font-size:2.2vmin!important}}
 .lx-k{margin:0 0 10px 16px}.lx-k select{width:100%}.lx-k .nte-ck{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;min-height:44px;margin-top:4px}.lx-k input{margin-right:8px}
+@media (pointer:coarse),(max-width:899px){
+.nt.is-prof:not(.animer){--nav:56px}
+.nt.is-prof #topbar{padding-bottom:6px!important}
+.nt.is-prof #profNav{position:fixed;left:0;right:0;bottom:0;margin:0!important;padding:0 8px env(safe-area-inset-bottom,0px)!important;height:calc(56px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--line);box-shadow:0 -3px 14px rgba(7,52,109,.09);-webkit-justify-content:center;justify-content:center;-webkit-align-items:flex-start;align-items:flex-start;overflow:visible!important}
+.nt.is-prof #profNav .pn{-webkit-flex:1 1 0!important;flex:1 1 0!important;max-width:190px;min-height:56px!important;padding:0 4px!important;border:0!important;-webkit-flex-direction:row;flex-direction:row;font-size:16.5px!important;position:relative}
+.nt.is-prof #profNav .pn .nt-i{margin:0 9px 0 0!important;width:25px;height:25px}
+.nt.is-prof:not(.hc) #profNav .pn[aria-current="page"]:before{content:"";position:absolute;left:6px;right:6px;top:8px;bottom:5px;border-radius:13px;background:#E6EEF8;z-index:-1}
+.nt.is-prof:not(.hc) #profNav .pn[aria-current="page"]:after{content:"";position:absolute;left:50%;margin-left:-22px;width:44px;height:4px;top:0;border-radius:0 0 4px 4px;background:var(--good)}
+.nt.is-prof:not(.hc) #profNav .pn{z-index:0}
+.nt.is-prof:not(.animer):not(.jx-jeu) #main{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))!important}
+}
+@media (max-width:699px) and (min-height:500px){
+.nt.is-prof #profNav{padding:0 2px env(safe-area-inset-bottom,0px)!important;height:calc(60px + env(safe-area-inset-bottom,0px))}.nt.is-prof #profNav .pn{min-height:60px!important}.nt.is-prof:not(.animer) .dock{bottom:calc(66px + env(safe-area-inset-bottom,0px))!important}
+.nt.is-prof #profNav .pn{-webkit-flex-direction:column!important;flex-direction:column!important;font-size:12.5px!important;padding-top:3px!important}
+.nt.is-prof #profNav .pn .nt-i{margin:0 0 5px!important;width:24px;height:24px}
+.nt.is-prof:not(.hc) #profNav .pn[aria-current="page"]:before{left:50%;right:auto;margin-left:-29px;width:58px;top:7px;bottom:auto;height:30px;border-radius:15px}
+}
+@media (max-width:899px){.nt.is-prof:not(.animer) .dock{bottom:calc(62px + env(safe-area-inset-bottom,0px))!important}}
+@media (pointer:coarse) and (min-width:900px){.nt.is-prof:not(.animer) .dock{max-height:calc(100% - var(--hh,70px) - 88px)!important}}
+@media (pointer:coarse) and (max-height:499px){
+.nt.is-prof #profNav{height:46px}.nt.is-prof #profNav .pn{min-height:46px!important;font-size:14.5px!important}.nt.is-prof #profNav .pn .nt-i{width:21px;height:21px;margin-right:7px!important}
+.nt.is-prof:not(.hc) #profNav .pn[aria-current="page"]:before{top:5px;bottom:5px}
+.nt.is-prof:not(.animer) .dock{bottom:52px!important}.nt.is-prof:not(.animer):not(.jx-jeu) #main{padding-bottom:60px!important}
+}
+@media (pointer:coarse),(max-width:899px){
+.nt.is-prof:not(.animer) .dock.nt-fine{bottom:calc(56px + env(safe-area-inset-bottom,0px))!important}
+.nt.is-prof #profNav .pn .dot{position:absolute;top:10px;left:50%;margin:0 0 0 -34px!important}
+}
+@media (max-width:699px) and (min-height:500px){.nt.is-prof:not(.animer) .dock.nt-fine{bottom:calc(60px + env(safe-area-inset-bottom,0px))!important}.nt.is-prof #profNav .pn .dot{margin-left:12px!important;top:7px}.nt-fine .nt-fc{white-space:nowrap}.nt-fine .phase{display:none!important}}
+@media (pointer:coarse) and (max-height:499px){.nt.is-prof:not(.animer) .dock.nt-fine{bottom:46px!important}}
+@media (pointer:coarse),(max-width:899px){
+.nt.is-prof:not(.animer):not(.jx-jeu) .toast{bottom:calc(132px + env(safe-area-inset-bottom,0px))}
+.nt.is-prof.hc #profNav{background:#000;border-top:3px solid #FFC400;padding-top:0!important}
+.nt.is-prof.nt-bar{padding-bottom:62px}
+}
+@media print{.nt #profNav{display:none!important}}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30441,7 +30477,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.17", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.18", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -37871,6 +37907,12 @@ catch (e) { }
         b.classList.toggle("nt-serre", (parseFloat(b.style.getPropertyValue("--tw")) || 200) < 150);
     };
 
+    /* Hauteur prise en bas de l'écran : barre du chrono et menu (tablette, téléphone) */
+    function ntBas() {
+        const n = $("#profNav");
+        return (document.body.classList.contains("nt-bar") ? 62 : 0) + (n && n.offsetHeight && getComputedStyle(n).position === "fixed" ? n.offsetHeight : 0);
+    }
+
     /* ---------- Chrono : fine barre hors de J'anime, seulement pendant une course ---------- */
     const renderDock_0 = renderDock_;
     renderDock_ = function () {
@@ -38007,7 +38049,7 @@ catch (e) { }
             return;
         const n = b.children.length, v = b.classList.contains("l-v"), t = b.classList.contains("l-t");
         box.classList.toggle("serre", n > 20 || window.innerHeight < 700);
-        const W = b.clientWidth, fine = document.body.classList.contains("nt-bar") ? 62 : 0, H = window.innerHeight - (b.getBoundingClientRect().top + window.scrollY) - 10 - fine;
+        const W = b.clientWidth, fine = ntBas(), H = window.innerHeight - (b.getBoundingClientRect().top + window.scrollY) - 10 - fine;
         const large = v ? 430 : t ? 470 : 460, etroit = v ? 300 : 296, conf = t ? 52 : 48;
         let M = null;
         for (let k = 1; k <= 5; k++) {
@@ -38037,7 +38079,7 @@ catch (e) { }
         const L = Array.from(document.querySelectorAll("#main .nt-grp-l"));
         if (!L.length || window.innerWidth < 641)
             return;
-        const n = Math.max.apply(null, L.map(x => x.querySelectorAll("button").length)), W = L[0].clientWidth - 28, H = window.innerHeight - (L[0].getBoundingClientRect().top + window.scrollY) - 24 - (document.body.classList.contains("nt-bar") ? 62 : 0);
+        const n = Math.max.apply(null, L.map(x => x.querySelectorAll("button").length)), W = L[0].clientWidth - 28, H = window.innerHeight - (L[0].getBoundingClientRect().top + window.scrollY) - 24 - ntBas();
         let M = null;
         for (let k = 1; k <= 4; k++) {
             const w = (W - 16 * (k - 1)) / k, h = Math.min(46, H / Math.ceil(n / k));
@@ -38859,7 +38901,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
             return;
         /* m : largeur minimale, a : proportion voulue, x : hauteur maximale, h : hauteur minimale, r : hauteur si l'on doit défiler */
         const D = b.dataset, m = +D.m || 122, asp = +D.a || 2, mx = +D.x || 130, mn = +D.h || 48, rep = +D.r || 62;
-        const a = $("#main .jx-aide"), fine = document.body.classList.contains("nt-bar") ? 62 : 0, W = b.clientWidth, H = window.innerHeight - (b.getBoundingClientRect().top + window.scrollY) - (a ? a.offsetHeight + 8 : 0) - 14 - fine, gap = 7;
+        const a = $("#main .jx-aide"), fine = ntBas(), W = b.clientWidth, H = window.innerHeight - (b.getBoundingClientRect().top + window.scrollY) - (a ? a.offsetHeight + 8 : 0) - 14 - fine, gap = 7;
         let M = null;
         for (let k = 1; k <= 10; k++) {
             const w = (W - gap * (k - 1)) / k, r = Math.ceil(n / k), h = (H - gap * (r - 1)) / r, v = Math.min(w / asp, h);
@@ -39306,7 +39348,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         jxAjuste();
         const g = $("#main .jy-ca");
         if (g)
-            g.style.height = window.innerWidth < 760 ? "" : Math.max(300, window.innerHeight - g.getBoundingClientRect().top - window.scrollY - 14 - (document.body.classList.contains("nt-bar") ? 62 : 0)) + "px";
+            g.style.height = window.innerWidth < 760 ? "" : Math.max(300, window.innerHeight - g.getBoundingClientRect().top - window.scrollY - 14 - ntBas()) + "px";
     }
     const jyRangs = L => `<div class="jy-rg">${L.map(x => `<span style="border-left-color:${x[0]}">${x[1]} <b>${x[2]}</b></span>`).join("")}</div>`;
     function ryShow(E) {
