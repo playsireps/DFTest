@@ -457,11 +457,11 @@ label.row > input[type=checkbox]{margin-top:4px;flex:none}
 .k-ranks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}@media (max-width:760px){.k-ranks{grid-template-columns:1fr}}
 .k-rk{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}.k-rk li{display:flex;gap:6px;align-items:center;background:#F5F8FC;border-radius:8px;padding:4px 8px;font-weight:700}.k-rk li b{margin-left:auto}.k-rk .dot{display:inline-block}
 .rules-bar{border:3px solid var(--orange);background:#FFF8EC}
-.lg-head{background:linear-gradient(135deg,#1B1446,#3B2A7A);color:#fff;border-color:#1B1446}.lg-head h2,.lg-head .hint{color:#fff}
+.lg-head{background:linear-gradient(135deg,#052862,#07346D);color:#fff;border-color:#052862}.lg-head h2,.lg-head .hint{color:#fff}
 .lgc{perspective:900px;cursor:pointer;width:100%;aspect-ratio:63/88}.lgc-in{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}.lgc.flip .lgc-in{transform:rotateY(180deg)}
 .lgc.off{opacity:.5;filter:grayscale(.8)}
 .lgc-f,.lgc-b{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;background:var(--lc);color:#fff;padding:7px;display:flex;flex-direction:column;box-shadow:0 3px 10px rgba(0,0,0,.25)}
-.lgc-f{background:radial-gradient(circle at 75% 18%,rgba(255,255,255,.22) 0 12%,transparent 13%),linear-gradient(180deg,var(--lc),#0d0a26)}
+.lgc-f{background:radial-gradient(circle at 75% 18%,rgba(255,255,255,.22) 0 12%,transparent 13%),linear-gradient(180deg,var(--lc),#052862)}
 .lgc-b{transform:rotateY(180deg);background:#fff;color:#1d2433;border:5px solid var(--lc);font-size:12px;overflow:auto;gap:3px}.lgc-b b{color:var(--lc);font-size:14px}.lgc-b p{margin:0}
 .lgc-cond{color:#8B1A1A;font-weight:800}.lgc-app{color:#2F5A2F;font-weight:700}.lgc-vars{font-style:italic;color:#555}.lgc-freq{margin-top:auto!important;font-weight:800;color:var(--lc)}
 .lgc-band{display:flex;justify-content:space-between;font:900 12px var(--display);text-transform:uppercase}
@@ -491,24 +491,24 @@ label.row > input[type=checkbox]{margin-top:4px;flex:none}
 .lgc-grid .lgc-b b{font-size:18px}
 .k-prev .lgc{max-width:280px;margin:auto}.k-prev .lgc-b{font-size:14px;line-height:1.35}.k-prev .lgc-t{font-size:19px}
 .lg-reveal .lgc-b,.modal .lgc-b{font-size:14px;line-height:1.35}
-.lg-frise{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.lg-fr{border:3px solid var(--line);background:#fff;border-radius:12px;padding:6px 10px;display:flex;flex-direction:column;cursor:pointer;font:inherit;color:var(--navy);text-align:left}.lg-fr.on{border-color:#3B2A7A;background:#EFEAFD}.lg-arrow{font-size:22px;color:#3B2A7A}
-.lg-man{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}.lg-m{display:flex;gap:6px;align-items:flex-end;border:2px solid var(--line);border-radius:10px;padding:5px 8px;background:#F6F4FC}
-.lg-sel{display:flex;flex-wrap:wrap;gap:6px}.lg-chk{--lc:#3B2A7A;display:flex;align-items:center;gap:5px;border:2px solid var(--line);border-left:6px solid var(--lc);border-radius:10px;padding:4px 8px;cursor:pointer;font-weight:700}.lg-chk.on{background:#EFEAFD}
+.lg-frise{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.lg-fr{border:3px solid var(--line);background:#fff;border-radius:12px;padding:6px 10px;display:flex;flex-direction:column;cursor:pointer;font:inherit;color:var(--navy);text-align:left}.lg-fr.on{border-color:#07346D;background:#E6EEF8}.lg-arrow{font-size:22px;color:#07346D}
+.lg-man{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}.lg-m{display:flex;gap:6px;align-items:flex-end;border:2px solid var(--line);border-radius:10px;padding:5px 8px;background:#F4F8FC}
+.lg-sel{display:flex;flex-wrap:wrap;gap:6px}.lg-chk{--lc:#07346D;display:flex;align-items:center;gap:5px;border:2px solid var(--line);border-left:6px solid var(--lc);border-radius:10px;padding:4px 8px;cursor:pointer;font-weight:700}.lg-chk.on{background:#E6EEF8}
 .lg-pn{display:inline-grid;place-items:center;min-width:34px;height:30px;border-radius:8px;color:#fff;font:900 17px var(--display)}
-.lg-counts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px}.lg-cnt{--lc:#3B2A7A;display:flex;justify-content:space-between;align-items:center;border:2px solid var(--line);border-left:7px solid var(--lc);border-radius:10px;padding:4px 8px;font-weight:800}.lg-cnt b{min-width:26px;text-align:center;font-size:18px}
-.lg-timer.night .xt{background:linear-gradient(135deg,#1B1446,#3B2A7A)}.lg-timer.day .xt{background:linear-gradient(135deg,#E8590C,#F59F00)}
-.lg-timer.full{position:fixed;inset:0;z-index:60;background:#0d0a26;padding:24px;display:flex;flex-direction:column;justify-content:center}.lg-timer.full .xt{min-height:60vh;flex-direction:column;justify-content:center}.lg-timer.full .xt-txt > b{font-size:min(24vw,220px)}.lg-timer.full .xt-txt small{font-size:min(5vw,40px)}.lg-timer.full .xt-sub,.lg-timer.full .xt-sub b{font-size:min(4vw,30px)}
-.lg-defis{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}.lg-def{--lc:#3B2A7A;border:2px solid var(--line);border-left:7px solid var(--lc);border-radius:12px;padding:6px 8px;display:flex;flex-direction:column;gap:4px}
-.lg-score{font:900 18px var(--display);color:#3B2A7A}
-.lg-village{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px}.lg-v{display:grid;grid-template-columns:1fr auto;gap:4px;border:2px solid var(--line);border-radius:12px;padding:6px 8px;background:#fff}.lg-v.wolf{background:#EFEAFD;border-color:#7048E8}
+.lg-counts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px}.lg-cnt{--lc:#07346D;display:flex;justify-content:space-between;align-items:center;border:2px solid var(--line);border-left:7px solid var(--lc);border-radius:10px;padding:4px 8px;font-weight:800}.lg-cnt b{min-width:26px;text-align:center;font-size:18px}
+.lg-timer.night .xt{background:linear-gradient(135deg,#052862,#07346D)}.lg-timer.day .xt{background:linear-gradient(135deg,#E8590C,#F59F00)}
+.lg-timer.full{position:fixed;inset:0;z-index:60;background:#052862;padding:24px;display:flex;flex-direction:column;justify-content:center}.lg-timer.full .xt{min-height:60vh;flex-direction:column;justify-content:center}.lg-timer.full .xt-txt > b{font-size:min(24vw,220px)}.lg-timer.full .xt-txt small{font-size:min(5vw,40px)}.lg-timer.full .xt-sub,.lg-timer.full .xt-sub b{font-size:min(4vw,30px)}
+.lg-defis{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}.lg-def{--lc:#07346D;border:2px solid var(--line);border-left:7px solid var(--lc);border-radius:12px;padding:6px 8px;display:flex;flex-direction:column;gap:4px}
+.lg-score{font:900 18px var(--display);color:#07346D}
+.lg-village{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px}.lg-v{display:grid;grid-template-columns:1fr auto;gap:4px;border:2px solid var(--line);border-radius:12px;padding:6px 8px;background:#fff}.lg-v.wolf{background:#E6EEF8;border-color:#0A62C4}
 .lg-vn{font-weight:900}.lg-vr{text-align:right;font-weight:700}
 .lg-st{--sc:#2F7A3A;border:2px solid var(--sc);color:var(--sc);background:#fff;border-radius:10px;font:800 14px var(--body);padding:6px;cursor:pointer;min-height:40px}
 .lg-vote{border:2px solid var(--line);background:#fff;border-radius:10px;font:800 13px var(--body);padding:6px;cursor:pointer;min-height:40px}.lg-vote.on{border-color:#2F7A3A;background:#E6F7EC}
 .lg-cands{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px}.lg-cand{display:flex;justify-content:space-between;align-items:center;border:2px solid var(--line);border-radius:10px;padding:4px 8px;font-weight:800}
-.lg-reveal{position:fixed;inset:0;z-index:300;background:#0d0a26;display:grid;place-items:center;color:#fff;text-align:center}.lg-reveal > div{width:min(320px,80vw)}.lg-reveal p{font:900 24px var(--display)}.lg-cd{font-size:48px!important}
+.lg-reveal{position:fixed;inset:0;z-index:300;background:#052862;display:grid;place-items:center;color:#fff;text-align:center}.lg-reveal > div{width:min(320px,80vw)}.lg-reveal p{font:900 24px var(--display)}.lg-cd{font-size:48px!important}
 .lg-crit{border-bottom:1px dashed var(--line);padding:6px 0;display:flex;flex-direction:column;gap:4px}
 .lg-rpe{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}.lg-rpe span{display:flex;flex-direction:column;align-items:center;border:2px solid var(--line);border-radius:10px;padding:3px 6px;font-size:20px;min-width:74px}.lg-rpe small{font-size:10px;font-weight:700}
-.lg-sum{font-size:16px;background:#EFEAFD;border-radius:10px;padding:8px 12px}
+.lg-sum{font-size:16px;background:#E6EEF8;border-radius:10px;padding:8px 12px}
 .lg-chart{width:100%;max-height:220px;background:#fff;border-radius:12px}
 .zr-head{background:linear-gradient(135deg,#1f2a1a,#3d5a2a);color:#fff;border-color:#1f2a1a}.zr-head h2,.zr-head .hint,.zr-head label{color:#fff}
 .zr-head .seg{background:transparent!important;gap:6px}.zr-head .seg button,.zr-head .seg button *{background:#DFF5D0!important;color:#111!important;border-color:#9ACD32!important;font-weight:800}.zr-head .seg button[aria-pressed=true],.zr-head .seg button[aria-pressed=true] *{background:#9ACD32!important;color:#000!important;font-weight:900}.zr-head .seg button[aria-pressed=true]{box-shadow:0 0 0 3px #fff}.zr-head .btn{background:#fff;color:#1f2a1a}
@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.14 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.15 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2195,6 +2195,18 @@ body.nt.hc .jy-t.e0 button:first-child *,body.nt.hc .jy-t.e2 button:first-child 
 .lx .lgc-b{border:0;padding:0!important;border-radius:16px;overflow:hidden;background:#07346D url(img/jeu-gare-aux-loups.jpg) 50% 6%/112% auto no-repeat;justify-content:flex-end}.lx .lgc-b b{width:100%;padding:14px 0 18px;background:#07346D;border-top:5px solid #F59A1B;color:#fff!important;font-size:26px!important;line-height:1.15}
 .lg-reveal .kx{max-height:62vh}
 .lx-c .jx-o2[aria-pressed=true]{border-color:#07346D!important;background:#E6EEF8!important;color:#07346D!important}.lx-c .jx-o2[aria-pressed=true] *{color:inherit!important}.lx-r{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;margin:0 0 10px 16px}.lx-r>span{-webkit-flex:1;flex:1;font-size:15px}.lx-r>b{min-width:42px;text-align:center;font-size:20px}.lx-r .btn{min-width:48px}
+/* Champs sans type : même présentation que les autres (ils restaient minuscules) */
+.nt input:not([type]){min-height:46px;min-width:0;padding:8px 10px;background:#fff;color:var(--ink);font-size:16px;border:2px solid var(--line);border-radius:8px}.nt.hc input:not([type]){border:3px solid var(--navy)}
+.nt table input:not([type]){min-height:40px;padding:5px 8px;width:100%;min-width:90px}.nt label.f>input:not([type]){width:100%}
+.nt input[type=date]{min-height:44px;padding:6px 10px;font-size:16px}
+[data-jeu] #main .row>label.f[style="flex:1"]{-webkit-flex:1 1 230px!important;flex:1 1 230px!important}[data-jeu] #main .row>label.f{min-width:0}
+[data-jeu=kart] #main .row>label.f[style="flex:1"],[data-jeu] #main .k-form .row>label.f[style="flex:1"]{-webkit-flex:1 1 100%!important;flex:1 1 100%!important}
+[data-jeu=loups] #main .panel h4{margin:14px 0 8px}[data-jeu=loups] .lg-m{-webkit-align-items:center;align-items:center}
+[data-jeu=kart] #main td .dot{margin-right:4px}[data-jeu=kart] #main td:first-child b{white-space:nowrap}[data-jeu=kart] #main th{white-space:normal}[data-jeu=kart] #main td,[data-jeu=kart] #main th{padding-left:7px;padding-right:7px}[data-jeu=kart] #main td input[type=number]{max-width:66px;min-width:0}
+.nt:not(.hc) .zr-intro{background:#EAF6DC!important;color:#174A0D!important;border-radius:10px}.nt:not(.hc) .zr-head label,.nt:not(.hc) .zr-head .hint{color:var(--ink)!important}
+[data-jeu] #main input[type=color]{min-height:44px;min-width:70px;padding:4px;border:2px solid var(--line);border-radius:8px;background:#fff}
+.lg-vt{table-layout:fixed;width:100%}.lg-vt th:first-child{width:18%}.lg-vt th:last-child{width:46%}.nt .lg-vt input:not([type]){font-size:14.5px;padding:5px 6px}.nt .lg-vt td{padding-left:6px;padding-right:6px}
+@media (max-width:620px){.lg-vt thead{display:none}.lg-vt,.lg-vt tbody,.lg-vt tr,.lg-vt td{display:block;width:100%}.lg-vt td:first-child{font-weight:800;border-bottom:0;padding-bottom:0}.lg-vt td:nth-child(2):before{content:"Pour simplifier";font-size:14px}.lg-vt td:nth-child(3):before{content:"Pour complexifier";font-size:14px}.lg-vt td:nth-child(2){border-bottom:0;padding-bottom:2px}}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -24148,12 +24160,12 @@ function kImportJson(file) {
    Visuels originaux : emoji et formes uniquement.
    ===================================================================== */
 const LG_TYPES = { role: "Rôle", defi: "Défi", regle: "Règle spéciale", mission: "Mission secrète" };
-const LG_CAMPS = { loups: { n: "Loups", ico: "🐺", c: "#3B2A7A" }, humains: { n: "Village", ico: "🏡", c: "#2F7A3A" }, neutre: { n: "Neutre", ico: "⚖️", c: "#B8860B" } };
+const LG_CAMPS = { loups: { n: "Loups", ico: "🐺", c: "#07346D" }, humains: { n: "Village", ico: "🏡", c: "#2F7A3A" }, neutre: { n: "Neutre", ico: "⚖️", c: "#B8860B" } };
 const LG_APP = { moteur: "🏃 Moteur", metho: "🧠 Méthodologique", social: "🤝 Social" };
 const LG_LVL = { decouverte: "Découverte", intermediaire: "Intermédiaire", expert: "Expert" };
 const LG_CYC = { c3: "Cycle 3", c4: "Cycle 4", lycee: "Lycée" };
 const LG_FREQ = { illimitee: "Illimitée", nuit: "1 fois par nuit", partie: "1 fois par partie" };
-const LG_STATUS = { humain: ["👤", "Humain", "#2F7A3A"], mordu: ["🩸", "Mordu", "#C92A2A"], gueri: ["💚", "Guéri", "#0CA678"], revele: ["👁️", "Révélé", "#7048E8"] };
+const LG_STATUS = { humain: ["👤", "Humain", "#2F7A3A"], mordu: ["🩸", "Mordu", "#C92A2A"], gueri: ["💚", "Guéri", "#0CA678"], revele: ["👁️", "Révélé", "#0A62C4"] };
 function lgDefaultCards() {
     const C = (type, camp, titre, ico, desc, cond, app, appTxt, o = {}) => { var _a; return ({ id: uid(), type, camp, titre, ico, img: "", color: o.color || (camp === "loups" ? "#2B1E5C" : camp === "humains" ? (type === "role" && o.special ? "#B8860B" : "#3F7D3A") : "#9C6B12"),
         desc, cond, app, appTxt, pct: o.pct || "", dur: o.dur || "", lvl: o.lvl || "decouverte", cycles: o.cycles || ["c4", "lycee"], freq: o.freq || "illimitee", vars: o.vars || "", on: true, def: true, nb: (_a = o.nb) !== null && _a !== void 0 ? _a : null, key: o.key || "" }); };
@@ -24569,7 +24581,7 @@ function lgGSynth() {
     const W = 600, H = 160, xs = i => 40 + i * (W - 60) / Math.max(1, dates.length - 1), ys = v => H - 20 - (v / 100) * (H - 40);
     return `<section class="panel"><div class="row between"><h2>📈 Synthèse du cycle</h2><button class="btn small" data-action="lgCsv">⬇️ Export CSV</button></div>
     ${dates.length ? `<svg viewBox="0 0 ${W} ${H}" class="lg-chart" role="img" aria-label="Régularité moyenne de la classe par séance"><line x1="40" y1="${H - 20}" x2="${W - 20}" y2="${H - 20}" stroke="#ccd"/>${[0, 50, 100].map(v => `<text x="34" y="${ys(v) + 4}" text-anchor="end" font-size="11">${v} %</text><line x1="40" x2="${W - 20}" y1="${ys(v)}" y2="${ys(v)}" stroke="#eef"/>`).join("")}
-      <polyline fill="none" stroke="#3B2A7A" stroke-width="3" points="${pts.map((v, i) => v == null ? "" : xs(i) + "," + ys(v)).filter(Boolean).join(" ")}"/>${pts.map((v, i) => v == null ? "" : `<circle cx="${xs(i)}" cy="${ys(v)}" r="5" fill="#F59A1B"/><text x="${xs(i)}" y="${H - 5}" text-anchor="middle" font-size="11">${dateFr(dates[i])}</text>`).join("")}</svg><p class="hint">Régularité moyenne de la classe (grilles des gardiens du temps).</p>
+      <polyline fill="none" stroke="#07346D" stroke-width="3" points="${pts.map((v, i) => v == null ? "" : xs(i) + "," + ys(v)).filter(Boolean).join(" ")}"/>${pts.map((v, i) => v == null ? "" : `<circle cx="${xs(i)}" cy="${ys(v)}" r="5" fill="#F59A1B"/><text x="${xs(i)}" y="${H - 5}" text-anchor="middle" font-size="11">${dateFr(dates[i])}</text>`).join("")}</svg><p class="hint">Régularité moyenne de la classe (grilles des gardiens du temps).</p>
     <div class="tablewrap"><table><thead><tr><th>Élève</th>${dates.map(d => `<th class="r">${dateFr(d)}</th>`).join("")}</tr></thead><tbody>${R.map(s => `<tr><td><b>${esc(s.prenom)}</b> ${esc(s.nom)}</td>${dates.map(d => { const x = stat(d, s.id); return `<td class="r">${x.r ? `${x.r.pct} % ${x.r.ok ? "✅" : "❌"}<br><span class="hint">écart ${fmt(x.r.ecart)} plot</span>` : "–"}${x.rpe ? `<br><span class="hint">RPE ${fmt(x.rpe)}</span>` : ""}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div>` : `<p class="empty">Aucune grille remplie.</p>`}</section>`;
 }
 /* ---------- ⚙️ Paramètres ---------- */
@@ -24693,30 +24705,30 @@ function lgDoc() { const doc = new PDFDoc(); doc.addJpeg("Logo", Uint8Array.from
 function lgHead(doc, t, sub) {
     const M = 14;
     doc.addPage();
-    doc.fill("#1B1446").rect(0, 0, 210, 26, "F");
+    doc.fill("#052862").rect(0, 0, 210, 26, "F");
     doc.fill(PC.orange).rect(0, 26, 210, 1.5, "F");
     doc.fill("#ffffff").rrect(M - 1, 2.4, 21.2, 21.2, 4.4, "F");
     doc.image("Logo", M + 0.2, 3.6, 18.8, 18.8);
     doc.text(lgPdfTxt(t), M + 24, 12.5, { size: 15, bold: true, color: "#ffffff", max: 160 });
-    doc.text(lgPdfTxt(sub), M + 24, 20, { size: 8.5, color: "#d8d0ff", max: 160 });
+    doc.text(lgPdfTxt(sub), M + 24, 20, { size: 8.5, color: "#D6E6F7", max: 160 });
     return 34;
 }
 function lgTable(doc, y, cols, rows, opt = {}) {
     const M = 14;
-    const head = () => { doc.fill("#2B1E5C").rect(M, y, 182, 6.4, "F"); let x = M; cols.forEach(([t, w]) => { doc.text(lgPdfTxt(t), x + 1.5, y + 4.4, { size: 7.4, bold: true, color: "#ffffff", max: w - 2 }); x += w; }); y += 6.4; };
+    const head = () => { doc.fill("#07346D").rect(M, y, 182, 6.4, "F"); let x = M; cols.forEach(([t, w]) => { doc.text(lgPdfTxt(t), x + 1.5, y + 4.4, { size: 7.4, bold: true, color: "#ffffff", max: w - 2 }); x += w; }); y += 6.4; };
     head();
     rows.forEach((r, i) => { const rh = opt.rh || 6.4; if (y + rh > 282) {
         doc.addPage();
         y = 16;
         head();
     } if (i % 2)
-        doc.fill("#F3F1FA").rect(M, y, 182, rh, "F"); doc.stroke("#d9d4ea").lw(0.2).rect(M, y, 182, rh, "S"); let x = M; r.forEach((v, j) => { doc.text(lgPdfTxt(v), x + 1.5, y + 4.4, { size: 7.8, bold: j === 0, max: cols[j][1] - 2 }); x += cols[j][1]; }); y += rh; });
+        doc.fill("#EEF3FA").rect(M, y, 182, rh, "F"); doc.stroke("#C9D6E6").lw(0.2).rect(M, y, 182, rh, "S"); let x = M; r.forEach((v, j) => { doc.text(lgPdfTxt(v), x + 1.5, y + 4.4, { size: 7.8, bold: j === 0, max: cols[j][1] - 2 }); x += cols[j][1]; }); y += rh; });
     return y + 5;
 }
 function lgSec(doc, y, t) { if (y > 262) {
     doc.addPage();
     y = 16;
-} doc.text(lgPdfTxt(t).toUpperCase(), 14, y, { size: 9.5, bold: true, color: "#3B2A7A" }); doc.stroke(PC.line).lw(0.3).line(14, y + 1.8, 196, y + 1.8); return y + 6.5; }
+} doc.text(lgPdfTxt(t).toUpperCase(), 14, y, { size: 9.5, bold: true, color: "#07346D" }); doc.stroke(PC.line).lw(0.3).line(14, y + 1.8, 196, y + 1.8); return y + 6.5; }
 function lgPara(doc, y, txt, size = 8.8) { doc.wrap(lgPdfTxt(txt), 182, size, false).forEach(l => { if (y > 284) {
     doc.addPage();
     y = 16;
@@ -30415,7 +30427,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.14", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.15", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -39686,9 +39698,12 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     const KX_P = '"Atkinson Next",Arial,sans-serif', KX_E = '"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif', kxMes = document.createElement("canvas").getContext("2d");
     const kxL = (t, z, w) => { kxMes.font = `${w || 400} ${z}px ${KX_P}`; return kxMes.measureText(t).width; };
     const kxMix = (h, k, v) => "#" + [1, 3, 5].map(i => Math.round(parseInt(h.slice(i, i + 2), 16) * (1 - k) + v * k).toString(16).padStart(2, "0")).join("");
+    /* couleurs d'origine des familles : elles valent toujours « couleur par défaut » */
+    const KX_O = {};
+    Object.keys(KFAM).forEach(f => { KX_O[f] = KFAM[f].c.toUpperCase(); if (KX_F[f]) KFAM[f].c = KX_F[f][0]; });
     function kxCoul(c) {
         const o = KFAM[c.fam] || KFAM.bonus, h = c.color;
-        if (!h || !/^#[0-9a-f]{6}$/i.test(h) || h.toUpperCase() === o.c.toUpperCase())
+        if (!h || !/^#[0-9a-f]{6}$/i.test(h) || h.toUpperCase() === o.c.toUpperCase() || h.toUpperCase() === KX_O[c.fam])
             return KX_F[c.fam] || KX_F.bonus;
         return [h, kxMix(h, .35, 0), kxMix(h, .88, 255), kxMix(h, .5, 255), kxMix(h, .2, 255)];
     }
@@ -39929,9 +39944,9 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     }
     function lxCoul(c) {
         const h = String(c.color || "").toUpperCase();
-        if (h === "#8B1A1A")
+        if (h === "#8B1A1A" || h === "#BC3A22")
             return KX_F.malus;
-        if (!/^#[0-9A-F]{6}$/.test(h) || ["#2B1E5C", "#3F7D3A", "#B8860B", "#9C6B12"].indexOf(h) >= 0)
+        if (!/^#[0-9A-F]{6}$/.test(h) || ["#2B1E5C", "#3F7D3A", "#B8860B", "#9C6B12", "#07346D", "#256F16", "#B4560A"].indexOf(h) >= 0)
             return LX_C[c.camp] || LX_C.neutre;
         return [h, kxMix(h, .35, 0), kxMix(h, .88, 255), kxMix(h, .5, 255), kxMix(h, .2, 255)];
     }
@@ -40114,6 +40129,25 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         closeModal();
         const vu = {};
         kxFeuilles(C.map(c => vu[c.id] = vu[c.id] || lxTraits(c, eco)), eco ? lxDosEco : lxDos, "img/jeu-gare-aux-loups.jpg", `gare-aux-loups_cartes${eco ? "_eco" : ""}.pdf`, "Gare aux loups, cartes à découper");
+    };
+
+    /* éditeurs : la case Couleur montre la couleur réellement affichée sur la carte */
+    const kEditor0 = kEditor, lgEditor0 = lgEditor, lgLecons0 = lgLecons;
+    kEditor = function () { return kEditor0().replace(/(data-kf="color" value=")[^"]*/, "$1" + kxCoul(ui.kEdit)[0]); };
+    lgEditor = function () { return lgEditor0().replace(/(data-lg="color" value=")[^"]*/, "$1" + lxCoul(ui.lgEdit)[0]); };
+    /* changer de camp suit la couleur du camp, sauf couleur choisie par l'enseignant */
+    ["input", "change"].forEach(n => window.addEventListener(n, e => {
+        const t = e.target, i = t && t.dataset && t.dataset.lg === "camp" && document.querySelector('[data-lg="color"]');
+        if (i && LX_C[t.value] && Object.keys(LX_C).some(k => LX_C[k][0].toUpperCase() === i.value.toUpperCase()))
+            i.value = LX_C[t.value][0];
+    }, true));
+    ["input", "change"].forEach(n => window.addEventListener(n, e => {
+        const t = e.target, i = t && t.dataset && t.dataset.kf === "fam" && document.querySelector('[data-kf="color"]');
+        if (i && KX_F[t.value] && Object.keys(KX_F).some(k => KX_F[k][0].toUpperCase() === i.value.toUpperCase()))
+            i.value = KX_F[t.value][0];
+    }, true));
+    lgLecons = function () {
+        return lgLecons0().replace(/style="--lc:(#[0-9a-fA-F]{6})"><input type="checkbox" data-lgsel="([^"]*)"/g, (m, h, id) => { const c = lgCard(id); return c ? m.replace(h, lxCoul(c)[0]) : m; }).replace(/<table>(?=<thead><tr><th>Variable<)/, '<table class="lg-vt">');
     };
 
     render();
