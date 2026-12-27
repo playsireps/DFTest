@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.11 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.12 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2183,6 +2183,7 @@ body.nt.hc .jy-t.e0 button:first-child *,body.nt.hc .jy-t.e2 button:first-child 
 @media (max-width:1000px){.jx-c{display:block;min-height:0}.jx-c .jx-i{height:230px}.jx-cb{margin-top:0}}
 @media (min-width:1001px){.jx-c{min-height:226px}.jx-g{grid-gap:14px;gap:14px}}
 @media (min-width:1001px) and (max-width:1100px){.jx-c{grid-template-columns:186px minmax(0,1fr)}.jx-c>div:last-child{padding:12px 12px 10px 14px}.jx-cb>*{margin-right:4px!important}.jx-cb .btn{padding:0 13px}}
+.pv-pages{-webkit-flex:1;flex:1;min-height:0;overflow:auto;-webkit-overflow-scrolling:touch;padding:14px 10px 30px;background:#4A5D73;text-align:center}.pv-pages canvas{display:block;width:100%;max-width:900px;margin:0 auto 14px;background:#fff}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30403,7 +30404,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.11", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.12", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -39413,7 +39414,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     SHEETS.aventuriers.app = SHEETS.aventuriers.app.map(t => /^Avant la partie/.test(rgTxt(t)) ? t.replace("Avant la partie", "Préparer") : /^Pendant la partie/.test(rgTxt(t)) ? "Jouer : 1. toucher l'équipe qui vient saisir, 2. toucher le coureur, 3. toucher sur la carte une ligne du nombre de tronçons courus, puis confirmer. « Équipe suivante » revient à toutes les équipes." : /^Le classement/.test(rgTxt(t)) ? t + " « Montrer aux élèves » l'affiche en grand, sans nom d'élève." : t);
     SHEETS.kart.app = SHEETS.kart.app.map(t => /^Jouer/.test(rgTxt(t)) ? "Préparer : choisir la leçon, le % de VMA, l'intervalle du bip et la durée de la manche. « Composer les écuries » permet de changer les noms, couleurs, élèves et VMA." : /^Pour chaque écurie/.test(rgTxt(t)) ? "Jouer : pour chaque écurie, le pilote du Grand Prix et son temps au 50 m, avec « Passage +1 », « Tour parfait » (+1 et tirage d'une carte) et « Ressenti +2 ». Toucher le nom de l'écurie : pièces de chaque élève, cartes en main (jouer ou défausser) et fair-play. « GP suivant » fait tourner les rôles. « Annuler » revient en arrière." : t);
     const rgOctets = n => fetch(`img/${n}.jpg`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(b => new Uint8Array(b));
-    function rgPdf(kind, fond, titre, z, eleve) {
+    function rgPdf(kind, fond, titre, z, eleve, bandes) {
         const F = SHEETS[kind], C = RG_C[kind], doc = new PDFDoc(), M = 14, CW = 182, BAS = 282, haut = 56;
         doc.addJpeg("Logo", Uint8Array.from(atob(LOGO_B64), ch => ch.charCodeAt(0)), 440, 440);
         /* Sans fond : version économie d'encre, page et bandeau blancs */
@@ -39468,30 +39469,65 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
             bloc("Variantes pour adapter le jeu", F.variantes);
         if (F.app && !eleve)
             bloc("Dans l'application", F.app);
-        /* Zombie Frac' : les cibles de la classe, comme avant */
-        const E = sortStudents(runners(), "nom").filter(s => s.vma);
+        /* Zombie Frac' : les cibles. Tableau pour l'enseignant, bandes à découper pour les élèves */
+        const E = sortStudents(runners(), "nom");
         if (kind === "frac" && E.length) {
-            const c = exData("frac").cfg, U = Array.from(new Set(fracReps(c))).slice(0, 5), l5 = 5.2, W = [50, 18, 14].concat(U.map(() => (CW - 82) / U.length)), H = ["Élève", "VMA", "%"].concat(U.map(v => c.mode === "dist" ? v + " m" : durLabel(v)));
-            const tete = () => { doc.fill(C[0]).rect(M, y, CW, 6, "F"); let x = M; H.forEach((t, i) => { doc.text(t, x + 2, y + 4.2, { size: 8, bold: true, color: "#ffffff", max: W[i] - 3 }); x += W[i]; }); y += 6; };
-            if (y + 30 > BAS) {
+            const c = exData("frac").cfg, U = Array.from(new Set(fracReps(c))).slice(0, 5), lib = v => c.mode === "dist" ? v + " m" : (bandes && v < 60 ? v + " s" : durLabel(v)), cible = (s, v) => s.vma ? fracTarget(c, v, s).txt : "VMA à compléter", nf = fracCols(c).length;
+            const entete = (t, d) => { voile("G1", () => doc.fill("#ffffff").rect(M, y, CW, 14, "F")); doc.text(t, M + 2, y + 5.8, { size: 13, bold: true, color: C[0] }); doc.text(d, M + 2, y + 11.2, { size: 9, max: CW - 4 }); y += 16; };
+            if (bandes) {
                 doc.addPage();
-                y = 16;
+                y = 12;
+                entete("Ma cible : bandes à découper", "Une bande par élève. Je coche une case à chaque fuite réussie.");
+                const lw = 91, hb = 24.6;
+                E.forEach((s, i) => {
+                    if (i % 2 === 0 && y + hb > BAS + 1) {
+                        doc.addPage();
+                        y = 12;
+                    }
+                    const x = M + (i % 2) * lw, T = U.map(v => cible(s, v));
+                    voile("G1", () => doc.fill("#ffffff").rect(x, y, lw, hb, "F"));
+                    doc.stroke("#6B7A8C").lw(.25).dash(true).rect(x, y, lw, hb, "S").dash(false);
+                    doc.fill(C[0]).rect(x + 2.4, y + 3, 1.4, hb - 6, "F");
+                    doc.text(s.prenom + " " + (s.nom || ""), x + 6.4, y + 7, { size: 11, bold: true, max: lw - 34 });
+                    doc.text("Zombie Frac'", x + lw - 3, y + 6.8, { size: 8, color: C[0], align: "right" });
+                    if (U.length === 1 && s.vma) {
+                        doc.text(T[0], x + 6.4, y + 14.8, { size: 17, bold: true, color: C[0] });
+                        doc.text(c.mode === "dist" ? `sur ${U[0]} m, à chaque fuite` : `en ${lib(U[0])}, à chaque fuite`, x + 8.6 + doc.tw(T[0], 17, true), y + 14.6, { size: 9.5 });
+                    }
+                    else if (!s.vma)
+                        doc.text("VMA à compléter dans l'application", x + 6.4, y + 14, { size: 9.5 });
+                    else
+                        U.forEach((v, q) => { const cx = x + 6.4 + q * (lw - 9) / U.length; doc.text(lib(v), cx, y + 11.4, { size: 7.5 }); doc.text(T[q], cx, y + 15.6, { size: 10.5, bold: true, color: C[0], max: (lw - 9) / U.length - 1 }); });
+                    /* une case à cocher par fuite */
+                    if (nf <= 24) {
+                        const W = Math.min(4, (lw - 11) / nf - .7);
+                        fracCols(c).forEach((f, q) => doc.stroke("#6B7A8C").lw(.25).rect(x + 6.4 + q * (W + .7) + f.s * 1.2, y + hb - 6.2, W, 3.8, "S"));
+                    }
+                    if (i % 2 || i === E.length - 1)
+                        y += hb;
+                });
             }
-            voile("G1", () => doc.fill("#ffffff").rect(M, y, CW, 8, "F"));
-            doc.text("Cibles de la classe : " + rgTxt(fracSummary(c)), M + 2, y + 5.4, { size: 9.5, bold: true, color: C[0], max: CW - 4 });
-            y += 8;
-            tete();
-            E.forEach((s, i) => {
-                if (y + l5 > BAS) {
+            else {
+                const l5 = 5.2, W = [50, 18, 14].concat(U.map(() => (CW - 82) / U.length)), H = ["Élève", "VMA", "%"].concat(U.map(lib));
+                const tete = () => { doc.fill(C[0]).rect(M, y, CW, 6, "F"); let x = M; H.forEach((t, i) => { doc.text(t, x + 2, y + 4.2, { size: 8, bold: true, color: "#ffffff", max: W[i] - 3 }); x += W[i]; }); y += 6; };
+                if (eleve || y + 40 > BAS) {
                     doc.addPage();
-                    y = 16;
-                    tete();
+                    y = 12;
                 }
-                voile(eco ? "G0" : i % 2 ? "G2" : "G1", () => doc.fill(eco && i % 2 ? "#F1F5F9" : "#ffffff").rect(M, y, CW, l5, "F"));
-                let x = M;
-                [s.prenom + " " + s.nom, fmt(s.vma), fracPct(c, s.id) + " %"].concat(U.map(v => fracTarget(c, v, s).txt)).forEach((v, j) => { doc.text(String(v), x + 2, y + 3.75, { size: 8.4, bold: j === 0, max: W[j] - 3 }); x += W[j]; });
-                y += l5;
-            });
+                entete("Cibles de la classe", rgTxt(fracSummary(c)));
+                tete();
+                E.forEach((s, i) => {
+                    if (y + l5 > BAS) {
+                        doc.addPage();
+                        y = 12;
+                        tete();
+                    }
+                    voile(eco ? "G0" : i % 2 ? "G2" : "G1", () => doc.fill(eco && i % 2 ? "#F1F5F9" : "#ffffff").rect(M, y, CW, l5, "F"));
+                    let x = M;
+                    [s.prenom + " " + (s.nom || ""), s.vma ? fmt(s.vma) : "–", fracPct(c, s.id) + " %"].concat(U.map(v => cible(s, v))).forEach((v, j) => { doc.text(String(v), x + 2, y + 3.75, { size: 8.4, bold: j === 0, max: W[j] - 3 }); x += W[j]; });
+                    y += l5;
+                });
+            }
         }
         const N = doc.pages.length;
         doc.pages.forEach((c, i) => {
@@ -39519,9 +39555,87 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         /* Si l'image manque, le PDF sort quand même, dans sa version d'origine */
         Promise.all([eco ? null : rgOctets(n + "-fond"), rgOctets(n + "-titre")]).then(r => {
             /* Le texte le plus grand possible, sans ajouter de page ni déplacer un encadré sur la suivante */
-            const D = [9.2, 9.6, 10, 10.4, 10.8, 11.2, 11.6, 12].map(z => rgPdf(k, r[0], r[1], z, f)), p = D[0].pages.length;
+            const D = [9.2, 9.6, 10, 10.4, 10.8, 11.2, 11.6, 12].map(z => rgPdf(k, r[0], r[1], z, f, f && !ui.rgTable)), p = D[0].pages.length;
             return D.filter(d => d.pages.length === p && d.coupure === D[0].coupure).pop().blob(f ? "Fiche élève" : "Règles du jeu");
         }).catch(() => buildSheetsPdf([k], f ? {} : { guide: true })).then(b => download(`${f ? "fiche" : "regles"}_${k}${eco ? "_eco" : ""}.pdf`, b));
+    };
+
+    /* =================================================================
+       PDF SUR IPAD ET IPHONE : Safari n'y montre que la première page d'un PDF intégré.
+       Les pages sont donc dessinées une à une ; « Enregistrer » donne toujours le vrai PDF.
+       ================================================================= */
+    const pdfBlob0 = PDFDoc.prototype.blob;
+    PDFDoc.prototype.blob = function () { const b = pdfBlob0.apply(this, arguments); try { b._doc = this; } catch (e) { } return b; };
+    const pvIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const pvWin = {};
+    Object.keys(WINANSI).forEach(k => pvWin[WINANSI[k]] = String.fromCharCode(k));
+    function pvImages(doc) {
+        return Promise.all(Object.keys(doc.images).map(n => new Promise(ok => { const i = new Image(), u = URL.createObjectURL(new Blob([doc.images[n].bytes], { type: "image/jpeg" })); i.onload = () => { URL.revokeObjectURL(u); ok([n, i]); }; i.onerror = () => ok([n, null]); i.src = u; }))).then(L => { const o = {}; L.forEach(x => o[x[0]] = x[1]); return o; });
+    }
+    function pvPage(doc, cmds, imgs, larg) {
+        const c = document.createElement("canvas"), g = c.getContext("2d"), k = larg / 595.28, H = 841.89, rgb = a => "rgb(" + a.map(v => Math.round(v * 255)).join(",") + ")";
+        c.width = Math.round(larg);
+        c.height = Math.round(H * k);
+        g.fillStyle = "#fff";
+        g.fillRect(0, 0, c.width, c.height);
+        g.scale(k, k);
+        let F = "#000", S1 = "#000";
+        cmds.join("\n").split("\n").forEach(l => {
+            let m = /^q ([-\d.]+) 0 0 ([-\d.]+) ([-\d.]+) ([-\d.]+) cm \/(\w+) Do Q$/.exec(l);
+            if (m) {
+                if (imgs[m[5]])
+                    g.drawImage(imgs[m[5]], +m[3], H - m[4] - m[2], +m[1], +m[2]);
+                return;
+            }
+            m = /^BT \/(F\d) ([\d.]+) Tf ([\d.]+) ([\d.]+) ([\d.]+) rg ([-\d.]+) ([-\d.]+) Td \((.*)\) Tj ET$/.exec(l);
+            if (m) {
+                const t = m[8].replace(/\\(\d{3}|.)/g, (_, x) => /^\d{3}$/.test(x) ? pvWin[parseInt(x, 8)] || String.fromCharCode(parseInt(x, 8)) : x), z = +m[2];
+                g.font = `${m[1] === "F2" ? "bold " : ""}${z}px Helvetica, Arial, sans-serif`;
+                g.fillStyle = F = rgb([+m[3], +m[4], +m[5]]);
+                g.fillText(t, +m[6], H - m[7]);
+                return;
+            }
+            const P = [];
+            l.split(" ").forEach(w => {
+                const n = P.map(Number);
+                if (/^[-\d.\[\]]/.test(w) || w[0] === "/") {
+                    P.push(w);
+                    return;
+                }
+                if (w === "rg") F = rgb(n);
+                else if (w === "RG") S1 = rgb(n);
+                else if (w === "w") g.lineWidth = n[0];
+                else if (w === "d") g.setLineDash && g.setLineDash(P[0] === "[]" ? [] : [1.5, 1.5]);
+                else if (w === "gs") g.globalAlpha = { "/G1": .8, "/G2": .62 }[P[0]] || 1;
+                else if (w === "re") { g.beginPath(); g.rect(n[0], H - n[1] - n[3], n[2], n[3]); pvPage.t = 1; }
+                else if (w === "m") { if (!pvPage.o) g.beginPath(); pvPage.o = 1; g.moveTo(n[0], H - n[1]); }
+                else if (w === "l") g.lineTo(n[0], H - n[1]);
+                else if (w === "c") g.bezierCurveTo(n[0], H - n[1], n[2], H - n[3], n[4], H - n[5]);
+                else if (w === "h") g.closePath();
+                else if (w === "f" || w === "B" || w === "S") {
+                    if (w !== "S") { g.fillStyle = F; g.fill(); }
+                    if (w !== "f") { g.strokeStyle = S1; g.stroke(); }
+                    pvPage.o = 0;
+                }
+                P.length = 0;
+            });
+        });
+        return c;
+    }
+    const pdfView0 = pdfView;
+    pdfView = function (nom, blob) {
+        pdfView0(nom, blob);
+        const v = $("#pdfView"), f = v && v.querySelector("iframe"), d = blob._doc;
+        if (!f || !d || !(pvIOS() || ui.pvPages))
+            return;
+        const z = document.createElement("div");
+        z.className = "pv-pages";
+        v.replaceChild(z, f);
+        const n = d.pages.length;
+        pvImages(d).then(I => {
+            const W = Math.min(1240, Math.max(700, z.clientWidth * Math.min(2, window.devicePixelRatio || 1)));
+            d.pages.forEach((p, i) => { const e = document.createElement("div"), c = pvPage(d, p, I, W); c.setAttribute("role", "img"); c.setAttribute("aria-label", `Page ${i + 1} sur ${n}`); e.appendChild(c); z.appendChild(e); });
+        });
     };
 
     render();
