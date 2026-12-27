@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.15 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.16 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2207,6 +2207,19 @@ body.nt.hc .jy-t.e0 button:first-child *,body.nt.hc .jy-t.e2 button:first-child 
 [data-jeu] #main input[type=color]{min-height:44px;min-width:70px;padding:4px;border:2px solid var(--line);border-radius:8px;background:#fff}
 .lg-vt{table-layout:fixed;width:100%}.lg-vt th:first-child{width:18%}.lg-vt th:last-child{width:46%}.nt .lg-vt input:not([type]){font-size:14.5px;padding:5px 6px}.nt .lg-vt td{padding-left:6px;padding-right:6px}
 @media (max-width:620px){.lg-vt thead{display:none}.lg-vt,.lg-vt tbody,.lg-vt tr,.lg-vt td{display:block;width:100%}.lg-vt td:first-child{font-weight:800;border-bottom:0;padding-bottom:0}.lg-vt td:nth-child(2):before{content:"Pour simplifier";font-size:14px}.lg-vt td:nth-child(3):before{content:"Pour complexifier";font-size:14px}.lg-vt td:nth-child(2){border-bottom:0;padding-bottom:2px}}
+/* Écran « Montrer aux élèves » : affiche sur le côté quand l'écran est assez large, décor atténué sinon.
+   La largeur de l'affiche dépend de la forme de l'écran : le chronomètre garde toujours sa taille. */
+.nt[data-jeu=loups] .jx-show .jx-s2 .ap b{display:inline;font-size:11vmin;margin:0 .8vmin;vertical-align:-1.4vmin}
+@media (min-aspect-ratio:4/3){.nt[data-jeu]:not(.hc) .jx-show:before,.nt[data-jeu]:not(.hc) .jx-show:after{content:"";position:absolute;right:0;top:14px;bottom:0;-webkit-clip-path:polygon(12% 0,100% 0,100% 100%,0 100%);clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)}.nt[data-jeu]:not(.hc) .jx-show:before{background:var(--gv)}.nt[data-jeu]:not(.hc) .jx-show.pl:before,.nt[data-jeu]:not(.hc) .jx-show.pl:after{right:14px;bottom:14px}.nt[data-jeu]:not(.hc) .jx-show{padding-left:28px;padding-right:calc(19vw + 24px)}.nt[data-jeu]:not(.hc) .jx-show:after{width:19vw}.nt[data-jeu]:not(.hc) .jx-show:before{width:calc(19vw + 9px)}.nt[data-jeu]:not(.hc) .jx-show .jx-s1{font-size:24px}.nt[data-jeu=frac]:not(.hc) .jx-show:after{background:url(img/jeu-zombie-frac.jpg) 62% 50%/cover no-repeat}.nt[data-jeu=loups]:not(.hc) .jx-show:after{background:url(img/jeu-gare-aux-loups.jpg) 66% 50%/cover no-repeat}.nt[data-jeu=aventuriers]:not(.hc) .jx-show:after{background:url(img/jeu-run-express.jpg) 78% 50%/cover no-repeat}.nt[data-jeu=kart]:not(.hc) .jx-show:after{background:url(img/jeu-kart-endurance.jpg) 74% 50%/cover no-repeat}.nt[data-jeu=frac]:not(.hc) .jx-show:not(.pl):after{background-position:16% 50%}}
+@media (min-aspect-ratio:71/50){.nt[data-jeu]:not(.hc) .jx-show{padding-left:28px;padding-right:calc(23.5vw + 24px)}.nt[data-jeu]:not(.hc) .jx-show:after{width:23.5vw}.nt[data-jeu]:not(.hc) .jx-show:before{width:calc(23.5vw + 9px)}}
+@media (min-aspect-ratio:8/5){.nt[data-jeu]:not(.hc) .jx-show{padding-left:28px;padding-right:calc(26vw + 24px)}.nt[data-jeu]:not(.hc) .jx-show:after{width:26vw}.nt[data-jeu]:not(.hc) .jx-show:before{width:calc(26vw + 9px)}}
+@media (min-aspect-ratio:2/1){.nt[data-jeu]:not(.hc) .jx-show{padding-left:28px;padding-right:calc(30vw + 24px)}.nt[data-jeu]:not(.hc) .jx-show:after{width:30vw}.nt[data-jeu]:not(.hc) .jx-show:before{width:calc(30vw + 9px)}}
+@media (min-aspect-ratio:4/3) and (max-height:500px){.nt[data-jeu]:not(.hc) .jx-show .jx-s1{font-size:15px}.nt[data-jeu]:not(.hc) .jx-show{padding-top:22px;padding-bottom:12px}}
+@media (max-aspect-ratio:1333/1000){.nt[data-jeu=frac]:not(.hc) .jx-show{background:linear-gradient(rgba(23,74,13,.8),rgba(23,74,13,.86) 50%,rgba(23,74,13,.8)),url(img/jeu-zombie-frac.jpg) 50% 36%/cover no-repeat}.nt[data-jeu=frac]:not(.hc) .jx-show.pl{background:linear-gradient(rgba(234,246,220,.8),rgba(234,246,220,.86) 50%,rgba(234,246,220,.8)),url(img/jeu-zombie-frac.jpg) 50% 36%/cover no-repeat}.nt[data-jeu=loups]:not(.hc) .jx-show{background:linear-gradient(rgba(5,40,98,.8),rgba(5,40,98,.86) 50%,rgba(5,40,98,.8)),url(img/jeu-gare-aux-loups.jpg) 50% 6%/cover no-repeat}.nt[data-jeu=loups]:not(.hc) .jx-show.pl{background:linear-gradient(rgba(230,238,248,.8),rgba(230,238,248,.86) 50%,rgba(230,238,248,.8)),url(img/jeu-gare-aux-loups.jpg) 50% 6%/cover no-repeat}.nt[data-jeu=aventuriers]:not(.hc) .jx-show{background:linear-gradient(rgba(7,70,143,.8),rgba(7,70,143,.86) 50%,rgba(7,70,143,.8)),url(img/jeu-run-express.jpg) 50% 30%/cover no-repeat}.nt[data-jeu=aventuriers]:not(.hc) .jx-show.pl{background:linear-gradient(rgba(224,243,251,.8),rgba(224,243,251,.86) 50%,rgba(224,243,251,.8)),url(img/jeu-run-express.jpg) 50% 30%/cover no-repeat}.nt[data-jeu=kart]:not(.hc) .jx-show{background:linear-gradient(rgba(134,36,15,.8),rgba(134,36,15,.86) 50%,rgba(134,36,15,.8)),url(img/jeu-kart-endurance.jpg) 50% 52%/cover no-repeat}.nt[data-jeu=kart]:not(.hc) .jx-show.pl{background:linear-gradient(rgba(253,234,229,.8),rgba(253,234,229,.86) 50%,rgba(253,234,229,.8)),url(img/jeu-kart-endurance.jpg) 50% 52%/cover no-repeat}}
+@media (max-aspect-ratio:1/1){.nt[data-jeu=aventuriers] .jx-show .jx-s2 b{font-size:32vmin}}
+@media (min-aspect-ratio:4/3) and (max-height:500px){.nt[data-jeu] .jx-show .jx-s2 p{font-size:9vmin}.nt[data-jeu] .jx-show .jx-s2 .ap{font-size:4.6vmin}.nt[data-jeu] .jx-show .jx-s3 p{margin-bottom:4px}.nt[data-jeu] .jx-show .jy-rg span{margin-bottom:3px;padding:2px 8px;font-size:13px}.nt[data-jeu] .jx-show{padding-top:20px;padding-bottom:6px}}
+@media (min-aspect-ratio:4/3) and (max-height:500px){.nt[data-jeu] .jx-show .jx-s1 .btn{min-height:36px!important;height:36px;min-width:0!important;padding:0 12px!important;font-size:13px!important}.nt[data-jeu] .jx-show .jx-s1 span,.nt[data-jeu] .jx-show .jx-s1 b{white-space:nowrap}}
+@media (min-aspect-ratio:4/3) and (min-height:900px){.nt[data-jeu]:not(.hc) .jx-show .jx-s1{font-size:3.1vmin}.nt[data-jeu] .jx-show .jx-s1 .btn{min-height:5.6vmin!important;padding:0 2.4vmin!important;font-size:2.2vmin!important}}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30427,7 +30440,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.15", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.16", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));

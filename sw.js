@@ -1,6 +1,6 @@
 /* Service worker – CA1 Demi-fond – N'EPS numérique – Emilie BIDAULT et Quentin DELISLE
    L'application fonctionne hors connexion. */
-const VERSION = "demi-fond-test-15";
+const VERSION = "demi-fond-test-16";
 const SHELL = [
   "./fonts/atkinson-next.woff2",
   "./img/jeu-zombie-frac.webp", "./img/jeu-zombie-frac-fond.jpg", "./img/jeu-zombie-frac-titre.jpg",
@@ -58,7 +58,7 @@ const SHELL = [
   "./img/loups/villageois.png",
   "./img/loups/voyante-d.png",
   "./img/loups/voyante.png",
-  "./img/jeu-kart-endurance.jpg", "./img/jeu-gare-aux-loups.jpg",
+  "./img/jeu-kart-endurance.jpg", "./img/jeu-zombie-frac.jpg", "./img/jeu-run-express.jpg", "./img/jeu-gare-aux-loups.jpg",
   "./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/icon-180.png", "./lib/zxing-reader.js", "./lib/zxing_reader.wasm",
   /* Illustrations : WebP préchargées ; les JPEG de secours (iPad avant iOS 14) sont mis en cache au premier affichage */
   "./img/accueil-heros.webp",
