@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.18 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.19 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2257,6 +2257,12 @@ body.nt.hc .jy-t.e0 button:first-child *,body.nt.hc .jy-t.e2 button:first-child 
 .nt.is-prof.nt-bar{padding-bottom:62px}
 }
 @media print{.nt #profNav{display:none!important}}
+.cl-l{list-style:none;margin:0 0 6px;padding:0;max-height:38vh;overflow-y:auto}.cl-l button{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;width:100%;min-height:58px;padding:6px 14px;margin-bottom:8px;text-align:left;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.cl-l b,.cl-l small{display:block}.cl-l b{font-size:18px}.cl-l small{font-size:15px}.cl-l em{font-style:normal;font-weight:700;color:var(--blue);margin-left:12px}.cl-l button[aria-pressed=true]{border-color:#07346D;background:#E6EEF8}.cl-l [aria-pressed=true] em{color:var(--good)}
+.cl-w h3{margin:12px 0 6px;font-size:18px}.cl-r{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-align-items:flex-end;align-items:flex-end;margin-top:10px}.cl-r label{-webkit-flex:1 1 220px;flex:1 1 220px;margin-right:10px}.cl-r select{width:100%}
+.nt:not(.hc) details.cl-qr{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:12px}.cl-qr>summary{padding:13px 0;line-height:1.35;font-weight:700;color:var(--blue);cursor:pointer}.nt #main .cl-qr .app-qr{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;margin:0 0 14px;border:0;padding:0;box-shadow:none;max-width:none;background:none;border-radius:0}.cl-qr .app-qr img{-webkit-flex:none;flex:none;width:150px;height:150px;margin-right:14px}
+.nt-ob b{font-weight:700}
+@media (min-width:761px){.nt-hero{min-height:236px}.nt-hero-t{padding:20px 32px}.nt-hero-b{margin-top:14px}.nt-home{grid-gap:14px;gap:14px}.nt-rows li{min-height:60px}.nt-rows,.nt-quick{margin-top:6px}.nt-quick button{min-height:46px}}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30477,7 +30483,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.18", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.19", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -37594,6 +37600,7 @@ catch (e) { }
     const ICO = {
         home: '<path d="M3 11l9-8 9 8M5.5 9.5V21h13V9.5M10 21v-6h4v6"/>',
         classe: '<circle cx="12" cy="7" r="3.2"/><path d="M6 20c0-4 2.5-7 6-7s6 3 6 7z"/><circle cx="4.5" cy="10" r="2"/><circle cx="19.5" cy="10" r="2"/>',
+        recup: '<path d="M12 3v11M7.5 10L12 14.5 16.5 10M4 15v5h16v-5"/>',
         concois: '<path d="M9 4H5v17h14V4h-4M9 2h6v4H9zM7.5 11l1.3 1.3L11 10M7.5 16.5l1.3 1.3L11 15.5M13.5 11.5H17M13.5 17H17"/>',
         anime: '<circle cx="12" cy="14" r="8"/><path d="M12 14l3.5-4M10 2h4M12 2v4M18.5 6.5L20 5"/>',
         evalue: '<path d="M4 21v-5M9.3 21v-9M14.7 21V8M20 21V3"/>',
@@ -37950,23 +37957,25 @@ catch (e) { }
         rows.push(row("Appel", ap ? `Fait : ${D.pres.length} élève(s) sur ${D.all.length}` : `${D.all.length} élève(s)`, ap ? "Modifier" : "Faire l'appel", "nte", "appel"));
         rows.push(row("VMA", D.noVma.length ? `${D.noVma.length} élève(s) sans valeur` : "Toutes renseignées", D.noVma.length ? "Compléter" : "Voir", "nte", "vma"));
         rows.push(imposed() ? row("Contrats", "Imposés par l'enseignant", "Voir", "projet", "contrats") : row("Contrats", D.ct ? `${D.part.length - D.ct.miss} sur ${D.part.length} choisis` : `${D.withC} choisis`, "Voir", "projet", "projEl"));
+        /* ce qui empêche d'animer la leçon passe en premier */
+        if (D.pres.length && !D.part.length)
+            rows.unshift(row("Partants", `Aucun élève ne court ${esc(D.c.name)}`, "Choisir", "prep", "eleves"));
+        if (!D.plan)
+            rows.unshift(row("Leçon", "Aucune séance prévue aujourd'hui dans la séquence", "Préparer", "prep", "lecon"));
+        else if (!(D.plan.items || []).some(x => /^(course|test|frac|loups|aventuriers|kart|model)/.test(x)))
+            rows.unshift(row("Leçon", "Aucune course, aucun jeu ni aucun test prévu", "Régler", "prep", "lecon"));
+        const obj = D.plan ? [D.pilNames.length ? D.pilNames.map(esc).join(", ") : "", D.plan.note ? esc(D.plan.note) : ""].filter(Boolean).join(" · ") : "";
         const q = (ic, lab, v, s) => `<li><button data-action="go" data-view="${v}"${s ? ` data-sub="${s}"` : ""}>${svg(ic, 28)}<span>${lab}</span></button></li>`;
         const h = document.createElement("div");
         h.className = "nt-home";
         h.innerHTML = `<section class="nt-hero"><div class="nt-hero-t"><p>${D.plan ? `Leçon du jour${D.plan.title ? " · " + esc(D.plan.title) : ""}` : "Leçon du jour"}</p><h1>${esc(D.k.name)}</h1><p class="nt-d">${new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }).replace(/^./, x => x.toUpperCase())}</p><p class="nt-c">${esc(D.c.name)}, ${esc(courseSummary(D.c)).replace(" · ", ", ")}</p>
-      <div class="nt-hero-b"><button class="btn green" data-action="go" data-view="course">${run ? "Revenir à la course" : "Démarrer la leçon"}</button><button class="btn" data-action="go" data-view="prep" data-sub="lecon">Modifier</button></div></div>${illu("pres-appel", "Un enseignant avec sa tablette devant ses élèves, sur la piste", "nt-hero-i")}</section>
+      ${obj ? `<p class="nt-c nt-ob"><b>Objectif :</b> ${obj}</p>` : ""}<div class="nt-hero-b"><button class="btn green" data-action="go" data-view="course">${run ? "Revenir à la course" : "Démarrer la leçon"}</button><button class="btn" data-action="go" data-view="prep" data-sub="lecon">Modifier</button></div></div>${illu("pres-appel", "Un enseignant avec sa tablette devant ses élèves, sur la piste", "nt-hero-i")}</section>
     ${S.classes.length > 1 ? `<div class="nt-cl"><b>Classe</b>${classPicker()}</div>` : ""}
     <div class="nt-2"><section><h2>À compléter avant la leçon</h2><ul class="nt-rows">${rows.join("")}</ul></section>
-    <section><h2>Accès rapides</h2><ul class="nt-quick">${q("anime", "Jeux de course", "exos", "jeux")}${q("qr", "QR de la séance pour les tablettes", "echange", "qr")}${q("classe", "Récupérer les saisies des tablettes", "echange", "recup")}${q("evalue", "Résultats de la dernière leçon", "bilans", "synthese")}${q("concois", "Séquence", "prep", "prog")}</ul></section></div>`;
-        const det = document.createElement("details");
-        det.className = "nt-more";
-        det.open = !!ui.ntMore || !!ui.clsMan;
-        det.innerHTML = "<summary>Classes, détail de la leçon et installation sur les tablettes</summary>";
-        det.addEventListener("toggle", () => { ui.ntMore = det.open; });
-        while (box.firstChild)
-            det.appendChild(box.firstChild);
+    <section><h2>Accès rapides</h2><ul class="nt-quick"><li><button data-action="jx" data-k="cls">${svg("classe", 28)}<span>Gérer mes classes</span></button></li>${q("anime", "Jeux de course", "exos", "jeux")}${q("qr", "QR pour les tablettes", "echange", "qr")}${q("recup", "Récupérer les saisies des tablettes", "echange", "recup")}${q("evalue", "Résultats de la dernière leçon", "bilans", "synthese")}${q("concois", "Séquence", "prep", "prog")}</ul></section></div>`;
+        /* l'ancien accueil faisait double emploi : classes dans la fenêtre « Mes classes », QR d'installation dans « QR pour les tablettes » */
+        box.innerHTML = "";
         box.appendChild(h);
-        box.appendChild(det);
     };
 
     /* ---------- Accueil élève : mêmes entrées, mise en page plus calme ---------- */
@@ -38098,7 +38107,7 @@ catch (e) { }
     const listeE = (c, f) => `<div class="nte-l ${c}">${stuSorted(cls().students).map(s => `<div class="nte-r">${nomB(s)}${f(s)}</div>`).join("")}</div>`;
 
     function teteE() {
-        return `<div class="nte-t"><h1>${esc(cls().name)}</h1><button class="linkbtn" data-action="go" data-view="home">Changer de classe</button>${subNav()}<span class="nte-sp"></span><button class="btn ghost" data-action="nte" data-k="imp">Ajouter ou importer</button><button class="linkbtn" data-action="nte" data-k="page" data-v="opt">Options</button></div>`;
+        return `<div class="nte-t"><h1>${esc(cls().name)}</h1><button class="linkbtn" data-action="jx" data-k="cls">Changer de classe</button>${subNav()}<span class="nte-sp"></span><button class="btn ghost" data-action="nte" data-k="imp">Ajouter ou importer</button><button class="linkbtn" data-action="nte" data-k="page" data-v="opt">Options</button></div>`;
     }
     function vueAppel() {
         const L = cls().students, n = v => L.filter(s => etatE(s) === v).length, ok = cls().appelOk === dayKey();
@@ -40245,6 +40254,42 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     }, true));
     lgLecons = function () {
         return lgLecons0().replace(/style="--lc:(#[0-9a-fA-F]{6})"><input type="checkbox" data-lgsel="([^"]*)"/g, (m, h, id) => { const c = lgCard(id); return c ? m.replace(h, lxCoul(c)[0]) : m; }).replace(/<table>(?=<thead><tr><th>Variable<)/, '<table class="lg-vt">');
+    };
+
+    /* =================================================================
+       MES CLASSES : une seule fenêtre pour choisir, créer, importer, renommer et supprimer. Les actions sont celles d'origine.
+       ================================================================= */
+    J1.cls = () => {
+        const c = cls(), A = S.classes.filter(k => k.id !== c.id), n = esc(c.name);
+        modal(`<div class="jx-cas cl-w"><h2>Mes classes</h2>
+          <ul class="cl-l">${S.classes.map(k => { const on = k.id === c.id, t = new Set(k.students.map(x => teamKey(x.equipe)).filter(Boolean)).size; return `<li><button data-action="classOpen" data-id="${k.id}" aria-pressed="${on}"><span><b>${esc(k.name)}</b><small>${k.students.length} élève${pl(k.students.length)}${t ? `, ${t} équipe${pl(t)}` : ""}${k.demo ? ", classe d'exemple" : ""}</small></span><em>${on ? "Classe ouverte" : "Ouvrir"}</em></button></li>`; }).join("")}</ul>
+          <h3>Ajouter une classe</h3><div class="jy-b"><button class="btn" data-action="classNew">Classe vide</button><button class="btn" data-action="classCsv">À partir d'un fichier CSV</button></div>
+          <h3>${n}</h3><div class="jy-b"><button class="btn ghost" data-action="classRename">Renommer</button><button class="btn ghost danger" data-action="classDelete">Supprimer ${n}</button>${S.classes.some(k => k.demo) ? `<button class="btn ghost danger" data-action="demoDel">Supprimer la classe démo</button>` : ""}</div>
+          ${A.length ? `<div class="cl-r"><label class="f">Reprendre les réglages d'une autre classe<select id="setFrom"><option value="">Choisir une classe</option>${A.map(k => `<option value="${k.id}">${esc(k.name)}</option>`).join("")}</select></label><button class="btn ghost" data-action="setCopy">Copier dans ${n}</button></div>` : ""}
+          <p class="nte-q">Chaque classe garde ses propres réglages : séquence, courses, piste, barème, contrats. Une nouvelle classe reprend ceux de la classe ouverte, avec une séquence vierge.</p></div>`, "jx-modal");
+    };
+    /* choisir une classe ferme la fenêtre et laisse sur la même page */
+    window.addEventListener("click", e => {
+        if (e.target.closest && e.target.closest('#modalRoot .cl-l [data-action="classOpen"]') && race().chrono.status !== "running")
+            setTimeout(closeModal, 0);
+    }, true);
+    classBadge = function () {
+        return `<div class="cls-big"><span class="cls-n">${esc(cls().name)}</span><button class="btn small ghost" data-action="jx" data-k="cls">Changer de classe</button></div>`;
+    };
+
+    /* ---------- QR pour les tablettes : installer l'application, puis envoyer la séance ---------- */
+    const renderEchange0 = renderEchange;
+    renderEchange = function () {
+        renderEchange0();
+        const c = ui.sub !== "recup" && [...document.querySelectorAll("#main .card.strong")].filter(x => /QR de la séance/.test((x.querySelector("h2") || {}).textContent || "")).pop(), q = c && appQRCard();
+        if (!q)
+            return;
+        const d = document.createElement("details");
+        d.className = "cl-qr";
+        d.open = !!ui.qrInst;
+        d.innerHTML = `<summary>Première fois sur cette tablette ? Installer l'application</summary>${q}`;
+        d.addEventListener("toggle", () => { ui.qrInst = d.open; });
+        c.parentNode.insertBefore(d, c);
     };
 
     render();
