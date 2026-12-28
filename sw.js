@@ -1,6 +1,6 @@
 /* Service worker – CA1 Demi-fond – N'EPS numérique – Emilie BIDAULT et Quentin DELISLE
    L'application fonctionne hors connexion. */
-const VERSION = "demi-fond-test-22";
+const VERSION = "demi-fond-test-23";
 const SHELL = [
   "./fonts/atkinson-next.woff2",
   "./img/jeu-zombie-frac.webp", "./img/jeu-zombie-frac-fond.jpg", "./img/jeu-zombie-frac-titre.jpg",
