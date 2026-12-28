@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.20 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.21 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -1940,6 +1940,13 @@ body.nt:not(.hc){--navy:#07346D;--blue:#0058B0;--bg:#fff;--surface-2:#F5F8FB;--i
 .nt.animer .nt-serre .stile .st-sub,.nt.animer .nt-serre .stile .st-att{font-size:12px;line-height:1.08}
 .nt.animer .nt-serre .stile .st-att span{display:none}
 .nt.animer .tiles-grid .st-sub{display:block!important}
+.nt .tiles-grid .st-sub:empty{display:none!important}
+.nt.animer .di .stile .st-main{min-width:0;grid-template-columns:minmax(0,1fr)}.nt.animer .di .st-tools{padding:2px 3px 3px}.nt.animer .di .stile .st-tools button{min-width:0;-webkit-flex:1 1 0;flex:1 1 0;padding:2px 0}
+.nt.animer .di .st-count.dist{font-size:clamp(24px,min(calc(var(--th,110px)*.24),calc(var(--tw,120px)*.2)),42px)}
+.nt.animer .di-c .stile .st-main{grid-template-columns:minmax(0,1fr) auto;-webkit-column-gap:6px;column-gap:6px;padding:2px 5px 0;justify-items:start}
+.nt.animer .di-c .stile .st-count.dist{font-size:22px;justify-self:end;letter-spacing:-.03em}.nt.animer .di-c .stile .st-name{font-size:14.5px;text-align:left}
+.nt.animer .di-c .stile .st-sub,.nt.animer .di-c .stile .st-att,.nt.animer .di-c .stile .st-psg{grid-column:1/-1;font-size:12.5px;line-height:1.1}
+.nt.animer .di-c .stile .st-tools button{min-height:27px}.nt.animer .di-c .stile.rest .st-count.dist{font-size:14.5px}.nt.animer .di-c .stile.wait .st-count.dist{font-size:19px}
 .nt.is-prof:not(.hc) .chr-demo .btn.orange{background:var(--good)}
 
 /* Chrono hors de J'anime : fine barre, seulement pendant une course */
@@ -30522,7 +30529,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.20", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.21", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -37923,6 +37930,12 @@ catch (e) { }
         if (t && isProf())
             t.insertAdjacentHTML("beforeend", dgBar() + `<div class="dk-leg2 nt-leg">${courseLegendHtml()}</div>`);
     };
+    /* « visé » et « attendu » identiques : un seul des deux */
+    const tileDist0 = tileDist;
+    tileDist = function (s, E) {
+        const h = tileDist0(s, E), v = /visé (\d+:\d\d)(?= ·|<)/.exec(h), a = /class="st-att"[\s\S]*?<\/span>\s*(\d+:\d\d)\s*</.exec(h);
+        return v && a && v[1] === a[1] ? h.replace(/visé \d+:\d\d · /, "").replace(/( · )?visé \d+:\d\d(?=<)/, "") : h;
+    };
     const fitTiles0 = fitTiles;
     fitTiles = function () {
         fitTiles0();
@@ -37950,7 +37963,34 @@ catch (e) { }
             b.style.setProperty("--tw", Math.floor(best.w) + "px");
             b.dataset.size = "m";
         }
-        b.classList.toggle("nt-serre", (parseFloat(b.style.getPropertyValue("--tw")) || 200) < 150);
+        /* Course sur une distance : la largeur suit le nombre de boutons ; tuile compacte plutôt que coupée */
+        const dist = n && ui.animer && isDist();
+        b.classList.toggle("di", !!dist);
+        if (dist) {
+            const o = b.querySelector(".st-tools"), nb = o ? o.children.length : 5, bas = window.innerWidth < 900 ? (($("#dock") || {}).offsetHeight || 0) + 6 : 0, W = b.clientWidth, H = window.innerHeight - b.getBoundingClientRect().top - bas - 12, gap = 6;
+            const plus = cMode() === "exp" ? 32 : cMode() === "int" ? 28 : 0, mini = (race().chrono.status === "idle" ? 70 : 88) + plus, large = Math.max(118, nb * 28 + 14);
+            b.style.maxHeight = Math.max(200, H + 4) + "px";
+            let best = null, kM = 1;
+            for (let k = 1; k <= n; k++) {
+                const r = Math.ceil(n / k), w = (W - gap * (k - 1)) / k, h = (H - gap * (r - 1)) / r;
+                if (w < large && k > 1)
+                    break;
+                kM = k;
+                const v = Math.min(w / 1.35, h);
+                if (h >= mini && (!best || v > best.v))
+                    best = { k, h, v };
+            }
+            const k = best ? best.k : kM, h = Math.floor(best ? Math.min(best.h, 230) : mini);
+            b.style.gridTemplateColumns = `repeat(${k}, minmax(0,1fr))`;
+            b.style.gridAutoRows = h + "px";
+            b.style.setProperty("--th", h + "px");
+            b.style.setProperty("--tw", Math.floor((W - gap * (k - 1)) / k) + "px");
+            b.dataset.size = h >= 142 + plus ? "m" : "s";
+            b.classList.toggle("di-c", h < 116 + plus);
+        }
+        else
+            b.classList.remove("di-c");
+        b.classList.toggle("nt-serre", !dist && (parseFloat(b.style.getPropertyValue("--tw")) || 200) < 150);
     };
 
     /* Hauteur prise en bas de l'écran : barre du chrono et menu (tablette, téléphone) */
