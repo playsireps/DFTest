@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.19 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.20 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2263,6 +2263,45 @@ body.nt.hc .jy-t.e0 button:first-child *,body.nt.hc .jy-t.e2 button:first-child 
 .nt:not(.hc) details.cl-qr{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:12px}.cl-qr>summary{padding:13px 0;line-height:1.35;font-weight:700;color:var(--blue);cursor:pointer}.nt #main .cl-qr .app-qr{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;margin:0 0 14px;border:0;padding:0;box-shadow:none;max-width:none;background:none;border-radius:0}.cl-qr .app-qr img{-webkit-flex:none;flex:none;width:150px;height:150px;margin-right:14px}
 .nt-ob b{font-weight:700}
 @media (min-width:761px){.nt-hero{min-height:236px}.nt-hero-t{padding:20px 32px}.nt-hero-b{margin-top:14px}.nt-home{grid-gap:14px;gap:14px}.nt-rows li{min-height:60px}.nt-rows,.nt-quick{margin-top:6px}.nt-quick button{min-height:46px}}
+
+/* Attendus et projets, bilan */
+.ob{color:var(--ink)}.ob p{margin:0}.ob-h,.ob-a,.ob-f{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-align-items:center;align-items:center}.ob-h{margin-bottom:8px}.ob-h>*{margin:2px 12px 2px 0}.ob-h>:last-child{margin-right:0}.ob-h h1{font-size:27px;margin-right:16px}.ob .ob-sp{-webkit-flex:1;flex:1;margin:0}.ob-1{font-size:18px}
+.nt .ob .btn,.nt .ob-ret .btn{min-height:44px;margin-bottom:0}.ob-ret{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;margin:0 0 12px}.ob-ret .ob-q{margin:0 0 0 14px}
+.ob-s{display:-webkit-inline-flex;display:inline-flex;border:2px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}.ob-s button{border:0;border-right:1px solid var(--line);border-radius:0;background:#fff;padding:0 14px;min-height:42px;font-weight:700;color:var(--navy);font-size:16px}.ob-s button:last-child{border-right:0}.ob-s button[aria-pressed=true]{background:var(--navy);color:#fff}
+.nt .ob-co{min-height:44px;max-width:260px;font-weight:700}
+.ob-a{background:#E6EEF8;border-radius:12px;padding:6px 14px;margin-bottom:8px}.ob-a>*{margin:3px 14px 3px 0}.ob-a b.t{color:var(--navy);font-size:17px}.ob-gr{display:-webkit-inline-flex;display:inline-flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-align-items:center;align-items:center}.ob-gr b.t{margin-right:10px}.ob-gr:last-child{margin-right:0}
+.ob-v{display:-webkit-inline-flex;display:inline-flex;-webkit-align-items:center;align-items:center;font-weight:700}.ob-v span{margin-right:7px}.nt .ob-v input{width:86px;min-height:42px;padding:0 4px;text-align:center;font-weight:700;font-size:16px;margin:0}.ob-d{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;-webkit-flex:none;flex:none}
+.ob-f{margin-bottom:6px}.ob-f .f{border:2px solid var(--line);background:#fff;border-radius:22px;min-height:42px;padding:0 14px;margin:0 7px 2px 0;font-weight:700;color:var(--navy);font-size:15.5px}.ob-f .f[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.ob-q{font-size:15px;color:var(--muted);line-height:1.4}.ob-lg small{margin-left:12px;font-size:14px}.ob-lg b.x{display:inline-block;width:11px;height:11px;background:#0A62C4;-webkit-transform:rotate(45deg);transform:rotate(45deg);margin:0 7px 0 14px}.ob-lg u{display:inline-block;width:22px;height:12px;border-radius:4px;background:#A9D58C;border:1.5px solid #256F16;margin:0 6px 0 0;vertical-align:-1px;box-sizing:border-box}.ob-lg em{display:inline-block;width:5px;height:15px;background:#172B42;border-radius:2px;margin:0 7px 0 14px;vertical-align:-2px}
+.ob-vide{padding:26px 0;font-size:18px;color:var(--muted)}.nt .ob-vide{padding:26px 0}
+.ob-l{display:grid;grid-column-gap:26px;column-gap:26px;border-top:1px solid var(--line)}
+.ob-r{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(70px,120px) 66px 132px;-webkit-align-items:center;align-items:center;grid-column-gap:10px;column-gap:10px;border-bottom:1px solid #D9E1EB;min-width:0}.ob-r .nte-n{min-height:0;height:100%;font-size:16.5px}
+.nt .ob-r input{width:66px;min-height:0;height:calc(var(--oh,42px) - 7px);max-height:36px;text-align:center;font-weight:700;font-size:16.5px;padding:0;margin:0}.ob-per{height:calc(var(--oh,42px) - 7px);max-height:36px;border:2px solid var(--line);border-radius:8px;background:#fff;color:var(--navy);font-weight:700;font-size:13px;padding:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ob-r.im{grid-template-columns:minmax(0,1.2fr) minmax(60px,110px) 96px 118px}.ob-im,.ob-pl{white-space:nowrap;text-align:center;overflow:hidden;text-overflow:ellipsis}.ob-pl{font-size:15px}
+.ob-g{position:relative;display:block;height:20px}.ob-g:before{content:"";position:absolute;left:0;right:0;top:9px;height:3px;background:#D9E1EB}.ob-g u{position:absolute;top:3px;height:14px;border-radius:4px;background:#A9D58C;border:1.5px solid #256F16;box-sizing:border-box}.ob-g b{position:absolute;top:4px;width:12px;height:12px;margin-left:-6px;background:#0A62C4;-webkit-transform:rotate(45deg);transform:rotate(45deg);border:1.5px solid #fff;box-sizing:border-box}.ob-g em{position:absolute;top:0;width:5px;height:20px;margin-left:-2.5px;background:#172B42;border-radius:2px;box-shadow:0 0 0 1.5px #fff}
+.ob-t{display:block;font-weight:700;font-size:13.5px;border-radius:7px;padding:3px 6px;white-space:nowrap;text-align:center;overflow:hidden;text-overflow:ellipsis;background:#EDF0F4;color:#41546B}.ob-t.in,.ob-t.ac{background:#EAF6DC;color:#174A0D}.ob-t.inf{background:#E0F3FB;color:#07468F}.ob-t.sup{background:#FDEBD0;color:#7A3904}.ob-t.pr{background:#FFF6D6;color:#5C4300;box-shadow:inset 0 0 0 1.5px #F7C948}
+.ob-l.ct .ob-bx{display:none}.ob-l.ct .ob-r{grid-template-columns:minmax(0,1fr) 62px 122px}.ob-l.ct .ob-r.im{grid-template-columns:minmax(0,1fr) 92px 110px}.ob-l.tr .ob-r.im{grid-template-columns:minmax(0,1fr) 78px 98px}.ob-l.tr .ob-im,.ob-l.tr .ob-pl{font-size:13.5px}.nt .ob-l.ct input{width:62px}
+.ob-l.tr .ob-r{grid-template-columns:minmax(0,1fr) 56px 104px;grid-column-gap:7px;column-gap:7px}.nt .ob-l.tr input{width:56px}.ob-l.tr .ob-t{font-size:12.5px;padding:3px 2px}.ob-l.tr .nte-n i{margin-right:7px;width:12px;height:12px}.ob-l.pt .nte-n,.ob-l.tr .nte-n{font-size:15.5px}
+.nt .serre .ob-h,.nt .serre .ob-a{margin-bottom:5px}.nt .serre .ob-a{padding:2px 14px}
+.ob-l.tr .ob-r:not(.im){grid-template-columns:minmax(0,1fr) 54px 30px}.ob-l.tr .ob-t{font-size:0;padding:0;height:24px;line-height:24px}.ob-l.tr .ob-t:after{font-size:16px;content:"✓"}.ob-l.tr .ob-t.sup:after{content:"↑"}.ob-l.tr .ob-t.inf:after{content:"↓"}.ob-l.tr .ob-t.sans:after{content:"–"}.ob-l.tr .ob-t.pr:after{content:"?"}
+.ob.sb .ob-lg{display:none}.ob-a .ob-v input{width:78px}.nt .ob-a .ob-v input{width:78px}.ob-a>.ob-v{margin-right:11px}.nt .ob-a .linkbtn{padding:0 2px;margin-right:0}
+/* fiche et fenêtres */
+.nt .ob-fi{width:480px}.ob-fi h3{margin:15px 0 6px;font-size:17px;color:var(--navy)}.ob-li{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}.nt .ob-li input{width:104px;min-height:44px;text-align:center;font-weight:700;-webkit-flex:none;flex:none;margin:0 12px 0 0}
+.ob-tb{width:100%;border-collapse:collapse;font-size:16px}.ob-tb th{font-size:14px;color:var(--navy);background:none;text-transform:none;letter-spacing:0}.nt .ob-tb td,.nt .ob-tb th{padding:5px 4px;border-bottom:1px solid #D9E1EB;text-align:center}.nt .ob-tb td:first-child,.nt .ob-tb th:first-child{text-align:left;white-space:nowrap}.nt .ob-tb input{width:78px;min-height:42px;padding:0 4px;text-align:center;font-weight:700;margin:0}
+.nt .ob-fi select,.nt .ob-fi .tx{width:100%;min-height:44px}.ob-rp{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-align-items:center;align-items:center;margin-bottom:4px}.ob-rp>*{margin:0 10px 6px 0!important}.ob-u{margin:0;padding:0;list-style:none;font-size:16.5px;line-height:1.7}.ob-fi .nte-ck{margin:12px 0}
+.ob-mr{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1.3fr);grid-gap:8px;gap:8px;-webkit-align-items:center;align-items:center;margin-bottom:8px}.nt .ob-mr select,.nt .ob-mr input{width:100%;min-height:44px;margin:0}.ob-m .ob-mr+.jx-o2{margin-top:16px}.ob-man{margin:12px 0 16px}.ob-de h3{margin:14px 0 4px;font-size:20px}
+/* bilan */
+.ob-bw.moy .lec{display:none}.ob-bw.moy .ob-b.v2{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 54px 60px 42px 78px 78px 62px}.ob-b.h .g{white-space:nowrap;overflow:hidden}.ob-bw.bas .ob-p i{height:16px;line-height:16px}.ob-bw.bas .ob-b{line-height:1}.ob-bw.bas .ob-g{height:17px;-webkit-transform:scaleY(.85);transform:scaleY(.85)}
+.ob-bil>.ob-h{margin-top:0}.nt .nt-sub+.ob-bil{margin-top:-14px}.ob-c{display:-webkit-flex;display:flex;margin-bottom:6px}.ob-c div{-webkit-flex:1;flex:1;background:#fff;border:1px solid var(--line);border-radius:10px;padding:3px 14px;margin-right:10px}.ob-c div:last-child{margin-right:0}.ob-c b{font-size:22px;color:var(--navy);margin-right:8px}.ob-c span{font-size:15px}
+.ob-bl{display:grid;grid-column-gap:30px;column-gap:30px}.ob-b{display:grid;width:100%;-webkit-align-items:center;align-items:center;grid-column-gap:12px;column-gap:12px;border:0;border-bottom:1px solid #D9E1EB;border-radius:0;background:none;color:var(--ink);font-size:15.5px;font-weight:400;text-align:left;padding:0;min-width:0;min-height:0}.ob-b.h{font-weight:700;color:var(--navy);font-size:14.5px;border-bottom:2px solid var(--navy);min-height:28px}button.ob-b:hover{background:#F2F7FC}
+.ob-b.v2{grid-template-columns:minmax(0,1.15fr) minmax(0,1.1fr) 56px 62px 44px 82px 82px minmax(0,1.55fr) 60px}.ob-b.v1{grid-template-columns:minmax(0,1.2fr) minmax(0,1.35fr) 80px 80px 70px 100px 70px}.ob-b .c{text-align:center;white-space:nowrap}.ob-b b.p{font-size:17px;color:var(--navy)}.ob-n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700}.ob-b .lec{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14.5px}.ob-b.nc>*{opacity:.65}.ob-b.nc .ob-n{opacity:1}
+.ob-tri{border:0;background:none;color:inherit;font:inherit;font-weight:700;padding:0;min-height:28px}.ob-tri[aria-pressed=true]{text-decoration:underline}
+.ob-p{display:-webkit-inline-flex;display:inline-flex;vertical-align:middle}.ob-p i{width:21px;height:19px;line-height:19px;border-radius:5px;font-style:normal;font-weight:800;text-align:center;margin-right:3px;font-size:13px;background:#EDF0F4;color:#41546B}.ob-p i:last-child{margin-right:0}.ob-p .ok{background:#256F16;color:#fff}.ob-p .near{background:#F7C948;color:#4A3200}.ob-p .far{background:#FDEAE5;color:#86240F;box-shadow:inset 0 0 0 1px #BC3A22}
+.ob-bw.ct .ob-bt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-column-gap:30px;column-gap:30px}.ob-bw.ct .lec,.ob-bw.ct .v2 .k1,.ob-bw.ct .v2 .k3{display:none}.ob-bw.ct .ob-b{font-size:14.5px;grid-column-gap:8px;column-gap:8px}.ob-bw.ct .ob-b.v2{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 48px 72px 72px 50px}.ob-bw.ct .ob-b.v1{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 62px 52px 40px 72px 50px}.ob-bw.ct .ob-b.h{font-size:13px}.ob-bw.ct .h .g{white-space:nowrap;overflow:hidden}.ob-bw.ct b.p{font-size:16px}
+.ob-pied{margin:4px 0 0}.nt .ob-pied .linkbtn{min-height:40px;padding:0 0 0 16px}
+.ob-bw.tel .ob-b{padding:7px 0 5px}.ob-bw.tel .ob-b.v2{grid-template-columns:minmax(0,1fr) 72px 72px 58px;grid-column-gap:8px;column-gap:8px}.ob-bw.tel .ob-b.v1{grid-template-columns:minmax(0,1fr) 62px 74px 58px;grid-column-gap:8px;column-gap:8px}.ob-bw.tel .lec,.ob-bw.tel .k1,.ob-bw.tel .k3,.ob-bw.tel .v2 .k2,.ob-bw.tel .h .g{display:none}.ob-bw.tel button.ob-b .g{grid-column:1/-1;grid-row:2;margin-top:3px}
+@media (max-width:759px){.nt .nte-o3{display:grid}.ob-h h1{width:100%;margin:0 0 4px;font-size:24px}.ob-h .ob-sp,.ob-f .ob-sp{display:none}.ob-bil .ob-h .btn{-webkit-flex:1 1 40%;flex:1 1 40%;padding:0 8px;margin-right:6px;font-size:15.5px}.ob-c span{font-size:14px}.ob-s button{padding:0 11px;font-size:15px}.ob-c{-webkit-flex-wrap:wrap;flex-wrap:wrap}.ob-c div,.ob-c div:last-child{-webkit-flex:1 1 42%;flex:1 1 42%;margin:0 6px 6px 0;padding:5px 10px}.ob-a{padding:8px 10px}.ob-a>b.t{width:100%}.ob-gr b.t{width:100%;margin-bottom:3px}.nt .ob-v input{width:78px}.ob-v{min-width:140px}.ob-v span{-webkit-flex:1;flex:1}.ob-f .f{min-height:40px;padding:0 11px;font-size:15px}.ob-lg{margin:4px 0}.nt .ob-fi{width:100%}.ob-mr{grid-template-columns:minmax(0,1fr)}.nt .ob-pied .linkbtn{padding:0 18px 0 0}.ob-l .ob-r{min-height:0}.nt .ob-l .ob-r .nte-n{grid-column:auto}}
+.hc .ob,.hc .ob-q,.hc .ob b.t,.hc .ob-c b,.hc .ob-b,.hc .ob-b b.p,.hc .ob-n,.hc .ob-tb th,.hc .ob-fi h3,.hc .ob-tri{color:#000}.hc .ob-a,.hc .ob-s,.hc .ob-c div,.hc .ob-per{background:#fff;color:#000;border:2px solid #000}.hc .ob-s button,.hc .ob-f .f{background:#fff;color:#000;border-color:#000}.hc .ob-s button[aria-pressed=true],.hc .ob-f .f[aria-pressed=true]{background:#000;color:#fff}.hc button.ob-b,.hc button.ob-b:hover{background:#fff;color:#000}.hc .ob-b,.hc .ob-r{border-bottom-color:#000}.hc .ob-t{color:#000;box-shadow:inset 0 0 0 1.5px #000}.hc .ob-fi{background:#fff!important;color:#000}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30483,7 +30522,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.19", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.20", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -37956,7 +37995,7 @@ catch (e) { }
         const abs = D.all.length - D.pres.length, rows = [];
         rows.push(row("Appel", ap ? `Fait : ${D.pres.length} élève(s) sur ${D.all.length}` : `${D.all.length} élève(s)`, ap ? "Modifier" : "Faire l'appel", "nte", "appel"));
         rows.push(row("VMA", D.noVma.length ? `${D.noVma.length} élève(s) sans valeur` : "Toutes renseignées", D.noVma.length ? "Compléter" : "Voir", "nte", "vma"));
-        rows.push(imposed() ? row("Contrats", "Imposés par l'enseignant", "Voir", "projet", "contrats") : row("Contrats", D.ct ? `${D.part.length - D.ct.miss} sur ${D.part.length} choisis` : `${D.withC} choisis`, "Voir", "projet", "projEl"));
+        rows.push(imposed() ? row("Attendus et projets", "Objectif fixé par l'enseignant", "Voir", "projet", "contrats") : row("Attendus et projets", D.ct ? `${D.part.length - D.ct.miss} sur ${D.part.length} projets choisis` : `${D.withC} projets choisis`, "Voir", "projet", "projEl"));
         /* ce qui empêche d'animer la leçon passe en premier */
         if (D.pres.length && !D.part.length)
             rows.unshift(row("Partants", `Aucun élève ne court ${esc(D.c.name)}`, "Choisir", "prep", "eleves"));
@@ -38167,7 +38206,7 @@ catch (e) { }
             return;
         }
         const ok = k.appelOk === dayKey(), mv = k.students.filter(s => !s.vma).length, np = k.students.filter(s => ctOwnAny(s.id)).length;
-        const T = [["appel", "Appel", ok ? "Fait" : "À faire"], ["vma", "VMA et équipes", mv ? `${mv} VMA à compléter` : "Toutes les VMA sont remplies"], ["att", "Attendus et projets", imposed() ? "Contrat imposé" : np ? `${np} projet${pl(np)} choisi${pl(np)}` : "Aucun projet choisi"]];
+        const T = [["appel", "Appel", ok ? "Fait" : "À faire"], ["vma", "VMA et équipes", mv ? `${mv} VMA à compléter` : "Toutes les VMA sont remplies"], ["att", "Attendus et projets", imposed() ? "Objectif fixé par l'enseignant" : np ? `${np} projet${pl(np)} choisi${pl(np)}` : "Aucun projet choisi"]];
         $("#main").innerHTML = `<div class="nte">${teteE()}
     ${k.students.length ? `<div class="nte-o3" role="group" aria-label="Que voulez-vous faire ?">${T.map(x => `<button id="nt-${x[0]}" data-action="nte" data-k="tab" data-v="${x[0]}" aria-pressed="${N.tab === x[0]}"><b>${x[1]}</b><span>${x[2]}</span></button>`).join("")}</div>
     ${N.tab === "vma" ? vueVma() : N.tab === "att" ? vueAtt() : vueAppel()}` : `<div class="nte-vide"><h2>Cette classe est vide</h2><p>Reprenez une classe de N'Teacher, collez une liste ou saisissez les élèves.</p><button class="btn green" data-action="nte" data-k="imp">Ajouter ou importer</button></div>`}</div>${N.fiche ? ficheE() : ""}`;
@@ -40290,6 +40329,430 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         d.innerHTML = `<summary>Première fois sur cette tablette ? Installer l'application</summary>${q}`;
         d.addEventListener("toggle", () => { ui.qrInst = d.open; });
         c.parentNode.insertBefore(d, c);
+    };
+    /* =================================================================
+       ATTENDUS ET PROJETS : une seule page, et un bilan au choix de l'enseignant
+       Deux notions seulement : l'attendu (enseignant) et le projet (élève).
+       ================================================================= */
+    const elO = sid => cls().students.find(x => x.id === sid);
+    const compteO = () => imposed() ? "att" : S.settings.scoring.cmpPts === "att" ? "att" : "pj";
+    const vueO = () => imposed() ? "att" : ["att", "pj"].indexOf(S.settings.scoring.cmpVue) >= 0 ? S.settings.scoring.cmpVue : "deux";
+    const formeO = sid => isForme(sid) ? 10 : 0;
+
+    /* ---------- Règles de calcul ---------- */
+    /* Un projet présent au départ est figé pour la course : une saisie tardive sur la tablette ne le change plus */
+    const ctProj0 = ctProj;
+    ctProj = function (s, p) {
+        const q = ctProj0(s, p);
+        if (imposed() || (q && q.src.indexOf("tablette") !== 0))
+            return q;
+        const r = race(), f = (r.pfx || {})[s.id];
+        if (f && f[p] != null && (r.chrono.status !== "idle" || hasData(cls(), course().id)))
+            return { v: +f[p], src: "tablette élève" };
+        return q;
+    };
+    const launch0 = launch;
+    launch = function (ts) {
+        const r = race();
+        delete r.pfx;
+        if (!imposed()) {
+            const F = {};
+            cls().students.forEach(s => { if (s.runs === false) return; const L = P().map((_, i) => { const q = ctProj0(s, i); return q && q.src.indexOf("tablette") === 0 ? q.v : null; }); if (L.some(x => x != null)) F[s.id] = L; });
+            if (Object.keys(F).length)
+                r.pfx = F;
+        }
+        return launch0(ts);
+    };
+    /* Allure visée : le projet de l'élève ; sans projet, ou si l'enseignant fixe l'objectif, le milieu de l'attendu */
+    const targetPct0 = targetPct;
+    targetPct = function (sid, p) {
+        const s = elO(sid);
+        if (!s)
+            return targetPct0(sid, p);
+        if (!imposed()) {
+            const t = race().targets[sid];
+            if (t && t[p] != null)
+                return t[p] - formeO(sid);
+            const q = ctProj(s, p);
+            if (q && q.src.indexOf("tablette") === 0)
+                return q.v - formeO(sid);
+        }
+        const A = ctAtt(s, p);
+        return A.min == null ? targetPct0(sid, p) : (A.min + A.max) / 2 - formeO(sid);
+    };
+    /* Attendu en plots (ou en secondes, du plus rapide au plus lent) pour une série */
+    function plageO(s, p) {
+        const A = ctAtt(s, p), q = P()[p], f = formeO(s.id);
+        if (!s.vma || !q || A.min == null)
+            return null;
+        if (isDist())
+            return q.dist ? [Math.round(q.dist / (speed(s.vma, A.max - f) / 3.6)), Math.round(q.dist / (speed(s.vma, A.min - f) / 3.6))] : null;
+        return [roundPl(plotsIn(s.vma, A.min - f, q.dur)), roundPl(plotsIn(s.vma, A.max - f, q.dur))];
+    }
+    const etatO = (n, R) => { const t = n < R[0] ? R[0] : n > R[1] ? R[1] : n; return t === n ? "ok" : isDist() ? timeStatus(n, t) : contractStatus(n, t); };
+    let obArch = false;
+    /* Quand l'attendu compte : série réussie dans la fourchette, sinon écart mesuré à la borne la plus proche */
+    function parAttendu(s, e) {
+        const sc = S.settings.scoring, n = P().length;
+        let ok = 0, near = 0, w = 0;
+        e.perP.forEach((q, i) => {
+            const R = plageO(s, i);
+            q.pl = R;
+            q.st = null;
+            if (!R) {
+                q.t = null;
+                return;
+            }
+            if (q.n == null) {
+                q.t = Math.round((R[0] + R[1]) / 2);
+                return;
+            }
+            const m = (R[0] + R[1]) / 2;
+            q.st = etatO(q.n, R);
+            q.t = q.n < R[0] ? R[0] : q.n > R[1] ? R[1] : obArch ? q.n : isDist() ? Math.round(m) : roundPl(m);
+            w++;
+            if (q.st === "ok") ok++;
+            if (q.st === "near") near++;
+        });
+        const av = e.contratPts + e.bonus;
+        e.ok = ok;
+        e.near = near;
+        e.withT = w;
+        e.contratPts = sc.contrat && w ? ok * sc.contratPts + near * (sc.nearPts || 0) : 0;
+        e.bonus = sc.contrat && w && ok === n ? sc.bonusAll : 0;
+        e.points += e.contratPts + e.bonus - av;
+        return e;
+    }
+    const evaluateDist0 = evaluateDist;
+    evaluateDist = function (s) { const e = evaluateDist0(s); return compteO() === "att" ? parAttendu(s, e) : e; };
+    const evalCurrent0 = evalCurrent;
+    evalCurrent = function (s) { const e = evalCurrent0(s); return compteO() === "att" && !isBal() && !isDist() ? parAttendu(s, e) : e; };
+    const archive0 = archive;
+    archive = function () { obArch = true; try { return archive0.apply(this, arguments); } finally { obArch = false; } };
+    const tileHtmlO = tileHtml;
+    tileHtml = function (s, p) { const h = tileHtmlO(s, p), R = compteO() === "att" && !isBal() && !isDist() ? plageO(s, p) : null; return R ? h.replace(/contrat [\d½.,]+/, "attendu " + (R[0] === R[1] ? fp(R[0]) : fp(R[0]) + " à " + fp(R[1]))) : h; };
+    /* Plus de troisième chiffre « contrat validé » : la référence est toujours le projet actuel */
+    const sansCv = f => function (s, p) {
+        const C = ctRace().cv, c = C[s.id];
+        if (!c || c.st !== "valide")
+            return f(s, p);
+        C[s.id] = { st: "valide", at: c.at, v: null };
+        try { const R = f(s, p); if (R && R.cv) R.cv = c; return R; }
+        finally { C[s.id] = c; }
+    };
+    ctRow = sansCv(ctRow);
+    psgRef = sansCv(psgRef);
+
+    /* ---------- Projet comparé à l'attendu ---------- */
+    function analO(s) {
+        const c = ctRace().cv[s.id] || null, A = P().map((_, i) => ctAtt(s, i)), pv = P().map((_, i) => { const q = ctProj(s, i); return q ? q.v : null; });
+        let g = 0;
+        pv.forEach((v, i) => { const a = A[i]; if (v == null || a.min == null) return; const m = a.min === a.max ? +CTS().ctTol || 0 : 0, d = v < a.min - m ? v - a.min : v > a.max + m ? v - a.max : 0; if (Math.abs(d) > Math.abs(g)) g = d; });
+        const has = pv.some(v => v != null), z = !has ? "sans" : g < 0 ? "inf" : g > 0 ? "sup" : "in", hors = z === "inf" || z === "sup";
+        const ac = hors && c && c.st === "valide" && Array.isArray(c.v) && pv.every((v, i) => v === (c.v[i] == null ? null : c.v[i])), pr = hors && c && c.st === "ajuster" && c.adj != null ? c.adj : null;
+        return { s, A, pv, has, z, hors, ac, pr, disc: hors && !ac, c };
+    }
+    const nb = v => fmt(v, v % 1 ? 1 : 0);
+    const plA = a => a.min === a.max ? nb(a.min) : nb(a.min) + " à " + nb(a.max);
+    const listeO = (L, u) => { const v = L.filter(x => x != null); return !v.length ? "–" : v.length === L.length && v.every(x => x === v[0]) ? nb(v[0]) + u : L.map(x => x == null ? "–" : nb(x)).join(" / ") + u; };
+    const moyO = L => { const v = L.filter(x => x != null); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+    const TAGO = { in: "Dans l'attendu", inf: "En dessous", sup: "Au-dessus", sans: "Pas de projet" };
+    const tagO = D => `<span class="ob-t ${D.pr != null ? "pr" : D.ac ? "ac" : D.z}">${D.pr != null ? `Proposé : ${nb(D.pr)} %` : D.ac ? "D'accord" : TAGO[D.z]}</span>`;
+    let domO = [65, 105];
+    const domaine = L => { const v = L.filter(x => x != null && !isNaN(x)); domO = [Math.max(30, Math.min(65, Math.floor(Math.min.apply(null, v.concat(65)) / 5) * 5)), Math.min(140, Math.max(105, Math.ceil(Math.max.apply(null, v.concat(105)) / 5) * 5))]; };
+    const posO = q => Math.max(0, Math.min(100, (q - domO[0]) / (domO[1] - domO[0]) * 100));
+    const barO = (a, p, r) => `<i class="ob-g" aria-hidden="true">${a && a[0] != null ? `<u style="left:${posO(a[0])}%;width:${Math.max(4, posO(a[1]) - posO(a[0]))}%"></u>` : ""}${p != null ? `<b style="left:${posO(p)}%"></b>` : ""}${r != null ? `<em style="left:${posO(r)}%"></em>` : ""}</i>`;
+    const segO = (lab, k, L, on) => `<div class="ob-s" role="group" aria-label="${lab}">${L.map(x => `<button id="ob-${k}-${x[0]}" data-action="jx" data-k="${k}" data-v="${x[0]}" aria-pressed="${x[0] === on}">${x[1]}</button>`).join("")}</div>`;
+    const coursO = () => { const C = S.settings.courses; return C.length < 2 ? `<b class="ob-1">${esc(course().name)}</b>` : C.length > 4 ? `<select class="ob-co" id="ob-co" data-ob="co" aria-label="Course">${C.map(c => `<option value="${c.id}" ${c.id === course().id ? "selected" : ""}>${esc(c.name)}</option>`).join("")}</select>` : segO("Course", "obCo", C.map(c => [c.id, esc(c.name)]), course().id); };
+    const grpO = () => classTeams().map(t => ({ k: t.key, l: t.label }));
+    const attG = k => ctRace().att.g && ctRng(ctRace().att.g[k]) ? ctRng(ctRace().att.g[k]) : null;
+    const srcO = { "groupe": "attendu de l'équipe", "classe": "attendu de la classe", "série": "réglage de la course" };
+
+    /* ---------- La page ---------- */
+    vueAtt = function () {
+        const L = stuSorted(cls().students).filter(s => !s.stat && s.runs !== false), N = NE(), im = imposed(), X = L.map(analO), n = f => X.filter(f).length;
+        const F = [["", "Tous", X.length], ["disc", "À discuter", n(d => d.disc)], ["hors", "Hors de l'attendu", n(d => d.hors)], ["sans", "Sans projet", n(d => d.z === "sans")]];
+        const f = im ? "" : N.obf || "", V = X.filter(d => !f || (f === "sans" ? d.z === "sans" : d[f]));
+        domaine([].concat.apply([], X.map(d => d.A.map(a => a.min).concat(d.A.map(a => a.max), d.pv))));
+        const C = ctRace().att.c, cr = C && ctRng(C), inp = (id, d, v, ph, lab) => `<input type="text" inputmode="text" autocomplete="off" id="${id}" ${d} value="${v}" placeholder="${ph}" aria-label="${lab}">`;
+        const row = d => { const s = d.s, a = d.A[0], R = plageO(s, 0), w = d.pv.length && d.pv.every(v => v === d.pv[0]) ? d.pv[0] : null, per = d.has && w == null;
+            return `<div class="ob-r z-${d.pr != null ? "pr" : d.z}${im ? " im" : ""}">${nomB(s)}<span class="ob-bx" title="Attendu : ${esc(d.A.every(q => plA(q) === plA(a)) ? plA(a) : d.A.map(plA).join(" / "))} %">${barO([a.min, a.max], im ? null : moyO(d.pv))}</span>${im ? `<b class="ob-im">${esc(d.A.every(q => plA(q) === plA(a)) ? plA(a) : d.A.map(plA).join(" / "))} %</b><span class="ob-pl">${!s.vma ? "VMA ?" : R ? plTx(R) : ""}</span>` : per ? `<button class="ob-per" data-action="nte" data-k="fiche" data-sid="${s.id}" aria-label="Projet de ${esc(nomE(s))}, série par série">${listeO(d.pv, "").replace(/ \/ /g, "/")}</button>${tagO(d)}` : `${inp("obp-" + s.id, `data-ob="pj" data-sid="${s.id}"`, w != null ? nb(w) : "", "–", `Projet de ${esc(nomE(s))}, en % de VMA`)}${tagO(d)}`}</div>`; };
+        return `<div class="ob"><div class="ob-h">${coursO()}<button class="linkbtn" id="obplus" data-action="jx" data-k="obPlus">Stratégie, consigne…</button><span class="ob-sp"></span><span class="ob-q">L'objectif est fixé par</span>${segO("L'objectif est fixé par", "obQui", [["impose", "L'enseignant"], ["choisi", "L'élève"]], im ? "impose" : "choisi")}</div>
+    <div class="ob-a"><b class="t">Mon attendu, % de VMA</b><label class="ob-v"><span>Classe</span>${inp("obc", 'data-ob="ac"', cr ? plA(cr) : "", esc(ctSerTxt()), "Attendu pour la classe")}</label>${grpO().map(t => { const g = attG(t.k); return `<label class="ob-v"><span><i class="ob-d" style="background:${teamColor(t.l)}"></i>${esc(t.l)}</span>${inp("obg-" + esc(t.k), `data-ob="ag" data-g="${esc(t.k)}"`, g ? plA(g) : "", "classe", `Attendu pour l'équipe ${esc(t.l)}`)}</label>`; }).join("")}</div>
+    <div class="ob-f">${im ? `<p class="ob-q">Tous les élèves courent à l'attendu.</p>` : F.map(x => `<button class="f" id="obf${x[0]}" data-action="jx" data-k="obF" data-v="${x[0]}" aria-pressed="${f === x[0]}">${x[1]} ${x[2]}</button>`).join("")}<span class="ob-sp"></span><p class="ob-q ob-lg"><u></u>attendu${im ? "" : `<b class="x"></b>projet`}<small>de ${domO[0]} à ${domO[1]} % de VMA</small></p></div>
+    ${V.length ? `<div class="ob-l">${V.map(row).join("")}</div>` : `<p class="ob-vide">${f === "disc" ? "Aucun projet à discuter." : f === "sans" ? "Tous les élèves ont un projet." : L.length ? "Aucun projet hors de l'attendu." : "Aucun élève ne court. Faites l'appel d'abord."}</p>`}</div>`;
+    };
+    const plTx = R => isDist() ? (R[0] === R[1] ? mmss(R[0]) : mmss(R[0]) + " à " + mmss(R[1])) : (R[0] === R[1] ? fp(R[0]) : fp(R[0]) + " à " + fp(R[1])) + " plots";
+    /* Toute la classe à l'écran quand c'est possible */
+    function ajusterO() {
+        const b = $("#main .ob-l"), box = $("#main .nte");
+        if (!b)
+            return;
+        const n = b.children.length;
+        if (box)
+            box.classList.toggle("serre", cls().students.length > 20 || window.innerHeight < 700);
+        const W = b.clientWidth, H = window.innerHeight - (b.getBoundingClientRect().top + window.scrollY) - 8 - ntBas();
+        let M = null;
+        for (let k = 1; k <= 4; k++) {
+            const w = (W - 26 * (k - 1)) / k;
+            if (k > 1 && w < 262)
+                break;
+            const h = Math.min(44, H / Math.ceil(n / k)), ok = h >= 32;
+            if (!M || (!M.ok && h > M.h))
+                M = { k, w, h, ok, r: Math.ceil(n / k) };
+        }
+        if (M.h < 28)
+            M.h = 42;
+        const h = Math.floor(M.h * 10) / 10;
+        b.style.gridTemplateColumns = `repeat(${M.k}, minmax(0,1fr))`;
+        b.style.gridTemplateRows = `repeat(${M.r}, ${h}px)`;
+        b.style.setProperty("--oh", h + "px");
+        b.classList.toggle("ct", M.w < 455);
+        b.classList.toggle("tr", M.w < 335);
+        b.parentNode.classList.toggle("sb", M.w < 455);
+        b.classList.toggle("pt", h < 36);
+    }
+    const ajusterE0 = ajusterE;
+    ajusterE = function () { ajusterE0(); ajusterO(); };
+    window.addEventListener("resize", () => { if (ui.view === "prep" && ui.sub === "eleves") ajusterO(); else if (ui.view === "bilans") ajusterB(); });
+
+    /* ---------- Fiche de l'élève, dans cette page ---------- */
+    const ficheE0 = ficheE;
+    ficheE = function () {
+        const s = elO(NE().fiche);
+        if (!s || NE().tab !== "att")
+            return ficheE0();
+        const D = analO(s), r = ctRace(), own = (r.att.s || {})[s.id] || {}, or = ctRng(own), im = imposed(), dist = isDist();
+        const b = D.pv.map((v, i) => v == null ? null : v < D.A[i].min ? D.A[i].min : v > D.A[i].max ? D.A[i].max : v), prop = D.hors ? Math.round(moyO(b)) : null, ini = r.pinit[s.id];
+        const reste = (() => { const sv = (r.att.s || {})[s.id]; if (!sv) return D.A[0]; delete r.att.s[s.id]; const a = ctAtt(s, 0); r.att.s[s.id] = sv; return a; })();
+        const val = i => { const o = dist ? ((race().timeTargets || {})[s.id] || [])[i] : ownPlotTarget(s.id, i); return o != null ? o : D.pv[i] == null || !s.vma ? null : dist ? Math.round(P()[i].dist / (s.vma * D.pv[i] / 100 / 3.6)) : roundPl(plotsIn(s.vma, D.pv[i], P()[i].dur)); };
+        return `<div class="nte-o" data-action="nte" data-k="ferme"></div><aside class="nte-f ob-fi" aria-label="Attendu et projet de ${esc(nomE(s))}"><div class="nte-ft"><h2>${esc(nomE(s))}</h2><button class="linkbtn" data-action="nte" data-k="ferme">Fermer</button></div>
+      <p class="ob-q">${s.vma ? `VMA ${fmt(s.vma)} km/h` : `<b class="nte-w">VMA à renseigner</b>`}${s.equipe ? `, équipe ${esc(s.equipe)}` : ""}, ${esc(course().name)}${isForme(s.id) ? `, <b>petite forme : cibles à −10 %</b>` : ""}</p>
+      <h3>Mon attendu pour cet élève</h3><div class="ob-li"><input type="text" id="obs" autocomplete="off" data-ob="as" data-sid="${s.id}" value="${or ? plA(or) : ""}" placeholder="${plA(reste)}" aria-label="Attendu personnel, en % de VMA"><span class="ob-q">% de VMA. ${or ? `Remplace ${plA(reste)} (${srcO[reste.src]}). Videz pour y revenir.` : `Vide : ${srcO[reste.src]}.`}</span></div>
+      ${im ? `<h3>Ce qu'il doit faire</h3><ul class="ob-u">${P().map((p, i) => { const R = plageO(s, i); return `<li>${serO(p, i)} : <b>${R ? plTx(R) : "VMA à renseigner"}</b></li>`; }).join("")}</ul>` : `<h3>Son projet</h3><table class="ob-tb"><thead><tr><th>Série</th><th>% VMA</th><th>${dist ? "Temps" : "Plots"}</th><th>Attendu</th></tr></thead><tbody>${P().map((p, i) => { const R = plageO(s, i), v = val(i); return `<tr><td>${serO(p, i)}</td><td><input type="text" inputmode="decimal" id="obq${i}" data-ob="pc" data-i="${i}" data-sid="${s.id}" value="${D.pv[i] != null ? nb(D.pv[i]) : ""}" placeholder="–" aria-label="Projet, série ${i + 1}, en % de VMA"></td><td><input type="text" inputmode="${dist ? "text" : "decimal"}" id="obw${i}" data-ob="pl" data-i="${i}" data-sid="${s.id}" value="${v == null ? "" : dist ? mmss(v) : nb(v)}" placeholder="–" aria-label="Projet, série ${i + 1}, ${dist ? "temps visé" : "en plots"}"></td><td>${R ? plTx(R).replace(" plots", "") : plA(D.A[i]) + " %"}</td></tr>`; }).join("")}</tbody></table>
+      <p class="ob-q">${ini && listeO(ini.v, "") !== listeO(D.pv, "") ? `Premier projet : ${listeO(ini.v, " %")}. ` : ""}${D.z === "sans" ? "Pas encore de projet : l'élève court au milieu de l'attendu." : D.z === "in" ? "Projet dans l'attendu : accepté d'office." : `Projet ${D.z === "inf" ? "en dessous" : "au-dessus"} de l'attendu.${D.pr == null && !D.ac ? " Sans réponse de votre part, il reste valable." : ""}`}</p>
+      ${D.hors ? `<h3>Ma réponse</h3><div class="ob-rp"><button class="btn ${D.ac ? "green" : "ghost"}" id="obok" data-action="jx" data-k="obOk" data-sid="${s.id}" aria-pressed="${!!D.ac}">${D.ac ? "✓ D'accord" : "D'accord"}</button>${D.pr != null ? `<button class="btn green" id="obap" data-action="jx" data-k="obAp" data-sid="${s.id}">Appliquer ${nb(D.pr)} %</button>` : `<button class="btn ghost" id="obpr" data-action="jx" data-k="obPr" data-sid="${s.id}" data-v="${prop}">Proposer ${nb(prop)} %</button>`}<button class="linkbtn" id="obau" data-action="jx" data-k="obAu" data-sid="${s.id}" data-v="${D.pr != null ? D.pr : prop}">Autre valeur</button>${D.c ? `<button class="linkbtn" id="obef" data-action="jx" data-k="obEf" data-sid="${s.id}">Effacer</button>` : ""}</div>${D.pr != null ? `<p class="ob-q">Proposé : ${nb(D.pr)} %. L'élève le voit sur sa tablette après un nouveau QR de séance. Son projet ne change que si vous appuyez sur Appliquer.</p>` : ""}` : ""}`}
+      <h3>Stratégie attendue</h3><select id="obst" data-ob="st" data-lv="s" data-g="${s.id}" aria-label="Stratégie attendue">${stratO(own.str, attStr(s) && !own.str ? STR_ATT[attStr(s)] + " (déjà fixée plus haut)" : "Aucune en particulier")}</select>
+      <h3>Consigne</h3><input type="text" class="tx" id="obno" data-ob="no" data-lv="s" data-g="${s.id}" maxlength="200" value="${esc(own.note || "")}" placeholder="Consigne pour cet élève" aria-label="Consigne">
+      <label class="nte-ck"><input type="checkbox" id="nf-forme" data-forme="${s.id}" data-nte="1" ${isForme(s.id) ? "checked" : ""}> Petite forme aujourd'hui : cibles à −10 %</label>
+      <div class="nte-fb"><button class="btn ghost" id="nfpr" data-action="nte" data-k="saute" data-v="-1">Précédent</button><button class="btn ghost" id="nfsu" data-action="nte" data-k="saute" data-v="1">Suivant</button></div></aside>`;
+    };
+    const serO = (p, i) => isDist() ? `F${i + 1}, ${p.dist} m` : `S${i + 1}, ${durLabel(p.dur)}`;
+    const stratO = (v, vide) => `<option value="">${esc(vide.charAt(0).toUpperCase() + vide.slice(1))}</option>` + Object.keys(STR_ATT).map(k => `<option value="${k}" ${v === k ? "selected" : ""}>${STR_ATT[k].charAt(0).toUpperCase() + STR_ATT[k].slice(1)}</option>`).join("");
+
+    /* ---------- Stratégie, consigne et autres réglages ---------- */
+    function plusO() {
+        const A = ctRace().att, G = [["c", "", "Classe", A.c || {}]].concat(grpO().map(t => ["g", t.k, t.l, (A.g || {})[t.k] || {}]));
+        modal(`<div class="jx-cas ob-m"><h2>Stratégie et consigne, ${esc(course().name)}</h2>${G.map(g => `<div class="ob-mr"><b>${esc(g[2])}</b><select id="obm${g[0]}${esc(g[1])}" data-ob="st" data-lv="${g[0]}" data-g="${esc(g[1])}" aria-label="Stratégie, ${esc(g[2])}">${stratO(g[3].str, "Stratégie libre")}</select><input type="text" id="obn${g[0]}${esc(g[1])}" data-ob="no" data-lv="${g[0]}" data-g="${esc(g[1])}" maxlength="200" value="${esc(g[3].note || "")}" placeholder="Consigne" aria-label="Consigne, ${esc(g[2])}"></div>`).join("")}
+      ${S.settings.courses.length > 1 ? `<button class="jx-o2" data-action="attCopy"><b>Copier vers les autres courses</b>Mêmes attendus, stratégies et consignes</button>` : ""}
+      ${imposed() ? "" : `<button class="jx-o2" data-action="jx" data-k="obTous"><b>Donner le même projet à tous</b>Remplace les projets déjà saisis</button>`}
+      <button class="jx-o2" data-action="formeOpen"><b>Petite forme du jour</b>Cibles baissées de 10 % pour les élèves choisis</button>
+      <button class="jx-o2" data-action="jx" data-k="obDet"><b>Tableau détaillé et suivi</b>Écarts de chaque élève, filtres et tolérance</button>
+      <div class="row" style="justify-content:flex-end"><button class="btn primary" data-action="modalClose">Fermer</button></div></div>`, "jx-modal");
+    }
+
+    /* ---------- Bilan ---------- */
+    const picO = L => L.length > 4 ? `<span class="ob-nb">${L.filter(x => x === "ok").length} sur ${L.length}</span>` : `<span class="ob-p" role="img" aria-label="${L.map(z => z === "ok" ? "réussi" : z === "near" ? "presque" : z === "far" ? "non réussi" : "sans résultat").join(", ")}">${L.map(z => `<i class="${z || "no"}">${z === "ok" ? "✓" : z === "near" ? "≈" : z === "far" ? "✕" : "–"}</i>`).join("")}</span>`;
+    const tenuO = L => { const v = L.filter(Boolean); return v.length > 0 && v.filter(x => x === "ok").length * 2 > v.length; };
+    function ligneO(s) {
+        const e = evalCurrent(s), f = formeO(s.id), dist = isDist(), pv = P().map((_, i) => { const q = ctProj(s, i); return q ? q.v - f : null; }), couru = e.total > 0;
+        const A = P().map((_, i) => ctAtt(s, i)), fait = i => couru && e.perP[i].n != null;
+        const sA = P().map((_, i) => { const R = plageO(s, i); return fait(i) && R ? etatO(e.perP[i].n, R) : null; });
+        const has = pv.some(v => v != null) || (!imposed() && ctOwnAny(s.id)), sP = has ? P().map((_, i) => { if (!fait(i) || (!ctProj(s, i) && (dist ? ownTimeTarget(s.id, i) : ownPlotTarget(s.id, i)) == null)) return null; const t = dist ? targetTime(s, i) : targetPlots(s, i); return t == null ? null : etatO(e.perP[i].n, [t, t]); }) : null;
+        const a = [moyO(A.map(x => x.min)) - f, moyO(A.map(x => x.max)) - f], p = moyO(pv), re = couru && e.pctReal != null ? e.pctReal : null;
+        return { s, e, a, p, re, sA, sP, pv, couru, has, tA: tenuO(sA), tP: !!sP && tenuO(sP), gA: re == null ? null : re < a[0] ? re - a[0] : re > a[1] ? re - a[1] : 0, gP: re == null || p == null ? null : re - p };
+    }
+    const lectO = d => !d.couru ? "Pas de résultat" : !d.s.vma ? "VMA manquante" : !d.has ? (d.tA ? "Attendu respecté, pas de projet" : "Attendu non respecté, pas de projet") : d.tA && d.tP ? "Attendu respecté, projet tenu" : d.tA ? "Attendu respecté, projet non tenu" : d.tP ? "Projet tenu, hors de l'attendu" : "Ni l'attendu ni le projet";
+    const sgO = g => g == null ? "–" : Math.round(g) === 0 ? "0" : (g > 0 ? "+" : "−") + Math.abs(Math.round(g));
+    const ptsO = e => fmt(e.points, e.points % 1 ? 1 : 0);
+    const renderSynthese0 = renderSynthese;
+    renderSynthese = function () {
+        if (!isProf() || !ui.unlocked || ui.sub === "seance" || isBal())
+            return renderSynthese0();
+        if (ui.obTab) {
+            renderSynthese0();
+            const h = `<div class="ob-ret"><button class="btn ghost" data-action="jx" data-k="obTab" data-v="">Retour au bilan</button><p class="ob-q">Classement des équipes et tableau complet.</p></div>`, a = $("#main .nt-sub");
+            if (a) a.insertAdjacentHTML("afterend", h); else $("#main").insertAdjacentHTML("afterbegin", h);
+            return;
+        }
+        const im = imposed(), sc = S.settings.scoring, v = vueO(), two = v === "deux", X = runners().map(ligneO), C = X.filter(d => d.couru), wP = C.filter(d => d.has && d.s.vma), wA = C.filter(d => d.s.vma), so = ui.synthSort;
+        X.sort((x, y) => so === "nom" ? (x.s.nom + x.s.prenom).localeCompare(y.s.nom + y.s.prenom, "fr") : y.e.points - x.e.points || (y.re || 0) - (x.re || 0));
+        domaine([].concat.apply([], X.map(d => [d.a[0], d.a[1], d.p, d.re])));
+        const K = [];
+        if (v !== "pj") K.push([`${wA.filter(d => d.tA).length} / ${wA.length}`, "attendu respecté"]);
+        if (v !== "att") K.push([`${wP.filter(d => d.tP).length} / ${wP.length}`, `projet${pl(wP.length)} tenu${pl(wP.length)}`]);
+        if (two) K.push([wP.filter(d => d.tP && d.tA).length, "les deux à la fois"]);
+        if (!im) K.push([X.filter(d => !d.has).length, "sans projet"]);
+        const c = (t, k) => `<span class="c ${k || ""}">${t}</span>`, nS = P().length, ent = nS > 4 ? "Séries" : P().map((_, i) => "S" + (i + 1)).join(" ");
+        const tri = (k, l) => `<button class="ob-tri" data-action="sSort" data-v="${k}" aria-pressed="${so === k || (k === "points" && so !== "nom")}">${l}</button>`;
+        const tete = `<div class="ob-b h ${two ? "v2" : "v1"}"><span>${tri("nom", "Élève")}</span><span class="g">${domO[0]} à ${domO[1]} % de VMA</span>${two ? c("Projet", "k1") + c("Réalisé", "k2") + c("VMA", "k3") + c("/ attendu", "pa") + c("/ projet", "pp") + `<span class="lec">Lecture</span>` : c(v === "att" ? "Attendu" : "Projet", "k1") + c("Réalisé", "k2") + c("Écart", "k3") + c(ent, "pa")}${c(tri("points", "Points"), "po")}</div>`;
+        const lig = d => `<button class="ob-b ${two ? "v2" : "v1"}${d.couru ? "" : " nc"}" id="obb-${d.s.id}" data-action="jx" data-k="obEl" data-sid="${d.s.id}" aria-label="Détail de ${esc(nomE(d.s))} : ${lectO(d)}, ${ptsO(d.e)} points"><span class="ob-n"><i class="ob-d" style="background:${teint(d.s)}"></i>${esc(nomE(d.s))}</span><span class="g">${barO(v === "pj" ? null : d.a, v === "att" ? null : d.p, d.re)}</span>${two ? c(d.p == null ? "–" : Math.round(d.p) + " %", "k1") + c(d.re == null ? "–" : `<b>${Math.round(d.re)} %</b>`, "k2") + c(d.s.vma ? fmt(d.s.vma) : "?", "k3") + c(d.couru ? picO(d.sA) : "–", "pa") + c(d.couru && d.sP ? picO(d.sP) : "–", "pp") + `<span class="lec">${lectO(d)}</span>` : c(v === "att" ? plA({ min: Math.round(d.a[0]), max: Math.round(d.a[1]) }) : d.p == null ? "–" : Math.round(d.p) + " %", "k1") + c(d.re == null ? "–" : `<b>${Math.round(d.re)} %</b>`, "k2") + c(sgO(v === "att" ? d.gA : d.gP), "k3") + c(d.couru ? (v === "att" ? picO(d.sA) : d.sP ? picO(d.sP) : "–") : "–", "pa")}${c(`<b class="p">${ptsO(d.e)}</b>`, "po")}</button>`;
+        $("#main").innerHTML = `${subNav()}<div class="ob ob-bil"><div class="ob-h"><h1>Bilan de la leçon</h1>${coursO()}<span class="ob-sp"></span><button class="btn ghost" data-action="jx" data-k="obDoc">Fiches PDF, CSV…</button><button class="btn green" data-action="archive">Enregistrer la séance</button></div>
+    <div class="ob-a">${im ? `<b class="t">L'objectif est fixé par l'enseignant</b>` : `<span class="ob-gr"><b class="t">Comparer le réalisé</b>${segO("Comparer le réalisé", "obVue", [["att", "À l'attendu"], ["pj", "Au projet"], ["deux", "Aux deux"]], v)}</span>`}<span class="ob-gr"><b class="t">Compte pour les points</b>${segO("Compte pour les points", "obPts", (im ? [["att", "L'attendu"]] : [["att", "L'attendu"], ["pj", "Le projet"]]).concat([["non", "Aucun"]]), sc.contrat ? compteO() : "non")}</span></div>
+    <div class="ob-c">${K.map(k => `<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join("")}</div>
+    ${X.length ? `<div class="ob-bw"><div class="ob-bt">${tete}</div><div class="ob-bl">${X.map(lig).join("")}</div></div>` : `<p class="ob-vide">Aucun coureur sur cette course.</p>`}
+    <div class="ob-f ob-pied"><p class="ob-q ob-lg">${v === "pj" ? "" : "<u></u>attendu"}${v === "att" ? "" : `<b class="x"></b>projet`}<em></em>réalisé</p><span class="ob-sp"></span><button class="linkbtn" data-action="jx" data-k="obTab" data-v="1">Équipes et tableau complet</button><button class="linkbtn" data-action="go" data-view="bilans" data-sub="passages">Passages et régularité</button><button class="linkbtn" data-action="go" data-view="bilans" data-sub="seance">Toutes les courses</button><button class="linkbtn" data-action="go" data-view="bilans" data-sub="historique">Historique</button></div></div>`;
+        ajusterB();
+    };
+    function ajusterB() {
+        const w = $("#main .ob-bw"), l = $("#main .ob-bl"), t = $("#main .ob-bt");
+        if (!w)
+            return;
+        const n = l.children.length, W = w.clientWidth;
+        w.className = "ob-bw";
+        if (t.children.length > 1)
+            t.removeChild(t.lastChild);
+        if (W < 760) {
+            w.classList.add("tel");
+            l.style.gridTemplateColumns = l.style.gridTemplateRows = "";
+            return;
+        }
+        const H = window.innerHeight - (l.getBoundingClientRect().top + window.scrollY) - $("#main .ob-pied").offsetHeight - 6 - ntBas();
+        let k = 1, h = H / n;
+        if (h < 22 && W >= 960) {
+            k = 2;
+            h = H / Math.ceil(n / 2);
+            w.classList.add("ct");
+            t.appendChild(t.firstChild.cloneNode(true));
+        }
+        w.classList.toggle("moy", k === 1 && W < 960);
+        w.classList.toggle("bas", k === 2 && h < 22);
+        h = Math.max(k === 2 ? 19 : 22, Math.min(34, Math.floor(h * 10) / 10));
+        l.style.gridTemplateColumns = `repeat(${k}, minmax(0,1fr))`;
+        l.style.gridTemplateRows = `repeat(${Math.ceil(n / k)}, ${h}px)`;
+    }
+    /* Détail d'un élève depuis le bilan */
+    function detailO(s) {
+        const d = ligneO(s), e = d.e, sc = S.settings.scoring, dist = isDist(), im = imposed(), un = x => x == null ? "–" : dist ? fmtT(x) : fp(x), n1 = x => fmt(x, x % 1 ? 1 : 0), m = race().manual[s.id];
+        modal(`<div class="jx-cas ob-m ob-de"><h2>${esc(nomE(s))}</h2><p class="ob-q">${s.vma ? `VMA ${fmt(s.vma)} km/h, ` : ""}${lectO(d).charAt(0).toLowerCase() + lectO(d).slice(1)}.${isForme(s.id) ? " Petite forme : cibles à −10 %." : ""}</p>
+      <table class="ob-tb"><thead><tr><th>Série</th><th>Réalisé</th><th>Attendu</th><th></th>${im ? "" : "<th>Projet</th><th></th>"}</tr></thead><tbody>${P().map((p, i) => { const R = plageO(s, i), hp = d.sP && (ctProj(s, i) || (dist ? ownTimeTarget(s.id, i) : ownPlotTarget(s.id, i)) != null); return `<tr><td>${serO(p, i)}</td><td><b>${d.couru ? un(e.perP[i].n) : "–"}</b></td><td>${R ? plTx(R).replace(" plots", "") : "–"}</td><td>${picO([d.sA[i]])}</td>${im ? "" : `<td>${hp ? un(dist ? targetTime(s, i) : targetPlots(s, i)) : "–"}</td><td>${d.sP ? picO([d.sP[i]]) : ""}</td>`}</tr>`; }).join("")}</tbody></table>
+      <p class="ob-q">${dist ? "Temps par fraction." : "Résultats en plots."} ${e.meters ? `Total : ${e.meters} m${e.kmh ? `, ${fmt(e.kmh)} km/h` : ""}.` : ""}</p>
+      <h3>${n1(e.points)} point${Math.abs(e.points) >= 2 ? "s" : ""}</h3><ul class="ob-u"><li>${dist ? "Vitesse" : "Distance"} : ${n1(e.distPts)}</li>${sc.contrat ? `<li>${compteO() === "att" ? "Attendu" : d.has ? "Projet" : "Projet absent, comparé au milieu de l'attendu"} : ${n1(e.contratPts)}${e.bonus ? `, plus ${n1(e.bonus)} de bonus` : ""}</li>` : "<li>Ni l'attendu ni le projet ne comptent</li>"}${e.pen ? `<li>Pénalités : −${n1(e.pen)}</li>` : ""}</ul>
+      <label class="ob-v ob-man"><span>Bonus manuel</span><input type="number" step="0.5" id="obman" data-ob="man" data-sid="${s.id}" value="${m != null ? esc(m) : ""}" placeholder="0"></label>
+      <div class="ob-rp"><button class="btn ghost" data-action="jx" data-k="obPas" data-sid="${s.id}">Voir ses passages</button><button class="btn primary" data-action="modalClose">Fermer</button></div></div>`, "jx-modal");
+    }
+
+    /* ---------- Gestes ---------- */
+    const reO = () => { if (ui.view === "prep" && ui.sub === "eleves") reN(); else { const y = window.scrollY, a = document.activeElement, id = a && a.id; render(); window.scrollTo(0, y); const b = id && document.getElementById(id); if (b) b.focus({ preventScroll: true }); } };
+    const cvO = (sid, v) => { const C = ctRace().cv; if (v) C[sid] = Object.assign({ at: Date.now() }, v); else delete C[sid]; persist(); reO(); };
+    const poserO = (s, L) => { const r = race(); ctTrace(s.id); ["targets", "plotTargets", "timeTargets"].forEach(k => { r[k] = r[k] || {}; delete r[k][s.id]; }); if (L) r.targets[s.id] = L; };
+    Object.assign(J1, {
+        obCo: el => { S.currentCourseId = el.dataset.v; persist(); if (ui.view === "prep") reN(); else render(); },
+        obQui: el => { S.settings.scoring.contratMode = el.dataset.v; persist(); reO(); },
+        obF: el => { NE().obf = el.dataset.v; reN(); },
+        obPlus: plusO,
+        obTous: () => promptBox("Donner le même projet à tous", `${course().name} : allure en % de VMA. Les projets déjà saisis sont remplacés.`, "", v => { const n = parseNum(v); if (n == null || n < 30 || n > 140) return toast("Allure en % de VMA, entre 30 et 140."); runners().forEach(s => poserO(s, P().map(() => n))); persist(); render(); toast("Projet donné à toute la classe."); }),
+        obDet: () => { closeModal(); ui._obV = true; ui.ctPilOn = true; try { go("projet", "contrats"); } finally { ui._obV = false; } window.scrollTo(0, 0); },
+        obOk: el => { const D = analO(elO(el.dataset.sid)); cvO(D.s.id, D.ac ? null : { st: "valide", v: D.pv }); },
+        obPr: el => cvO(el.dataset.sid, { st: "ajuster", adj: +el.dataset.v }),
+        obAu: el => { const sid = el.dataset.sid; promptBox("Proposer une autre valeur", `Allure proposée à ${nomE(elO(sid))}, en % de VMA.`, String(el.dataset.v), v => { const n = parseNum(v); if (n == null || n < 30 || n > 140) return toast("Allure en % de VMA, entre 30 et 140."); cvO(sid, { st: "ajuster", adj: Math.round(n * 10) / 10 }); }); },
+        obEf: el => cvO(el.dataset.sid, null),
+        obAp: el => { const s = elO(el.dataset.sid), D = analO(s); if (D.pr == null) return; const r = ctRace(); if (!r.pinit[s.id]) r.pinit[s.id] = { v: D.pv, at: Date.now() }; poserO(s, P().map(() => D.pr)); toast(`Projet de ${s.prenom} : ${nb(D.pr)} %.`); const A = analO(s); cvO(s.id, A.hors ? { st: "valide", v: A.pv } : null); },
+        obVue: el => { S.settings.scoring.cmpVue = el.dataset.v; persist(); reO(); },
+        obPts: el => { const sc = S.settings.scoring, v = el.dataset.v; sc.contrat = v !== "non"; if (v !== "non" && !imposed()) sc.cmpPts = v; persist(); reO(); },
+        obTab: el => { ui.obTab = !!el.dataset.v; renderSynthese(); window.scrollTo(0, 0); },
+        obEl: el => { const s = elO(el.dataset.sid); if (s) detailO(s); },
+        obPas: el => { ui.psgSid = el.dataset.sid; closeModal(); go("bilans", "passages"); window.scrollTo(0, 0); },
+        obDoc: () => modal(`<div class="jx-cas"><h2>Fiches et exports</h2><button class="jx-o2" data-action="pdf"><b>Fiches PDF</b>Une fiche A4 par élève</button><button class="jx-o2" data-action="exportCsv"><b>Fichier CSV</b>Pour un tableur</button><button class="jx-o2" data-action="copySynth"><b>Copier le tableau</b>À coller dans un document</button><div class="row" style="justify-content:flex-end"><button class="btn primary" data-action="modalClose">Fermer</button></div></div>`, "jx-modal")
+    });
+    /* Saisies de ces écrans : un seul écouteur, le champ suivant garde la main */
+    window.addEventListener("change", e => {
+        const t = e.target, d = t.dataset || {}, k = d.ob;
+        if (!k || !isProf() || !ui.unlocked)
+            return;
+        e.stopPropagation();
+        const v = String(t.value).trim(), r = ctRace(), s = d.sid ? elO(d.sid) : null, fin = () => { persist(); setTimeout(reO, 0); }, non = m => { toast(m); setTimeout(reO, 0); };
+        if (k === "co") {
+            S.currentCourseId = v;
+            return fin();
+        }
+        if (k === "man") {
+            if (v === "") delete race().manual[d.sid]; else race().manual[d.sid] = v;
+            persist();
+            setTimeout(() => { reO(); detailO(s); }, 0);
+            return;
+        }
+        if (k === "ac" || k === "ag" || k === "as") {
+            const g = ctParse(v);
+            if (g === false)
+                return non("Attendu en % de VMA, entre 30 et 140 (ex. 85 ou 80 à 90).");
+            return poserA(k === "ac" ? "c" : k === "ag" ? "g" : "s", k === "ag" ? d.g : d.sid, g || { min: null, max: null }), fin();
+        }
+        if (k === "st" || k === "no") {
+            poserA(d.lv, d.g, k === "st" ? { str: STR_ATT[v] ? v : null } : { note: v.slice(0, 200) });
+            return fin();
+        }
+        if (!s || imposed())
+            return;
+        const n = parseNum(v), dist = isDist();
+        if (k === "pj") {
+            if (v !== "" && (n == null || n < 30 || n > 140))
+                return non("Projet en % de VMA, entre 30 et 140.");
+            poserO(s, v === "" ? null : P().map(() => Math.round(n * 10) / 10));
+            return fin();
+        }
+        const i = +d.i, R = ["targets", "plotTargets", "timeTargets"], u = k === "pc" ? 0 : dist ? 2 : 1, x = v === "" ? null : u === 2 ? parseTime(v) : n;
+        if (v !== "" && (x == null || isNaN(x) || (u === 0 && (x < 30 || x > 140)) || (u === 1 && x < 0) || (u === 2 && x <= 0)))
+            return non(u === 0 ? "Projet en % de VMA, entre 30 et 140." : u === 1 ? "Nombre de plots non valide." : "Temps au format m:s, par exemple 3:45.");
+        const q0 = P().map((_, j) => { const q = ctProj(s, j); return q && q.src.indexOf("tablette") === 0 ? q.v : null; });
+        ctTrace(s.id);
+        R.forEach((z, j) => { r[z] = r[z] || {}; const a = P().map((_, m) => { const o = (r[z][s.id] || [])[m]; return o != null && o !== "" ? o : j === 0 && q0[m] != null ? q0[m] : null; }); a[i] = j === u && x != null ? (u === 0 ? Math.round(x * 10) / 10 : u === 1 ? roundPl(x) : Math.round(x)) : null; if (a.some(y => y != null)) r[z][s.id] = a; else delete r[z][s.id]; });
+        if (u === 1 && r.tgV) delete r.tgV[s.id];
+        fin();
+    }, true);
+    function poserA(lv, key, o) {
+        const A = ctRace().att, b = lv === "c" ? A : (A[lv] = A[lv] || {}), k = lv === "c" ? "c" : key, x = Object.assign({}, b[k] || {}, o);
+        if (ctRng(x) || x.note || x.str) b[k] = x; else delete b[k];
+    }
+    /* Un seul chemin : les anciens accès mènent à la page unique */
+    const goO = go;
+    go = function (view, sub) {
+        if (view === "projet" && !ui._obV && isProf() && ui.unlocked && (!sub || ["contrats", "projEl", "pilotage"].indexOf(sub) >= 0)) {
+            NE().tab = "att";
+            NE().page = "";
+            NE().obf = "";
+            view = "prep";
+            sub = "eleves";
+        }
+        if (view === "bilans")
+            ui.obTab = false;
+        return goO(view, sub);
+    };
+    SECT.u2.tabs = SECT.u2.tabs.filter(t => t[0] !== "projEl").map(t => t[0] === "contrats" ? ["contrats", "Attendus et projets", "projet"] : t);
+    SECT.s1.tabs = SECT.s1.tabs.map(t => t[0] === "contrats" ? ["contrats", "Attendus et projets", "projet"] : t);
+    const renderPilotageO = renderPilotage;
+    renderPilotage = function () {
+        renderPilotageO.apply(this, arguments);
+        const M = $("#main");
+        if (!isProf() || !M)
+            return;
+        M.querySelectorAll('[data-action="ctVal"],[data-action="ctValP"],[data-action="ctValAll"],[data-action="ctClr"],[data-action="ctF"][data-v="valide"],.ct-def').forEach(x => x.remove());
+        const pil = M.querySelector("#ctPil"), at = M.querySelector("#ctAtt"), h2 = M.querySelector(".sect-head h2");
+        /* Les attendus se règlent dans la page unique : il ne reste ici que le suivi, sans colonne « validé » */
+        if (pil && at && at.contains(pil)) {
+            Array.from(at.children).forEach(x => { if (x !== pil && !x.contains(pil)) x.remove(); });
+            pil.style.borderTop = "0";
+            pil.style.marginTop = "0";
+        }
+        M.querySelectorAll("table").forEach(t => { const H = t.tHead && t.tHead.rows[0]; if (!H) return; const n = H.cells.length, i = Array.from(H.cells).findIndex(c => /valid/i.test(c.textContent) && !/−/.test(c.textContent)); if (i >= 0) Array.from(t.rows).forEach(r => { if (r.closest("table") === t && r.cells.length === n) r.cells[i].remove(); }); });
+        M.querySelectorAll("#ctPil .ct-e span").forEach(x => { x.innerHTML = x.innerHTML.replace("/ validé", "/ projet"); });
+        if (h2) h2.textContent = "Tableau détaillé et suivi";
+        if (!M.querySelector(".ob-ret")) {
+            const a = M.querySelector(".sect-head") || M.firstElementChild;
+            if (a) a.insertAdjacentHTML("beforebegin", `<div class="ob-ret"><button class="btn ghost" data-action="go" data-view="projet" data-sub="contrats">Retour à Attendus et projets</button></div>`);
+        }
+    };
+    /* Tablette de l'élève : l'accord ou la proposition de l'enseignant */
+    const ctEleveHtml0 = ctEleveHtml;
+    ctEleveHtml = function (s) {
+        if (!s)
+            return ctEleveHtml0(s);
+        const D = analO(s), C = ctRace().cv, c = C[s.id];
+        delete C[s.id];
+        let h;
+        try { h = ctEleveHtml0(s); } finally { if (c) C[s.id] = c; }
+        const v = s.vma, m = imposed() || D.z === "sans" ? "" : D.z === "in" ? `<p class="chip good">✓ Ton projet est dans l'attendu.</p>` : D.ac ? `<p class="chip good">✓ Ton enseignant est d'accord avec ton projet.</p>` : D.pr != null ? `<p class="chip warn">Ton enseignant te propose de courir à ${nb(D.pr)} % de ta VMA${v ? `, soit ${fmt(speed(v, D.pr))} km/h` : ""}. Parles-en avec lui : ton projet n'est pas modifié sans toi.</p>` : "";
+        return h.replace(/<p class="ck-sub">Ton projet[\s\S]*?<\/p>/, D.hors && !D.ac && D.pr == null ? "$&" : "").replace(/<\/section>\s*$/, m + "</section>");
     };
 
     render();
