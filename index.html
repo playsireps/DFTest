@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.27 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.28 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2446,6 +2446,44 @@ body.nt.hc .jy-t.e0 button:first-child *,body.nt.hc .jy-t.e2 button:first-child 
 @media (max-width:899px){.rg-g{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.rg-g>.de{grid-column:1;grid-row:auto}}
 @media (max-width:640px){.rg{overflow-x:hidden}.rg-f{-webkit-flex-wrap:wrap;flex-wrap:wrap}.rg-f label,.rg-f>div{-webkit-flex:1 1 42%;flex:1 1 42%;margin-bottom:8px}.nt .rg-f .btn{width:100%}.rg-s{grid-template-columns:minmax(0,1fr)}.rg-k{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-align-items:center;align-items:center}.rg-k>span:first-child{margin-right:10px}.rg-k .rg-i{margin:0 10px 0 0}.rg-k label{margin:0}.rg-b.ap .rg-n{grid-template-columns:1fr}.rg-rc{margin-left:0}.nt .rg-sg button{font-size:15px}.rg-sg small{font-size:13px}.rg-at{-webkit-flex-wrap:wrap;flex-wrap:wrap}.rg-at label{margin-right:10px}}
 .hc .rg *,.hc .rg-rc,.hc .rg-du,.hc .rg-ps{background-color:#fff!important;color:#000!important;border-color:#000!important}.hc .rg-sg button[aria-pressed=true],.hc .rg-sg button[aria-pressed=true] *{background:#000!important;color:#fff!important}.hc .rg-rc,.hc .rg-r{border:2px solid #000}
+
+/* J'anime */
+.an #main .lec-strip,.an #animerHead .nt-view{display:none!important}.an.an-prog #main .lec-strip{display:-webkit-flex!important;display:flex!important}
+.an-ets{display:-webkit-flex;display:flex}.nt.is-prof.animer .an-et{-webkit-flex:none;flex:none;border:0;border-radius:11px;background:#EEF3FA;color:#41546B;min-height:46px;padding:0 14px;margin:0 7px 0 0;font-size:16.5px;font-weight:700;white-space:nowrap;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;box-shadow:none}.an-et small{font-size:14px;font-weight:500;margin-left:8px;color:inherit}.nt.is-prof.animer .an-et[aria-pressed=true]{background:#07346D;color:#fff}.an-et.ok:before{content:"✓";color:#256F16;font-weight:800;margin-right:7px}.nt.is-prof.animer .an-et:disabled{opacity:1;color:#5E6F84}
+.an-g{padding:1px}.stile.an{display:-webkit-flex!important;display:flex!important;-webkit-flex-direction:column;flex-direction:column;background:#fff;border:2px solid #C3CFDC!important;border-left:9px solid var(--tc)!important;border-radius:11px;overflow:hidden;box-shadow:none!important}
+.nt.animer .stile.an .st-main{-webkit-flex:1 1 0;flex:1 1 0;min-height:0;width:100%;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-align-items:stretch;align-items:stretch;-webkit-justify-content:space-evenly;justify-content:space-evenly;text-align:left;padding:3px 6px 3px 8px;color:#0B2447;font-weight:400}
+.nt.animer .stile.an .st-name{display:block;font-size:16px;font-weight:700;line-height:1.15;text-align:left;color:#0B2447}.an-q{display:block;white-space:nowrap;line-height:1}.nt.animer .stile.an .st-count,.an-t{font-size:clamp(28px,calc(var(--th)*.255),44px);font-weight:800;line-height:1;color:#0B2447;letter-spacing:-.5px}.an-t{font-size:clamp(25px,calc(var(--th)*.23),40px)}.an-q small{font-size:16.5px;font-weight:600;color:#41546B;margin-left:5px}
+.an-l{display:block;font-size:14.5px;line-height:1.2;color:#41546B;white-space:nowrap;overflow:hidden}.an-l i{font-style:normal}.an-bd{display:inline-block;background:#BC3A22;color:#fff;font-size:13px;font-weight:700;line-height:1.25;border-radius:7px;padding:0 6px;margin-right:3px}.an-bd.a{background:#7A1712}.stile.an.men{border-width:3px 3px 3px 9px!important;border-color:#BC3A22!important;border-left-color:var(--tc)!important}
+.an-b{-webkit-flex:none;flex:none;display:grid;border-top:1.5px solid #C3CFDC}.an-b.n1{grid-template-columns:1fr}.an-b.n2{grid-template-columns:1fr 1fr}.an-b.n3{grid-template-columns:repeat(3,1fr)}.an-b.n4{grid-template-columns:repeat(4,1fr)}
+.nt.animer #tiles .an-b button{border:0;border-radius:0;background:#fff;color:#07346D;min-width:0;min-height:0;height:clamp(38px,calc(var(--th)*.31),50px);padding:0;margin:0;font-size:15px;font-weight:700;line-height:1.02;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;box-shadow:none;overflow:hidden}.nt.animer #tiles .an-b button+button{border-left:1.5px solid #C3CFDC}.an-b button b{font-size:17px;font-weight:800}.an-b button span{font-size:12.5px;font-weight:600}.nt.animer #tiles .an-b .mo{background:#FDF1ED;color:#9C2A15}.nt.animer #tiles .an-b .pl{background:#EAF6DC;color:#174A0D}.nt.animer #tiles .an-b button:active{background:#CFE0F3}.an-b button:disabled{opacity:.4}
+.stile.an.ok,.stile.an.fini{background:#EAF6DC;border-color:#5FA83E!important;border-left-color:var(--tc)!important}.stile.an.ok .an-l,.stile.an.fini .an-l{color:#256F16;font-weight:700}.stile.an.near,.stile.an.tard{background:#FDEBD0;border-color:#F59A1B!important;border-left-color:var(--tc)!important}.stile.an.near .an-l,.stile.an.tard .an-l{color:#8A4B00;font-weight:700}.stile.an.far{background:#FDEAE5;border-color:#BC3A22!important;border-left-color:var(--tc)!important}.stile.an.far .an-l{color:#9C2A15;font-weight:700}.stile.an.vide{border-style:dashed!important;border-color:#07346D!important;border-left:9px solid var(--tc)!important}.stile.an.vide .an-l{color:#07346D;font-weight:700}.stile.an.pres{background:#E0F3FB;border-color:#0A62C4!important;border-left-color:var(--tc)!important}.stile.an.pres .an-l{color:#0A4E9E;font-weight:700}.stile.an.att{background:#F3F6FA}
+.an-v{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;white-space:nowrap}.an-v>b{font-size:clamp(20px,calc(var(--th)*.17),27px);font-weight:800;line-height:1.05;letter-spacing:-.4px;margin-right:auto}.men .an-v>b{font-size:17px}.an-v .an-bd{font-size:12px;padding:0 4px;margin:0 0 0 3px}
+.an-pt{display:-webkit-flex;display:flex}.an-pt i{-webkit-flex:0 1 16px;flex:0 1 16px;min-width:5px;height:16px;border-radius:8px;border:2px solid #C3CFDC;margin-right:4px;font:800 14px/11px sans-serif;text-align:center;color:#fff;overflow:hidden}.an-pt .ok{background:#3B9A24;border-color:#3B9A24}.an-pt .av{background:#0A62C4;border-color:#0A62C4}.an-pt .av:before{content:"+"}.an-pt .re{background:#B45309;border-color:#B45309}.an-pt .re:before{content:"−"}.an-pt .ar{background:#7A1712;border-color:#7A1712}.an-pt .ar:before{content:"×"}.an-pt .ic{box-shadow:0 0 0 2px #F7C948}
+.nt.animer #tiles .an-b .ba{background:#E0F3FB;color:#0A4E9E}.nt.animer #tiles .an-b .br{background:#FDEBD0;color:#8A4B00}.nt.animer #tiles .an-b .ba.on{background:#0A62C4;color:#fff}.nt.animer #tiles .an-b .br.on{background:#B45309;color:#fff}
+.nt.animer .stile.an .st-tools{-webkit-flex:none;flex:none;padding:2px 3px 3px!important}.nt.animer .stile.an .st-tools button{min-height:31px}.an-pe{-webkit-flex:none;flex:none;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;padding:1px 5px 3px;font-size:13px;overflow:hidden}.an-pe b{margin-left:auto;white-space:nowrap}
+.an-s .stile.an .st-main{padding:1px 5px 1px 7px!important}.nt.animer .an-s .stile.an .st-name{font-size:15px}.nt.animer .an-s .stile.an .st-count,.an-s .an-t{font-size:26px}.an-s .an-q small{font-size:15px}.an-s .an-l{font-size:13.5px}.nt.animer #tiles.an-s .an-b button{height:35px;font-size:14px}.an-s .an-b button b{font-size:15px}.an-s .an-b button span{font-size:11.5px}.an-s .an-pt i{height:13px;-webkit-flex-basis:13px;flex-basis:13px;line-height:8px;font-size:12px;margin-right:3px}
+.an-arme #tiles .stile{outline:3px dashed #BC3A22;outline-offset:-3px;cursor:pointer}
+#anB{position:relative;overflow:hidden;border-radius:12px;background:#E6EEF8;color:#0B2447;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;padding:7px 15px 10px;min-height:54px;margin:0 0 7px}#anB p{margin:0;font-size:17px;line-height:1.2}#anB p b{font-size:22px;font-weight:800;margin-right:13px}#anB em{font-style:normal;font-size:17px;white-space:nowrap;margin-left:12px}#anB strong{font-size:26px;margin-left:5px;font-variant-numeric:tabular-nums}#anB.d{background:#F7C948}#anB.m{background:#FDEAE5}#anB u{position:absolute;left:0;right:0;bottom:0;height:7px;background:rgba(11,36,71,.16);text-decoration:none}#anB u i{display:block;height:7px;background:#0B2447;-webkit-transition:width .5s linear;transition:width .5s linear}.nt.animer #main #anB .btn{min-height:40px;font-size:15.5px;margin:0 0 0 10px}
+.an .dk-chrono .watch{display:none!important}.an .dk-chrono .dk-main{-webkit-flex:1;flex:1;min-width:0}.nt.an .dk-chrono .time{font-size:70px;line-height:1}.nt.an .dk-chrono .phase{font-size:18px;font-weight:700}.nt:not(.hc).an .dock.an-rec .dk-chrono{background:#256F16!important}.nt:not(.hc).an .dk-chrono .btn.primary{background:#90D82D!important;color:#0B2447!important;border-color:#90D82D}
+.nt.an .dk-tools{padding:0!important;border:0}.an-o{padding:8px 12px;border-top:1px solid #DDE5EE}.an-o h3{font-size:16px!important;font-weight:700;color:#0B2447!important;margin:0 0 6px!important;padding:0!important;background:none!important;border:0!important}.an-arme .an-o #anH{color:#9C2A15!important}.an-w{display:grid;grid-template-columns:repeat(3,1fr);grid-gap:7px;gap:7px}.an-w.d{grid-template-columns:1fr 1fr}.an-w+.an-w,.an-sr{margin-top:7px}
+.an-w button,.an-ve,.an-sr button{border:1.6px solid #07346D;border-radius:11px;background:#fff;color:#07346D;font-weight:700;font-size:16px;line-height:1.12;min-height:50px;padding:3px 5px;margin:0;overflow:hidden}.an-w small{display:block;font-size:13px;font-weight:600;color:#41546B;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.an-w button:disabled{opacity:.5}.an-w button[aria-pressed=true],.an-sr button[aria-pressed=true]{background:#07346D;color:#fff}.an-w button[aria-pressed=true] small{color:#CFE6FA}.an-arme .an-o .an-w button[data-k=anF][aria-pressed=true]{background:#BC3A22;border-color:#BC3A22}
+.an-ve{display:block;width:calc(100% - 24px);margin:2px 12px 8px;background:#FDEBD0;border-color:#F59A1B;color:#5E3300}.an-sr{display:grid;grid-template-columns:repeat(6,1fr);grid-gap:6px;gap:6px}.an-sr button{min-height:42px}
+.nt.is-prof.an .dk-tools .nt-dg{margin:0;padding:8px 12px;border-top:1px solid #DDE5EE}.an .nt-dg [data-action=dgOpen]{display:none}.an #dock .dk-track{padding:7px 10px 4px}.an #dock .dk-pchips button{min-height:36px}.an-co{width:100%;display:block}.an-co .trk-st text{font-weight:800}.an-nv{margin:4px 0 2px;font-size:14px;color:#41546B}
+.an-aft{display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;-webkit-align-items:center;align-items:center}.an-af h2{margin:0;background:none;padding:0}.an-af h3{font-size:16.5px;margin:15px 0 6px;color:#07346D;background:none;padding:0;border:0}.an-cks{margin-top:12px}.an-ck{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;width:100%;border:0;background:none;text-align:left;min-height:48px;padding:3px 0;color:#0B2447;font-size:16.5px}.an-ck i{-webkit-flex:none;flex:none;width:26px;height:26px;border:2px solid #07346D;border-radius:7px;margin-right:12px;text-align:center;line-height:22px;font-style:normal;font-weight:800;color:transparent}.an-ck[aria-checked=true] i{background:#07346D;color:#fff}.an-ck small{display:block;font-size:14.5px;color:#41546B;font-weight:400}
+@media (max-width:899px){.nt.an .dk-chrono .time{font-size:46px}.an-o{padding:6px 10px}.an-o h3{font-size:14.5px!important;margin:0 0 4px!important}.an-w button,.an-ve{min-height:44px}#anB p b{font-size:19px}#anB p span{font-size:15.5px}}
+@media (min-width:620px) and (max-width:899px){.nt.an #dkTools{display:grid!important;grid-template-columns:1fr 1fr}.nt.an #dkTools .nt-dg{border-top:1px solid #DDE5EE}.nt.an #dkTools .an-o.fin{grid-column:1/-1}}
+@media (max-width:619px){#anB{padding:6px 10px 9px;min-height:0}#anB p span{display:block}#anB em{font-size:14px}#anB strong{font-size:21px}.an-et small{display:none}.nt.is-prof.animer .an-et{padding:0 11px;font-size:15px}}
+.hc .stile.an,.hc .stile.an *,.hc #anB,.hc .an-w button,.hc .an-ve,.hc .an-sr button,.hc .an-et{background:#fff!important;color:#000!important;border-color:#000!important}.hc .stile.an{border-left-color:var(--tc)!important}.hc .an-b .on,.hc .an-bd,.hc .an-pt .av,.hc .an-pt .re,.hc .an-pt .ar,.hc .an-pt .ok,.hc .an-w button[aria-pressed=true],.hc .an-w button[aria-pressed=true] small,.hc .an-sr button[aria-pressed=true],.hc .an-et[aria-pressed=true]{background:#000!important;color:#fff!important}.hc #anB{border:2px solid #000}.hc .stile.an.men{border-width:5px 5px 5px 10px!important}
+.nt.animer .stile.an .st-name.lg{font-size:14px;letter-spacing:-.2px}.nt.animer .an-n .stile.an .st-name.lg{font-size:12.5px;letter-spacing:-.4px}.nt.animer #tiles .an-b.n2 button{letter-spacing:-.2px}.nt.animer #tiles.an-n .an-b.n2 button{font-size:13px;letter-spacing:-.4px}.an-n .an-l{font-size:13px;letter-spacing:-.2px}
+.nt.animer .stile.an .st-psg{font-size:12px;line-height:1.15;max-height:28px;overflow:hidden;text-align:left;-webkit-flex:none;flex:none;margin:0;padding:0}
+.an #dock .dk-chrono{position:relative}.an #dock .dk-toggle{position:absolute!important;top:8px;right:8px;margin:0}.an-w.d>button:only-child{grid-column:1/-1;min-height:44px}
+@media (min-width:900px){.nt.is-prof.an #dock{display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}.an #dock>*{-webkit-flex:none;flex:none}.an #dock>.dk-track{-webkit-flex:0 1 auto;flex:0 1 auto;min-height:120px;overflow-y:auto;display:block}.an #dock>.dk-track>*{margin-bottom:4px}}
+@media (max-width:619px){.nt.is-prof.animer .animer-head .ah-b{width:100%;display:-webkit-flex;display:flex;-webkit-justify-content:flex-end;justify-content:flex-end}}
+.nt.animer #tiles.an-n .an-b.n4 button b{font-size:14px;letter-spacing:-.5px}.nt.animer #tiles.an-n .an-b.n4 button span{font-size:11.5px;letter-spacing:-.3px}
+.hc .an-et[aria-pressed=true] small{color:#fff!important}
+.an #dock .dk-course{padding-right:46px}
+.nt.animer .an-n .stile.an .et .st-count{font-size:24px}.an-n .et small{font-size:14px;margin-left:2px}
+@media (max-width:619px){.nt.is-prof.an .dock:not(.min) .dk-track{display:block!important;padding:4px 10px}.nt.is-prof.an .dock:not(.min) .dk-track svg{max-height:158px;width:100%}}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30677,7 +30715,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.27", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.28", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -42695,6 +42733,404 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     const rgNet = () => { const L = lessonCourses(); document.querySelectorAll('.course-picker [data-action="selCourse"],#animerHead [data-action="selCourse"]').forEach(b => { const c = rgC(b.dataset.id); if (c && c.of && c.id !== course().id && L.indexOf(c) < 0) b.remove(); }); };
     const renderCourseR = renderCourse;
     renderCourse = function () { renderCourseR(); if (isProf()) rgNet(); };
+
+    /* =================================================================
+       J'ANIME : l'écran suit le moment de la leçon (série, relevé, balise, distance).
+       Mêmes données et mêmes calculs que l'application d'origine ; seules les tuiles, le panneau et l'en-tête changent.
+       ================================================================= */
+    const anOn = () => isProf() && ui.unlocked && ui.animer && ui.view === "course" && !ui.wuOn;
+    const anT = () => anOn() && (S.settings.gridView || "tiles") === "tiles";
+    const AN = () => S.settings.an = S.settings.an || {};
+    const anNom = s => `${esc(s.prenom)}${s.nom ? " " + esc(s.nom[0]) + "." : ""}`, anEl = id => cls().students.find(s => s.id === id);
+    const anPenN = x => (x.k === "r" ? "Allure" : String(x.t || "").split(/[\s,(]/)[0] || "Pénalité"), anPens = () => PENS().filter(x => x.on !== false);
+    const anDur = t => t < 60 ? Math.max(0, Math.floor(t)) + " s" : mmss(t);
+
+    /* ---------- Moment de la course ---------- */
+    const anMult = () => (+(P()[0] || {}).dur || 0) > 1.5 * (+course().balT || 60);
+    const anDel = () => Math.min(20, (+course().balT || 60) / 3);
+    function anSt() {
+        const c = race().chrono, n = P().length;
+        if (isDist()) return { ph: c.status };
+        const L = locate(elapsed()), man = ui.entryP != null && ui.entryP < n;
+        if (isBal()) {
+            /* Au signal, la série se termine : on note encore ce signal pendant le délai, puis on passe au suivant */
+            const live = (c.status === "running" || c.status === "paused") && !!L.seg, i = live ? L.seg.p : c.status === "idle" ? 0 : n - 1, del = live && i > 0 && L.into < anDel();
+            return { ph: c.status, live, i, p: man ? ui.entryP : del ? i - 1 : i, del: del && !man ? anDel() - L.into : 0, man, L };
+        }
+        const p = entryPeriod(), rel = c.status === "done" || (c.status !== "idle" && ((L.seg && L.seg.type === "rest") || p !== activePeriod())) || (c.status === "idle" && man);
+        return { ph: rel ? "rel" : c.status, p, L, man: man && p !== activePeriod() };
+    }
+
+    /* ---------- Tuiles ---------- */
+    const anBad = (s, p) => { const v = countsOf(s.id)[p] || 0, q = evalCurrent(s).perP[p]; return !v || (q && q.st === "far"); };
+    function anMent(s, p) {
+        const f = flagsOf(s.id, p), L = anPens().filter(x => f[x.k]);
+        return L.map(x => `<span class="an-bd${x.k === "a" ? " a" : ""}">${esc(anPenN(x))}${L.length === 1 && S.settings.scoring.pen ? ` −${fmt(x.v, x.v % 1 ? 1 : 0)}` : ""}</span>`).join("");
+    }
+    const anBt = (a, s, p, c, h, l) => `<button class="${c}" data-action="${a}" data-sid="${s.id}" data-p="${p}" aria-label="${l}, ${esc(s.prenom)}">${h}</button>`;
+    const anPlus = (s, p) => (AN().fl && penOn() ? `<div class="st-tools">${flagBtns(s.id, p)}</div>` : "");
+    function anPer(s, e) { return CNT().per ? `<div class="an-pe">${P().map((x, i) => `<span class="pchip ${cellStatus(s, e, i)}">${fp(countsOf(s.id)[i] || 0)}</span>`).join("")}<b>${fmt(e.points, e.points % 1 ? 1 : 0)} pts</b></div>` : ""; }
+    const tileHtmlA = tileHtml;
+    tileHtml = function (s, p) {
+        if (!anT()) return tileHtmlA(s, p);
+        return isBal() ? anBalT(s) : anPlotT(s, p);
+    };
+    function anPlotT(s, p) {
+        const A = anSt(), v = countsOf(s.id)[p] || 0, e = evalCurrent(s), q = e.perP[p] || {}, t = S.settings.scoring.contrat && q.t != null ? q.t : null, rel = A.ph === "rel", st = rel && t != null && v ? q.st || "" : "", d = t != null ? r2(v - t) : 0, m = anMent(s, p), a = ctAtt(s, p);
+        const ev = rel || A.ph === "idle" ? null : ((race().ev || {})[s.id] || []).filter(x => x[0] === p && !x[4] && x[5] != null).pop();
+        const at = a && a.min != null ? attTileTxt(s, p).replace(/<[^>]+>/g, "").replace(/🎯\s*/, "").trim() : "", at1 = t != null && at === "attendu " + fp(t) ? "" : at;
+        const l = rel ? (!v ? "rien de saisi" : t == null ? "" : st === "ok" ? (d > .3 ? "dépassé" : "contrat tenu") : st === "near" ? (d < 0 ? `à ${fp(-d)} plot près` : `+${fp(d)} plot`) : `${d < 0 ? "−" : "+"}${fp(Math.abs(d))} plots`) : ev ? `<i class="an-il" data-e="${ev[5]}">il y a ${anDur(elapsed() - ev[5])}</i>` : at1;
+        const so = souOn() && (rel ? race().chrono.status !== "idle" || CNT().souc : CNT().souc), sT = rel && so && !AN().tr && !CNT().souc, n = 1 + (so ? 1 : 0) + (CNT().plotBtn || rel ? 1 : 0) + (CNT().lapBtn && !sT ? 1 : 0);
+        return `<div class="stile an ${st}${rel && !v ? " vide" : ""}${m ? " men" : ""}" id="tile-${s.id}" style="--tc:${teamColor(s.equipe)}">
+      <button class="st-main" data-action="cell" data-sid="${s.id}" data-p="${p}" title="${esc(s.prenom + " " + s.nom)}${at ? ", " + esc(at) : ""}" aria-label="${esc(s.prenom)} ${esc(s.nom)}, série ${p + 1} : ${fp(v)} plots${t != null ? " sur " + fp(t) : ""}. Ajouter un plot"><span class="st-name${(s.prenom || "").length > 7 ? " lg" : ""}">${anNom(s)}</span><span class="an-q${v >= 10 && (v % 1 || (t || 0) % 1) ? " et" : ""}"><b class="st-count">${cntBig(v)}</b>${t != null ? `<small>/ ${fp(t)}</small>` : ""}</span><span class="an-l">${m || l || "&nbsp;"}</span>${psgTile(s, p)}</button>
+      <div class="an-b n${n}">${anBt("jx", s, p, "mo", "<b>−1</b><span>plot</span>", "Retirer un plot").replace('data-action="jx"', 'data-action="jx" data-k="anM"')}${so ? anBt("half", s, p, "", "<b>+½</b><span>plot</span>", "Ajouter un demi-plot") : ""}${CNT().plotBtn || rel ? anBt("cell", s, p, "st-plot pl", "<b>+1</b><span>plot</span>", "Ajouter un plot") : ""}${CNT().lapBtn && !sT ? anBt("lapAdd", s, p, "", "<b>+1</b><span>tour</span>", "Ajouter un tour") : ""}</div>${anPlus(s, p)}${anPer(s, e)}</div>`;
+    }
+    /* Balise : plot attendu au signal (piste ovale) ou distance jusqu'à la balise (couloir) */
+    function anBalV(s, p) {
+        const g = course().ar ? arDist(s.id) : null, b = baliseInfo(s);
+        if (course().ar) return g ? { m: g } : b ? { m: Math.round(b.m / 5) * 5 } : null;
+        if (!b) return null;
+        const N = S.settings.trackLen / S.settings.plotDist, x = ((b.start + b.per * (p + 1)) % N + N) % N;
+        return { pl: Math.round(x * 2) / 2 % N, m: b.m };
+    }
+    function anBalT(s) {
+        const A = anSt(), p = A.p, V = anBalV(s, p), f = flagsOf(s.id, p), m = anMent(s, p), n = P().length, vu = A.ph === "done" ? n : A.live ? A.i : 0, mu = anMult();
+        const pt = P().map((_, i) => { const g = flagsOf(s.id, i), k = g.a ? "ar" : g.br ? "re" : g.ba ? "av" : i < vu ? "ok" : ""; return k; });
+        const hist = n <= 12 ? `<span class="an-pt" aria-label="${pt.filter(k => k === "ok").length} à l'heure sur ${vu}">${pt.map((k, i) => `<i class="${k}${i === p ? " ic" : ""}"></i>`).join("")}</span>` : `<span class="an-l">${pt.filter(k => k === "ok").length} à l'heure sur ${vu}</span>`;
+        const b = (k, t) => `<button class="${k}${f[k] ? " on" : ""}" data-action="jx" data-k="anB" data-sid="${s.id}" data-p="${p}" data-f="${k}" aria-pressed="${!!f[k]}" aria-label="${t}, ${esc(s.prenom)}, signal ${p + 1}">${t}${mu && f[k] ? " " + f[k] : ""}</button>`;
+        return `<div class="stile an bl${m ? " men" : ""}" id="tile-${s.id}" style="--tc:${teamColor(s.equipe)}"><div class="st-main" title="${esc(s.prenom + " " + s.nom)}"><span class="st-name${(s.prenom || "").length > 7 ? " lg" : ""}">${anNom(s)}</span><span class="an-v"><b>${V ? (V.pl != null ? V.pl ? "plot " + fp(V.pl) : "départ" : V.m + " m") : "VMA ?"}</b>${m}</span>${hist}</div><div class="an-b n2">${b("ba", "Avance")}${b("br", "Retard")}</div>${anPlus(s, p)}</div>`;
+    }
+    /* Distance : temps attendu, puis écart à l'arrivée */
+    const tileDistA = tileDist;
+    tileDist = function (s, E) { return anT() ? anDistT(s, E) : tileDistA(s, E); };
+    function anDistL(s, E, st) {
+        const n = P().length, k = Math.min(st.k, n - 1), tg = targetTime(s, k), off = offsetsNow()[s.id] || 0, f = n > 1 ? `${k + 1}/${n}, ` : "", nl = ((race().lapMarks || {})[s.id + ":" + k] || []).length;
+        if (st.state === "idle") return ["", f + (!isFinite(off) ? "départ libre" : off ? `part à +${mmss(off)}` : "part au top")];
+        if (st.state === "wait") return ["att", isFinite(st.left) ? `part dans ${mmss(st.left)}` : "en attente"];
+        if (st.state === "rest") return ["att", `récup ${mmss(st.left)}`];
+        if (st.state !== "run") return ["", f + "temps à saisir"];
+        if (tg == null) return ["", f + "court depuis " + mmss(st.run)];
+        const r = tg - st.run;
+        return r < -.5 ? ["tard", `${f}retard ${anDur(-r)}`] : r <= 15 ? ["pres", `${f}arrive dans ${Math.max(0, Math.ceil(r))} s`] : ["", `${f}${nl ? nl + " tour" + pl(nl) + ", " : ""}dans ${mmss(r)}`];
+    }
+    function anDistT(s, E) {
+        const st = distTileState(s, E), n = P().length, k = Math.min(st.k, n - 1), tg = targetTime(s, k), m = anMent(s, k), fini = st.state === "done", e = fini || n > 1 ? evaluateDist(s) : null;
+        let c, l, q;
+        if (fini) {
+            const T = P().map((_, i) => targetTime(s, i)), t = T.every(x => x != null) ? T.reduce((a, x) => a + x, 0) : null, d = t != null ? Math.round(e.sec - t) : null, z = (e.perP.slice().reverse().find(x => x.st) || {}).st || "";
+            c = "fini " + z; q = fmtT(e.sec); l = d == null ? "arrivé" : !d ? "dans l'attendu" : `${anDur(Math.abs(d))} de ${d > 0 ? "plus" : "moins"}`;
+        } else { const x = anDistL(s, E, st); c = x[0]; l = x[1]; q = tg != null ? fmtT(tg, false) : "VMA ?"; }
+        return `<div class="stile an di ${c}${m ? " men" : ""}" id="tile-${s.id}" data-state="${st.state}:${st.k}" style="--tc:${teamColor(s.equipe)}"><button class="st-main" data-action="arrive" data-sid="${s.id}" title="${esc(s.prenom + " " + s.nom)}" aria-label="${esc(s.prenom)} ${esc(s.nom)} : ${fini ? "arrivé, " + q : "noter l'arrivée"}"><span class="st-name${(s.prenom || "").length > 7 ? " lg" : ""}">${anNom(s)}</span><span class="an-q"><b class="an-t">${q}</b></span><span class="an-l"><i class="an-dl">${l}</i>${m}</span>${psgTile(s, k)}</button>
+      <div class="an-b n2"><button data-action="lap" data-sid="${s.id}" ${fini ? "disabled" : ""} aria-label="Temps de passage, ${esc(s.prenom)}">Passage</button><button data-action="editTime" data-sid="${s.id}" data-k="${ui.entryP != null && ui.entryP < n ? ui.entryP : k}" aria-label="Saisir ou corriger un temps, ${esc(s.prenom)}">Temps</button></div>${anPlus(s, k)}${CNT().per && e ? `<div class="an-pe">${e.perP.map(x => `<span class="pchip ${x.st || ""}">${x.n != null ? fmtT(x.n, false) : "–"}</span>`).join("")}<b>${fmt(e.points, e.points % 1 ? 1 : 0)} pts</b></div>` : ""}</div>`;
+    }
+    const updateDistTilesA = updateDistTiles;
+    updateDistTiles = function (E) {
+        updateDistTilesA(E);
+        if (!anT()) return;
+        racers().forEach(s => {
+            const el = document.getElementById("tile-" + s.id), x = el && el.querySelector(".an-dl");
+            if (!x) return;
+            const st = distTileState(s, E);
+            if (st.state === "done") return;
+            const v = anDistL(s, E, st);
+            if (x.textContent !== v[1]) x.textContent = v[1];
+            ["tard", "pres", "att"].forEach(c => { if (el.classList.contains(c) !== (v[0] === c)) el.classList.toggle(c, v[0] === c); });
+        });
+    };
+    /* Ordre d'arrivée attendu, fixé d'avance : une tuile ne change jamais de place pendant la course */
+    const sortCourseA = sortCourse;
+    sortCourse = function (L) {
+        const l = sortCourseA(L);
+        if (!anT() || !isDist() || AN().tri === "nom") return l;
+        const O = offsetsNow(), v = {};
+        l.forEach(s => { const T = P().map((_, i) => targetTime(s, i)), o = O[s.id] || 0; v[s.id] = T.some(x => x == null) ? 1e9 : Math.round(T.reduce((a, x, i) => a + x + (i < T.length - 1 ? restAt(course(), i, x) : 0), 0) + (isFinite(o) ? o : 0)); });
+        return l.map((s, i) => [s, i]).sort((a, b) => v[a[0].id] - v[b[0].id] || (O[a[0].id] || 0) - (O[b[0].id] || 0) || a[1] - b[1]).map(x => x[0]);
+    };
+
+    /* ---------- Taille des tuiles : toute la classe à l'écran ---------- */
+    const fitTilesA = fitTiles;
+    fitTiles = function () {
+        fitTilesA();
+        const b = $("#tiles");
+        if (!b) return;
+        b.classList.toggle("an-g", anT());
+        if (!anT() || !b.children.length) { b.classList.remove("an-s"); return; }
+        ["nt-serre", "di", "di-c", "as-list"].forEach(c => b.classList.remove(c));
+        const n = b.children.length, tel = window.innerWidth < 620, W = b.clientWidth, bas = window.innerWidth < 900 ? (($("#dock") || {}).offsetHeight || 0) + 6 : 0, H = window.innerHeight - b.getBoundingClientRect().top - bas - 12, g = 6, plus = (cMode() !== "ess" && !isBal() ? 32 : 0) + (AN().fl && penOn() ? 38 : 0) + (CNT().per && !isBal() ? 25 : 0), mi = isBal() ? 104 : 118;
+        let B = null;
+        for (let k = 1; k <= n; k++) {
+            const r = Math.ceil(n / k), w = (W - g * (k - 1)) / k, h = (H - g * (r - 1)) / r;
+            if (w < (tel ? 108 : 104) && k > 1) break;
+            const v = Math.min(w / 1.02, h - plus);
+            if (!B || v > B.v) B = { k, h, w, v };
+        }
+        const s = B.h < mi + plus && !tel, h = Math.floor(Math.max((s ? mi - 17 : mi) + plus, Math.min(B.h, 176 + plus)));
+        b.classList.toggle("an-s", s);
+        b.classList.toggle("an-n", B.w < 125);
+        b.style.maxHeight = Math.max(130, H + 4) + "px";
+        b.style.gridTemplateColumns = `repeat(${B.k},minmax(0,1fr))`;
+        b.style.gridAutoRows = h + "px";
+        b.style.setProperty("--th", (h - plus) + "px");
+        b.style.setProperty("--tw", Math.floor(B.w) + "px");
+        b.dataset.size = "m";
+    };
+
+    /* ---------- Bandeau au-dessus des tuiles ---------- */
+    let anSig = "", anTop = 0;
+    const anOu = i => course().ar ? (i % 2 ? ", au départ" : ", à la balise") : "";
+    function anBande() {
+        const t = $("#tiles");
+        let b = $("#anB");
+        if (!anT() || !t || isDist()) { if (b) b.remove(); return; }
+        const A = anSt(), bal = isBal();
+        if (!bal && !A.man) { if (b) b.remove(); return; }
+        const n = P().length, k = bal ? (A.man ? "m" : A.del ? "d" : A.ph === "done" ? "f" : A.ph === "idle" ? "i" : "s") + A.p : "m" + A.p;
+        if (!b) { t.insertAdjacentHTML("beforebegin", `<div id="anB"></div>`); b = $("#anB"); b.dataset.k = ""; }
+        if (b.dataset.k !== k) {
+            b.dataset.k = k;
+            b.className = "an-ba " + k[0];
+            const dir = `<button class="btn" data-action="jx" data-k="anD">Revenir au direct</button>`, ti = bal ? `Signal ${A.p + 1}${anOu(A.p)}` : `Série ${A.p + 1}`;
+            b.innerHTML = k[0] === "m" ? `<p><b>${ti}</b><span>Vous corrigez ${bal ? "ce signal" : "cette série"}</span></p>${dir}` : k[0] === "d" ? `<p><b>${ti}</b><span>Touchez les avances et les retards</span></p><em>encore <strong id="anS"></strong></em><u><i id="anU"></i></u>` : k[0] === "f" ? `<p><b>Course terminée</b><span>Le signal ${n} reste ouvert</span></p>` : `<p><b>${ti}</b><span>${k[0] === "i" ? "Non touché : à l'heure" : "Déjà arrivé avant le signal ? Touchez Avance"}</span></p>${k[0] === "s" ? `<em>dans <strong id="anS"></strong></em>` : ""}`;
+        }
+        const s = $("#anS"), u = $("#anU");
+        if (s) { const v = A.del ? Math.ceil(A.del) + " s" : A.L.left ? mmss(A.L.left) : ""; if (s.textContent !== v) s.textContent = v; }
+        if (u) u.style.width = Math.min(100, A.del / anDel() * 100) + "%";
+    }
+
+    /* ---------- Panneau : signaler, élèves affichés, annuler ---------- */
+    function anDern() {
+        const u = ui.undo[ui.undo.length - 1], s = u && anEl(u.sid);
+        if (!s) return "";
+        const d = u.delta, lp = lapPlots();
+        return `${anNom(s)}, ${u.kind === "arrive" ? "arrivée" : u.kind === "lap" ? "passage" : u.kind === "an" ? u.t : `${d > 0 ? "+" : "−"}${Math.abs(d) === lp && lp !== 1 ? "1 tour" : fp(Math.abs(d)) + " plot"}`}`;
+    }
+    const anMajU = () => { const b = $("#anU0"); if (b) { b.disabled = !ui.undo.length; b.innerHTML = `Annuler<small>${anDern() || "&nbsp;"}</small>`; } };
+    const animerToolsA = animerTools;
+    animerTools = function () {
+        const t = $("#dkTools");
+        if (!t || !anT()) return animerToolsA();
+        const A = anSt(), n = P().length, d = isDist(), bal = isBal(), L = anPens(), pre = bal ? "Signal" : d ? "Course" : "Série", nq = (race().arrQ || []).length;
+        const bad = !d && !bal && A.ph === "rel" ? runners().filter(s => anBad(s, A.p)).length : 0;
+        if (!bad) ui.anV = false;
+        t.innerHTML = `${penOn() ? `<div class="an-o"><h3 id="anH">${ui.anF ? "Touchez maintenant l'élève" : "Signaler, puis toucher l'élève"}</h3><div class="an-w">${L.map(x => `<button data-action="jx" data-k="anF" data-v="${esc(x.k)}" aria-pressed="${ui.anF === x.k}" title="${esc(x.t)}">${esc(anPenN(x))}<small>−${fmt(x.v, x.v % 1 ? 1 : 0)}</small></button>`).join("")}</div></div>` : ""}
+      ${dgBar()}${bad ? `<button class="an-ve" id="anVe" data-action="jx" data-k="anV" aria-pressed="${!!ui.anV}">${ui.anV ? "Voir toute la classe" : `À vérifier (${bad})`}</button>` : ""}
+      <div class="an-o fin"><div class="an-w d"><button id="anU0" data-action="jx" data-k="anU" ${ui.undo.length ? "" : "disabled"}>Annuler<small>${anDern() || "&nbsp;"}</small></button>${d ? `<button data-action="arrMode" aria-pressed="${!!ui.arrMode}">Arrivées rapides${nq ? `<small>${nq} en attente</small>` : ""}</button>` : n > 1 ? `<button data-action="jx" data-k="anO" aria-pressed="${!!ui.anO || !!A.man}">${pre === "Signal" ? "Autre signal" : "Autre série"}<small>corriger</small></button>` : ""}</div>
+      ${d ? `<div class="an-w d"><button data-action="jx" data-k="anR" aria-pressed="${!!ui.minus}">Retirer une arrivée</button>${n > 1 ? `<button data-action="jx" data-k="anO" aria-pressed="${!!ui.anO}">Autre fraction<small>pour « Temps »</small></button>` : ""}</div>` : ""}
+      ${n > 1 && (ui.anO || A.man) ? `<div class="an-sr">${P().map((_, i) => `<button data-action="entryP" data-i="${i}" aria-pressed="${d ? ui.entryP === i : i === A.p}" aria-label="${pre} ${i + 1}">${i + 1}</button>`).join("")}</div>` : ""}</div>`;
+        document.body.classList.toggle("an-arme", !!ui.anF);
+    };
+    /* Un signalement ou un passage est annulable comme un plot */
+    const anGarde = (sid, p, t) => { const f = Object.assign({}, flagsOf(sid, p)); ui.undo.push({ kind: "an", sid, p, f, t }); if (ui.undo.length > 200) ui.undo.shift(); };
+    const anPose = (sid, p, f) => { const r = race(); r.flags = r.flags || {}; const a = r.flags[sid] = r.flags[sid] || []; while (a.length <= p) a.push({}); a[p] = f; persist(); anRow(sid); };
+    const anRow = sid => { if (isDist()) updateDistTile(sid); else updateRow(sid); anMajU(); };
+    const anVib = () => { try { navigator.vibrate && navigator.vibrate(12); } catch (e) { } };
+    window.addEventListener("click", e => {
+        const b = e.target.closest && e.target.closest('[data-action="undo"]'), u = ui.undo[ui.undo.length - 1];
+        if (b && u && u.kind === "an") { e.stopPropagation(); e.preventDefault(); J1.anU(); renderCourse(); animerTools(); }
+    }, true);
+    window.addEventListener("click", e => {
+        if (!ui.anF || !anT()) return;
+        const t = e.target.closest && e.target.closest("#tiles .stile"), k = ui.anF;
+        if (!t) return;
+        e.stopPropagation();
+        e.preventDefault();
+        const sid = t.id.slice(5), d = isDist(), p = d ? Math.min(distTileState(anEl(sid), elapsed()).k, P().length - 1) : anSt().p, x = anPens().find(q => q.k === k);
+        ui.anF = null;
+        if (x) { const on = flagsOf(sid, p)[k]; anGarde(sid, p, (on ? "sans " : "") + anPenN(x).toLowerCase()); toggleFlag(sid, p, k); persist(); anVib(); anRow(sid); }
+        animerTools();
+    }, true);
+    const updateRowA = updateRow, updateDistTileA = updateDistTile;
+    updateRow = function (sid) { updateRowA(sid); if (anT()) anMajU(); };
+    updateDistTile = function (sid) { updateDistTileA(sid); if (anT()) anMajU(); };
+    Object.assign(J1, {
+        anM: el => addPlot(el.dataset.sid, +el.dataset.p, -1),
+        anB: el => {
+            const sid = el.dataset.sid, p = anSt().p, k = el.dataset.f, o = k === "ba" ? "br" : "ba", f = Object.assign({}, flagsOf(sid, p));
+            anGarde(sid, p, k === "ba" ? "avance" : "retard");
+            if (anMult()) f[k] = (+f[k] || 0) + 1;
+            else if (f[k]) delete f[k];
+            else { f[k] = 1; delete f[o]; }
+            anVib();
+            anPose(sid, p, f);
+        },
+        anF: el => { ui.anF = ui.anF === el.dataset.v ? null : el.dataset.v; animerTools(); },
+        anV: () => { ui.anV = !ui.anV; renderCourse(); animerTools(); },
+        anO: () => { ui.anO = !ui.anO; if (!ui.anO && ui.entryP != null) { ui.entryP = null; renderCourse(); } animerTools(); },
+        anD: () => { ui.entryP = null; ui.anO = false; renderCourse(); animerTools(); },
+        anR: () => { ui.minus = !ui.minus; renderCourse(); animerTools(); if (ui.minus) toast("Touchez l'élève dont l'arrivée est à retirer."); },
+        anU: () => {
+            const u = ui.undo[ui.undo.length - 1];
+            if (!u) return;
+            if (u.kind === "an") { ui.undo.pop(); anPose(u.sid, u.p, u.f); return; }
+            const b = $('#main [data-action="undo"]');
+            if (b) { b.disabled = false; b.click(); }
+            animerTools();
+        },
+        anA: () => anAff(),
+        anX: el => { const o = AN(), v = el.dataset.v; if (v === "tri") o.tri = o.tri === "nom" ? "" : "nom"; else o[v] = !o[v]; persist(); renderCourse(); animerTools(); animerSync(); anAff(); },
+        anG: el => { const id = el.dataset.v, r = lecRegOf(id); if (race().chrono.status === "running") return toast("Arrêtez d'abord le chrono."); if (r) { ui.animer = false; go(r[0], r[1]); window.scrollTo(0, 0); } }
+    });
+
+    /* ---------- Affichage : les réglages rares, réunis ---------- */
+    function anAff() {
+        const t = (S.settings.gridView || "tiles") === "tiles", o = AN(), d = isDist(), ck = (v, on, x, s) => `<button class="an-ck" data-action="jx" data-k="anX" data-v="${v}" role="checkbox" aria-checked="${!!on}"><i>✓</i><span><b>${x}</b>${s ? `<small>${s}</small>` : ""}</span></button>`, L = lessonCourses(), X = S.settings.courses.filter(c => L.length && L.indexOf(c) < 0 && !c.of && !c.game);
+        modal(`<div class="an-af"><div class="an-aft"><h2>Affichage</h2><button class="btn primary" data-action="modalClose">Fermer</button></div>
+      <h3>Élèves</h3><div class="rg-sg n2"><button data-action="gridView" data-v="tiles" aria-pressed="${t}">Tuiles</button><button data-action="gridView" data-v="table" aria-pressed="${!t}">Liste</button></div>
+      ${isBal() ? "" : `<h3>Temps de passage</h3><div class="rg-sg n3">${[["ess", "Essentiel"], ["int", "Intermédiaire"], ["exp", "Expert"]].map(x => `<button data-action="cmode" data-v="${x[0]}" aria-pressed="${cMode() === x[0]}">${x[1]}</button>`).join("")}</div>`}
+      <div class="an-cks">${penOn() ? ck("fl", o.fl, "Marche, arrêt et allure sur chaque tuile") : ""}${!d && !isBal() ? ck("tr", o.tr, "« +1 tour » aussi pendant la récupération") : ""}${d ? ck("tri", o.tri !== "nom", "Ranger par ordre d'arrivée attendu", "Sinon, par ordre alphabétique") : ""}${ck("prog", o.prog, "Programme et piliers au-dessus des élèves")}</div>
+      ${X.length ? `<h3>Courses hors de la leçon</h3><div class="ob-rp">${X.map(c => `<button class="btn ghost" data-action="selCourse" data-id="${c.id}">${esc(c.name)}</button>`).join("")}</div>` : ""}
+      <h3>Autres</h3><div class="ob-rp">${dgUseful() ? `<button class="btn ghost" data-action="dgOpen">Modifier les groupes</button>` : ""}${d || isBal() ? "" : `<button class="btn ghost" data-action="cntOpen">Tours, plots, points affichés</button>`}<button class="btn ghost" data-action="legend">Légende</button><button class="btn ghost" data-action="hcToggle">Fort contraste</button></div></div>`, "jx-modal");
+    }
+    window.addEventListener("click", e => {
+        const t = e.target.closest && e.target.closest(".an-af [data-action]");
+        if (!t) return;
+        const a = t.dataset.action;
+        if (a === "gridView" || a === "cmode") setTimeout(() => { animerSync(); animerTools(); anAff(); }, 0);
+        else if (a === "dgOpen" || a === "selCourse") setTimeout(closeModal, 0);
+    });
+
+    /* ---------- En-tête : les étapes de la leçon ---------- */
+    function anEtapes() {
+        const q = qrLesson(), run = race().chrono.status === "running", vu = {}, C = S.settings.courses;
+        let L = q ? q.items.filter(x => x !== "auto" && x !== "eval") : [];
+        if (!L.some(x => rgIt(x))) L = L.concat(C.filter(c => !c.game).map(c => "course:" + c.id));
+        if (L.indexOf("course:" + course().id) < 0) L.push("course:" + course().id);
+        return L.map(id => {
+            const c = rgIt(id);
+            if (vu[id] || (rgCid(id) && !c)) return "";
+            vu[id] = 1;
+            if (c) { const cur = c.id === course().id, r = (cls().races || {})[c.id], fini = !cur && r && ((r.chrono || {}).status === "done" || hasData(cls(), c.id)), b = c.bac && course().bac && c.bac.set && c.bac.set === course().bac.set, m = c.of && rgC(c.of); return `<button class="an-et${fini ? " ok" : ""}" data-action="selCourse" data-id="${c.id}" aria-pressed="${cur}" ${run && !cur && !b ? "disabled" : ""}>${esc(m ? m.name : c.name)}<small>${m || rgCopies(c.id).some(x => L.indexOf("course:" + x.id) >= 0) ? RG_N[c.of ? c.pn : 1] : esc(courseSummary(c).split(" · ")[0])}</small></button>`; }
+            const w = /^warm:/.test(id);
+            return `<button class="an-et" ${w ? `data-action="wuChr"` : `data-action="jx" data-k="anG" data-v="${esc(id)}"`} ${run ? "disabled" : ""}>${esc(w ? "Échauffement" : jcNom(id))}</button>`;
+        }).join("");
+    }
+    const animerSyncA = animerSync;
+    animerSync = function () {
+        animerSyncA();
+        document.body.classList.toggle("an", anOn());
+        document.body.classList.toggle("an-prog", !!AN().prog);
+        const h = $("#animerHead");
+        if (!h || !anOn()) return;
+        const v = h.querySelector(".nt-view"), cs = h.querySelector(".ah-cs"), b = h.querySelector(".ah-b");
+        if (v) v.style.display = "none";
+        if (cs && !cs.querySelector(".an-ets")) {
+            cs.innerHTML = `<div class="an-ets" role="group" aria-label="Étapes de la leçon">${anEtapes()}</div>`;
+            const p = cs.querySelector('[aria-pressed="true"]');
+            if (p) cs.scrollLeft = Math.max(0, p.offsetLeft - 60);
+        }
+        if (b && !b.querySelector("#anAf")) b.innerHTML = `<button class="btn" id="anAf" data-action="jx" data-k="anA">Affichage</button><button class="btn" data-action="animerOff">Quitter</button>`;
+    };
+
+    /* ---------- Piste : tous les élèves visibles, rangés à leur plot ---------- */
+    const trackSvgA = trackSvg;
+    trackSvg = function (o) {
+        if (!o || !o.compact || !o.markers || !o.markers.length || !anOn() || S.settings.trackMode === "couloir") return trackSvgA(o);
+        const h = trackSvgA(Object.assign({}, o, { markers: null })), st = S.settings, g = trackGeom(), L = st.trackLen, q = st.plotDist / 2, k = g.Pt / L, N = Math.round(L / q) || 1, G = {};
+        o.markers.forEach(x => { const p = ((x.m % L) + L) % L, i = Math.round(p / q) % N; (G[i] = G[i] || []).push(x); });
+        const I = Object.keys(G).map(Number).sort((a, b) => a - b), max = Math.max.apply(null, I.map(i => G[i].length)), nb0 = o.markers.length, r = nb0 > 30 || max > 18 ? 10 : nb0 > 20 ? 12 : 13.5, pas = 2 * r + 1.5;
+        const ec = I.map((i, j) => I.length < 2 ? N : Math.min((i - I[(j + I.length - 1) % I.length] + N) % N || N, (I[(j + 1) % I.length] - i + N) % N || N) * q * k);
+        let m = "";
+        I.forEach((i, j) => {
+            const u = (st.startOffset || 0) * k + i * q * k, c = g.at(u), a = outward(g, u, -1), vx = a[0] - c[0], vy = a[1] - c[1], droit = Math.abs(vy) > .95, W = Math.max(1, Math.min(droit ? (max > 18 ? 9 : 7) : 5, Math.floor(ec[j] * (droit ? 1 : .72) / pas))), R = droit && nb0 > 30 ? 4 : 3, Z = G[i], cap = W * R, S2 = Z.length > cap ? Z.slice(0, cap - 1) : Z, w = Math.min(W, Math.ceil(Z.length / Math.max(1, Math.min(R, Math.ceil(Z.length / W)))));
+            S2.concat(Z.length > cap ? [null] : []).forEach((x, e) => {
+                const l = Math.floor(e / w), nb = Math.min(w, Math.min(Z.length, cap) - l * w), t = (e % w - (nb - 1) / 2) * pas, cb = droit ? null : u + t * g.R / (g.R - l * pas), c2 = droit ? null : g.at(cb), a2 = droit ? null : outward(g, cb, -1), X = droit ? c[0] + vx * l * pas - vy * t : c2[0] + (a2[0] - c2[0]) * l * pas, Y = droit ? c[1] + vy * l * pas + vx * t : c2[1] + (a2[1] - c2[1]) * l * pas;
+                m += x ? `<g class="trk-st"><circle cx="${X.toFixed(1)}" cy="${Y.toFixed(1)}" r="${r}" fill="${x.color}"/><text x="${X.toFixed(1)}" y="${(Y + r * .36).toFixed(1)}" text-anchor="middle" fill="${inkOn(x.color)}" style="font-size:${r * .95}px">${esc(x.label)}</text><title>${esc(x.title || x.label)}</title></g>` : `<text class="trk-more" x="${X.toFixed(1)}" y="${(Y + 4).toFixed(1)}" text-anchor="middle">+${Z.length - cap + 1}</text>`;
+            });
+        });
+        return h.replace('viewBox="92 8 416 248"', 'viewBox="102 12 396 244"').replace(/<\/svg>\s*$/, m + "</svg>");
+    };
+    const anVus = () => { const v = dgV(), m = v ? dgMap() : null, L = sortStudents(runners(), "prenom"); return v ? L.filter(s => m[s.id] === v) : L; };
+    const dockTrackHtmlA = dockTrackHtml;
+    dockTrackHtml = function () {
+        if (!anOn() || !isBal()) return dockTrackHtmlA();
+        const A = anSt(), L = anVus(), sans = L.filter(s => !s.vma && !(course().ar && arDist(s.id))), nv = sans.length ? `<p class="an-nv">Sans VMA : ${sans.map(anNom).join(", ")}</p>` : "";
+        if (course().ar) return `<div class="dk-pchips"><span class="dk-lbl">Où sont-ils ?</span></div>${anCoul(L)}${nv}`;
+        return `<div class="dk-pchips"><span class="dk-lbl">Au signal ${A.p + 1}, chacun doit être ici</span></div>${trackSvg({ compact: true, markers: L.map(s => { const V = anBalV(s, A.p); return V && V.pl != null ? { m: V.pl * S.settings.plotDist, label: initials(s), color: teamColor(s.equipe), title: `${s.prenom} ${s.nom} : plot ${fp(V.pl)}` } : null; }).filter(Boolean) })}${anDep(L)}${nv}`;
+    };
+    function anDep(L) {
+        const T = {};
+        L.forEach(s => { const b = baliseInfo(s), k = s.equipe || ""; if (b) (T[k] = T[k] || []).push(b.start); });
+        const K = Object.keys(T).filter(Boolean).sort(), un = K.every(k => T[k].every(x => x === T[k][0]));
+        if (K.length < 2 || !un || K.every(k => T[k][0] === T[K[0]][0])) return "";
+        return `<p class="an-nv">Départs : ${K.map(k => `${esc(k)}, ${T[k][0] ? "plot " + fp(T[k][0]) : "départ"}`).join(" ; ")}</p>`;
+    }
+    /* Couloir : une ligne par distance de balise, une flèche qui suit le chrono */
+    function anCoul(L) {
+        const G = {}, pas0 = [5, 10, 20, 40];
+        let R, j = 0;
+        do { Object.keys(G).forEach(k => delete G[k]); L.forEach(s => { const V = anBalV(s, 0); if (V) { const m = Math.round(V.m / pas0[j]) * pas0[j] || pas0[j]; (G[m] = G[m] || []).push(s); } }); R = Object.keys(G).map(Number).sort((a, b) => a - b); } while (R.length > 7 && ++j < pas0.length);
+        if (!R.length) return "";
+        const mx = R[R.length - 1], f = anFrac();
+        let y = 22, h = "";
+        R.forEach(m => {
+            const Z = G[m], e = 8 + m / mx * 92, li = Math.ceil(Z.length / 6), H = li * 23 + 4;
+            h += `<line x1="8" x2="${e}" y1="${y + 12}" y2="${y + 12}" stroke="#EB6A4E" stroke-width="14"/><path d="M${e} ${y + 3}v18" stroke="#0B2447" stroke-width="3"/><g class="an-fl" data-e="${e}" data-y="${y + 12}" transform="${anFlT(e, y + 12, f)}"><path d="M-6 -6L6 0L-6 6z" fill="#fff" stroke="#0B2447" stroke-width="1.5"/></g><text x="${e + 5}" y="${y + 17}" font-size="13" font-weight="800" fill="currentColor">${m} m</text>`;
+            Z.forEach((s, i) => { const X = 162 + (i % 6) * 21.5, Y = y + 12 + Math.floor(i / 6) * 23, c = teamColor(s.equipe); h += `<g class="trk-st"><circle cx="${X}" cy="${Y}" r="10" fill="${c}"/><text x="${X}" y="${Y + 3.6}" text-anchor="middle" style="font-size:10px" fill="${inkOn(c)}">${esc(initials(s))}</text><title>${esc(s.prenom)} ${esc(s.nom)} : ${m} m</title></g>`; });
+            y += H;
+        });
+        return `<svg class="an-co" viewBox="0 0 290 ${y + 4}" role="img" aria-label="Distance de la balise de chaque groupe"><rect x="1" y="20" width="6" height="${y - 20}" rx="3" fill="#07346D"/><text x="0" y="13" font-size="13" font-weight="700" fill="currentColor">Départ</text><text x="70" y="13" font-size="13" font-weight="700" fill="currentColor">Balise</text>${h}</svg>`;
+    }
+    function anFrac() { const A = anSt(); if (!A.live) return [0, 1]; const f = Math.min(1, A.L.into / A.L.seg.dur); return A.i % 2 ? [1 - f, -1] : [f, 1]; }
+    const anFlT = (e, y, f) => `translate(${(8 + (e - 8) * f[0]).toFixed(1)} ${y}) scale(${f[1]} 1)`;
+
+    /* ---------- Chrono : mots justes selon le moment ---------- */
+    const renderDock_A = renderDock_;
+    renderDock_ = function () {
+        renderDock_A();
+        const d = $("#dock");
+        if (!d || !anOn()) return;
+        const b = d.querySelector('.ctrls [data-a="next"]'), L = isDist() ? null : locate(elapsed()), rec = !!(L && L.seg && L.seg.type === "rest") && race().chrono.status !== "idle" && race().chrono.status !== "done";
+        d.classList.toggle("an-rec", rec);
+        if (b && rec) { b.textContent = "Partir"; b.classList.add("primary"); const x = d.querySelector('.ctrls [data-a="pause"]'); if (x) { x.classList.remove("primary"); x.parentNode.insertBefore(b, x); } }
+    };
+    const updateChronoDisplayA = updateChronoDisplay;
+    updateChronoDisplay = function (L) {
+        updateChronoDisplayA(L);
+        if (!anOn() || isDist() || cd) return;
+        if (!isBal()) {
+            const l = L || locate(elapsed()), x = $("#chPhase"), c = race().chrono.status;
+            if (x && l.seg && (c === "running" || c === "paused")) { const t = l.seg.type === "rest" ? `Récupération avant la série ${l.seg.p + 2}` : `Série ${l.seg.p + 1} sur ${P().length}`; if (x.textContent !== t) x.textContent = t; }
+            return;
+        }
+        const A = anSt(), ph = $("#chPhase"), n = P().length;
+        if (!ph || anMult()) return;
+        if (A.live) { const t = `Signal ${A.i + 1} sur ${n}${course().ar ? (A.i % 2 ? ", retour au départ" : ", vers la balise") : ""}`; if (ph.textContent !== t) ph.textContent = t; }
+        else if (A.ph === "idle") { const s = $("#chSub"); if (s) s.textContent = `${n} signaux, un toutes les ${anDur(+course().balT || 60)}`; }
+    };
+
+    /* ---------- Rendu et suivi en direct ---------- */
+    const anApres = () => {
+        if (!anT()) { ui.anF = null; document.body.classList.remove("an-arme"); return; }
+        const t = $("#tiles"), A = anSt();
+        if (t && ui.anV && !isDist() && !isBal() && A.ph === "rel") [].slice.call(t.children).forEach(x => { const s = anEl(x.id.slice(5)); if (s && !anBad(s, A.p)) x.remove(); });
+        anSig = `${course().id}|${A.p}|${A.ph === "rel"}|${A.live ? A.i : A.ph}`;
+        anBande();
+        fitTiles();
+        if ($("#dkTools")) animerTools();
+    };
+    const renderCourseA = renderCourse;
+    renderCourse = function () { renderCourseA(); anApres(); };
+    const renderCourseDistA = renderCourseDist;
+    renderCourseDist = function () { renderCourseDistA(); anApres(); };
+    setInterval(() => {
+        if (isEleve() || !S.settings) return;
+        try {
+            if (!anT() || !$("#tiles") || document.hidden) return;
+            const top = Math.round($("#tiles").getBoundingClientRect().top + window.scrollY);
+            if (anTop !== top) { anTop = top; fitTiles(); }
+            if (!isDist()) {
+                const A = anSt(), g = `${course().id}|${A.p}|${A.ph === "rel"}|${A.live ? A.i : A.ph}`;
+                /* le délai est passé, ou la récupération commence : les tuiles changent de rôle */
+                if (anSig && g !== anSig) { const t = $("#tiles"), y = t.scrollTop; renderCourse(); updateDockTrack(); if ($("#tiles")) $("#tiles").scrollTop = y; return; }
+                anBande();
+                if (race().chrono.status === "running") {
+                    const E = elapsed();
+                    document.querySelectorAll("#tiles .an-il").forEach(x => { const v = "il y a " + anDur(E - x.dataset.e); if (x.textContent !== v) x.textContent = v; });
+                    if (isBal() && course().ar) { const f = anFrac(); document.querySelectorAll("#dkTrack .an-fl").forEach(x => x.setAttribute("transform", anFlT(+x.dataset.e, +x.dataset.y, f))); }
+                }
+            }
+        } catch (e) { }
+    }, 500);
 
     render();
 })();
