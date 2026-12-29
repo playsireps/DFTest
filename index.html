@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.25 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.26 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2405,6 +2405,27 @@ body.nt.hc .jy-t.e0 button:first-child *,body.nt.hc .jy-t.e2 button:first-child 
 .bi-a{margin:0 0 10px;border-radius:12px}.bi-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));grid-gap:14px;gap:14px;margin-top:10px;-webkit-align-items:start;align-items:start}.bi-g section{border:1px solid var(--line);border-radius:12px;padding:10px 13px}.nt .bi-g h2{font-size:17.5px;margin:0 0 6px;background:none;padding:0}.bi-u{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-align-items:center;align-items:center;padding:3px 0}.bi-u em{font-style:normal;font-weight:800;color:var(--blue);margin:0 7px}.bi-e{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;min-height:44px;-webkit-flex:1 1 100px;flex:1 1 100px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-size:16.5px;font-weight:700;padding:0 11px;margin:2px 0}.bi-u.l .bi-e{-webkit-flex:0 1 auto;flex:0 1 auto}.bi-e i{width:13px;height:13px;border-radius:50%;margin-right:8px;-webkit-flex:none;flex:none}.bi-e[aria-pressed=true]{background:#F59A1B;border-color:#F59A1B;color:#052862}
 @media (max-width:640px){.bi-g{grid-template-columns:minmax(0,1fr)}.ev-bi{display:block}.ev-bi .btn{margin-top:8px}}
 .hc .ev-c,.hc .ce .ev-c>h2,.hc .ev-dg button,.hc .ev-cr button,.hc .ev-av,.hc .ev-t .e td,.hc .ce-noms button,.hc .bi-e{background:#fff!important;color:#000!important;border:2px solid #000!important}.hc .ev-dg [aria-pressed=true],.hc .ev-dg [aria-pressed=true] *,.hc .ev-cr [aria-pressed=true],.hc .ce-noms [aria-pressed=true],.hc .bi-e[aria-pressed=true]{background:#000!important;color:#fff!important}
+
+/* Affiche des équipes et des observateurs */
+.af-on{overflow:hidden}.af{position:fixed;top:0;left:0;right:0;bottom:0;z-index:9500;background:#D9654A;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;color:#052862;font-family:inherit}.af *{box-sizing:border-box}
+.af-h{position:relative;-webkit-flex:none;flex:none;height:150px;height:clamp(104px,19vh,168px);background:#07346D;border-bottom:6px solid #90D82D;overflow:hidden}.af-ti{position:relative;z-index:1;padding:14px 26px;max-width:62%}.af h1{color:#fff;font-size:clamp(28px,4.4vw,54px);line-height:1.05;margin:0;background:none;padding:0;border:0;letter-spacing:-.5px}.af-ti p{color:#CFE6FA;margin:6px 0 0;font-size:clamp(15px,1.6vw,19px);line-height:1.3}.af-ti b{color:#fff}
+.af-im{position:absolute;right:0;top:0;width:52%;height:100%;display:block;-webkit-clip-path:polygon(12% 0,100% 0,100% 100%,0 100%);clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)}.af-im img{width:100%;height:100%;object-fit:cover;object-position:50% 17%;display:block}
+.af-g{-webkit-flex:1;flex:1;min-height:0;overflow:auto;display:grid;grid-auto-rows:max-content;grid-gap:14px;gap:14px;padding:16px 18px;-webkit-align-content:start;align-content:start;-webkit-align-items:start;align-items:start;font-size:16px;background:repeating-radial-gradient(ellipse at 50% 118%,transparent 0 86px,rgba(255,255,255,.6) 86px 89px)}
+.af-g section{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 0 rgba(5,40,98,.28)}.af-g h2{margin:0;font-size:1.36em;line-height:1.2;padding:.22em .7em .3em;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;border:0;text-transform:none;letter-spacing:0}.af-g h2 small{font-size:.64em;font-weight:700;margin-left:12px;white-space:nowrap}
+.af-us{padding:.4em .5em .5em;display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap}.af-u{-webkit-flex:1 1 auto;flex:1 1 auto;display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-align-items:center;align-items:center;background:var(--f,#EEF3FA);border-radius:.55em;padding:.28em;margin:.18em}.af-u.moi{background:#F7C948}.af-u.n2,.af-u.n3:not(.l){-webkit-flex-wrap:nowrap;flex-wrap:nowrap}
+.af-b{-webkit-flex:1 1 auto;flex:1 1 auto;min-width:5.6em;max-width:100%;height:2.7em;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;background:#fff;border-radius:.35em;border-bottom:.32em solid #0A62C4;box-shadow:0 1px 4px rgba(5,40,98,.22);padding:0 .5em;margin:.08em 0}.af-b b{font-size:1em;font-weight:800;white-space:nowrap}.af-b.moi{background:#052862;color:#fff}.af-u.n1{padding:.1em}
+.af-i{width:1.25em;height:1.25em;-webkit-flex:none;flex:none;margin:0 .2em}
+.af-m{-webkit-flex:1 1 100%;flex:1 1 100%;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;margin:.18em;padding:.42em .6em .42em 1.4em;border-radius:.55em;background:repeating-linear-gradient(135deg,#F59A1B 0 7px,#fff 7px 12px) 0 0/.8em 100% no-repeat,#FDEBD0;font-size:1em;line-height:1.25}.af-m .af-i{color:#8A4B00;margin-right:.5em}.af-m b{font-weight:800;margin-right:.35em}.af-m.moi{background-color:#F7C948}
+.af-g section.x{grid-column:1/-1}.af-g .x .af-m{-webkit-flex:1 1 auto;flex:1 1 auto}.af-v{background:#fff;border-radius:14px;padding:20px}
+.af-f{-webkit-flex:none;flex:none;background:#052862;color:#fff;display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;font-size:15px;padding:5px 10px}.af-l{-webkit-flex:1 1 auto;flex:1 1 auto}.af-f span{display:-webkit-inline-flex;display:inline-flex;-webkit-align-items:center;align-items:center;margin:3px 11px 3px 2px;white-space:nowrap}.af-f .af-i{color:#90D82D;width:20px;height:20px;margin-left:0}.af-f .af-lpb .af-i{color:#F7B24D}
+.af-c{display:-webkit-flex;display:flex;margin-left:auto}.af-c button{min-height:46px;border:2px solid #fff;border-radius:11px;background:#052862;color:#fff;font:inherit;font-size:16px;font-weight:700;padding:0 14px;margin:2px 0 2px 7px}.af-c [aria-pressed=true]{background:#F7C948;color:#052862;border-color:#F7C948}.af-c .x{background:#fff;color:#07346D}
+.af-r{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;margin:0 0 12px;padding:4px 6px 4px 14px;border-radius:12px;background:#E6EEF8;font-size:17px}.af-r i{-webkit-flex:none;flex:none;width:15px;height:15px;border-radius:50%;margin-right:11px;border:1px solid rgba(5,40,98,.35)}.af-r p{-webkit-flex:1;flex:1;min-width:0}.af-r button{-webkit-flex:none;flex:none;border:0;background:none;color:#0A4E9E;font:inherit;font-weight:700;text-decoration:underline;min-height:44px;padding:0 10px}
+.bi-e{white-space:nowrap}.af-ck{margin:0 0 8px}.af-ch{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;margin:14px -5px 0}.af-ch .btn{margin:5px}#afm,#afp{margin-left:8px}
+@media (max-width:620px){.af-h{height:auto}.af-im{height:100%;width:46%;opacity:.3}.af-ti{padding:12px 16px;max-width:none}.af-g{padding:12px;-webkit-overflow-scrolling:touch}.af-f{font-size:14px;padding:4px}.af-f span{margin:2px 7px}.af-u.n3:not(.l){-webkit-flex-wrap:wrap;flex-wrap:wrap}.af-c{width:100%;-webkit-justify-content:flex-end;justify-content:flex-end}.af-r{-webkit-flex-wrap:wrap;flex-wrap:wrap}}
+/* Piliers du menu */
+.cy-w{border-top:1px solid var(--line)}.cy-l{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto) 110px;grid-gap:14px;gap:14px;-webkit-align-items:center;align-items:center;padding:5px 0}.cy-l label{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;min-height:46px;font-size:18px;font-weight:700;cursor:pointer}.cy-l input{width:24px;height:24px;margin:0 13px 0 4px;-webkit-flex:none;flex:none;accent-color:#256F16}.cy-l small{font-size:15.5px;color:#41546B}.cy-w .pil-card{margin:0 0 14px;opacity:1!important}.cy-d{margin:14px 0 0}.cy-d summary{min-height:46px;line-height:46px;font-weight:700;cursor:pointer;padding:0 14px}
+@media (max-width:640px){.cy-l{grid-template-columns:minmax(0,1fr) 100px}.cy-l small{grid-column:1/3;grid-row:2;margin-top:-8px;padding:0 0 6px 42px}}
+.hc .af,.hc .af-g,.hc .af-h,.hc .af-f,.hc .af-g h2,.hc .af-u,.hc .af-b,.hc .af-m,.hc .af-r{background:#fff!important;color:#000!important}.hc .af *{color:#000!important}.hc .af-g section,.hc .af-b,.hc .af-m,.hc .af-r{border:2px solid #000!important}.hc .af-im{display:none}.hc .af-b.moi,.hc .af-b.moi *,.hc .af-m.moi,.hc .af-m.moi *,.hc .af-c button,.hc .af-c [aria-pressed=true]{background:#000!important;color:#fff!important}.hc .af-m{border-style:dashed!important}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30636,7 +30657,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.25", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.26", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -37769,6 +37790,8 @@ catch (e) { }
         const v = ui.view, u = uniOf(v, ui.sub);
         if (v === "home")
             return "home";
+        if (ui.cyRet && v === "prep" && ui.sub === "cycle")
+            return "concois";
         if (v === "carnetcfg" || (v === "prep" && ui.sub === "eleves" && ui.nte && ui.nte.page === "ret"))
             return "evalue";
         return { eleves: "classe", prepare: "concois", anime: "anime", evalue: "evalue", bilan: "evalue" }[u] || "";
@@ -37799,7 +37822,7 @@ catch (e) { }
             return "";
         const v = ui.view, u = uniOf(v, ui.sub);
         if (navKey() === "evalue")
-            return seg2("J'évalue", [["go", "bilans", "synthese", "Résultats", v === "bilans"], ["go", "piliers", "position", "Évaluation", u === "evalue"], ["go", "carnetcfg", "carnet", "Carnet de l'élève", v === "carnetcfg"]].concat([["nte", "", "", "Envoyer à N'Teacher", v === "prep", "ret"]]));
+            return seg2("J'évalue", [["go", "bilans", "synthese", "Résultats", v === "bilans"], ["go", "piliers", "position", "Évaluation", u === "evalue"], ["go", "carnetcfg", "carnet", "Carnet de l'élève", v === "carnetcfg"]].concat([["nte", "", "", "Envoyer à N'Teacher", v === "prep" && ui.sub === "eleves", "ret"]]));
         if (navKey() === "anime")
             return seg2("J'anime", [["go", "course", "", "Leçon du jour", v === "course"], ["go", "exos", "jeux", "Jeux", v === "exos"], ["go", "vma", "cooper", "Tests de VMA", v === "vma"]]);
         if (navKey() === "classe")
@@ -41388,7 +41411,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     }
     const ceTitre = () => { if (isEleve() && S.seance && S.seance.plan) return S.seance.plan.t || ""; const q = isEleve() ? qrLesson() : jcP() || qrLesson(); return q ? q.title || "" : ""; };
     const ceCours = () => { const I = ceIds(), C = S.settings.courses.filter(c => !c.game); return I ? C.filter(c => I.indexOf("course:" + c.id) >= 0) : C; };
-    const cePils = () => { if (isEleve()) return epsPil(); const p = jcP(), L = p ? p.pil.map(x => CY().piliers.find(q => q.id === x)).filter(Boolean) : []; return L.length ? L : pilOn(); };
+    const cePils = () => { if (isEleve()) return epsPil(); const p = jcP(); return p ? p.pil.map(x => CY().piliers.find(q => q.id === x)).filter(Boolean) : pilOn(); };
     const ceV = (c, v) => v == null ? "–" : c.type === "dist" ? mmss(Math.round(v)) : fp(v);
     /* Toutes les séries de la leçon pour un élève : attendu, projet, réalisé, état. Pour l'aperçu, un réalisé d'exemple. */
     function ceSeries(s, pv) {
@@ -42006,10 +42029,10 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     const evRes = p => { const n = p ? p.pil.length : 0, L = p ? p.pil.map(x => CY().piliers.find(q => q.id === x)).filter(Boolean).map(q => esc(q.name)).join(", ") : ""; ceInit(); return `${n ? L : "<u>À choisir</u>"}${n ? ` : ${EV_QUI[EVC().mode]}` : ""}`; };
     function evReg(p) {
         ceInit();
-        const c = EVX(), on = ui.pgAllPil ? CY().piliers : pilOn(), L = on.concat(CY().piliers.filter(x => p.pil.indexOf(x.id) >= 0 && on.indexOf(x) < 0)), M = evAnyM(), nP = c.s ? Object.keys(c.s).length : 0, bi = evBiTxt();
+        const c = EVX(), on = (pilTous(), pilOn()), L = on.concat(CY().piliers.filter(x => p.pil.indexOf(x.id) >= 0 && on.indexOf(x) < 0)), M = evAnyM(), nP = c.s ? Object.keys(c.s).length : 0, bi = evBiTxt();
         const seg = (k, id, cur, O, l) => `<div class="ob-s" role="group" aria-label="${l}">${O.map(x => `<button id="${id}-${x[0]}" data-action="jx" data-k="${k}" data-v="${x[0]}" aria-pressed="${cur === x[0]}">${x[1]}</button>`).join("")}</div>`;
         return `<h3>Piliers travaillés</h3><div class="jc-ch2 ev-g2">${L.map(x => `<button class="jc-o" data-action="jx" data-k="jcPi" data-v="${esc(x.id)}" aria-pressed="${p.pil.indexOf(x.id) >= 0}">${esc(x.name)}</button>`).join("")}</div>${p.pil.length > 2 ? `<p class="ev-av"><b>${p.pil.length} piliers, c'est beaucoup pour une leçon.</b> Avec deux au maximum, l'élève sait quoi regarder et remplit sa grille plus vite.</p>` : ""}
-      <p class="jc-lk"><button class="linkbtn" data-action="pgAllPil">${ui.pgAllPil ? "Seulement les piliers retenus" : "Afficher tous les piliers"}</button><button class="linkbtn" data-action="go" data-view="prep" data-sub="cycle">Décrire ou ajouter un pilier</button></p>
+      <p class="jc-lk"><button class="linkbtn" id="evcy" data-action="jx" data-k="cyOuv">Choisir les piliers du menu</button></p>${!p.pil.length && !(c.pil === "choix" && c.pilSel.length) ? `<p class="ev-av">Choisissez un pilier pour que l'élève puisse s'évaluer.</p>` : ""}
       <h3>Qui évalue ?</h3><div class="ev-g2 ev-q">${[["auto", "L'élève", "Il s'évalue lui-même"], ["co", "Un observateur", "Un camarade l'évalue"], ["both", "Les deux", "Puis ils comparent"], ["none", "Personne", "Vous seul évaluez"]].map(x => `<button class="jc-o r" id="evq-${x[0]}" data-action="jx" data-k="evQui" data-v="${x[0]}" aria-pressed="${c.mode === x[0]}"><b>${x[1]}</b><small>${x[2]}</small></button>`).join("")}</div>${nP ? `<p class="ob-q">${nP} élève${pl(nP)} avec un réglage personnel, fait dans sa fiche.</p>` : ""}
       ${M.a || M.c ? `<h3>À quel moment ?</h3>${seg("evWhen", "evw", c.when === "course" ? "course" : "seance", [["seance", "À la fin de la leçon"], ["course", "Après chaque course"]], "Moment")}${c.when === "course" ? `<p class="ob-q">Vous recevez l'avis donné après la dernière course évaluée.</p>` : ""}
       ${M.c ? `<h3>Qui observe qui ?</h3>${seg("evWho", "evo", c.coWho, [["plan", "Binômes prévus"], ["libre", "Au choix des élèves"]], "Qui observe qui")}${c.coWho === "plan" ? `<p class="ev-bi"><span>${bi ? bi.charAt(0).toUpperCase() + bi.slice(1) + "." : "Aucun binôme formé."}</span><button class="btn ghost" id="evbi" data-action="jx" data-k="biOuv">${bi ? "Voir et modifier" : "Former les binômes"}</button></p>` : ""}` : ""}
@@ -42035,6 +42058,376 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         renderDock_E();
         if (isEleve() && ui.view === "evalgrid" && epsHas() && !(race().chrono.status === "running" && ui.evP === "o")) { $("#dock").hidden = true; document.body.classList.remove("has-dock"); }
     };
+
+    /* =================================================================
+       ÉQUIPES ET OBSERVATEURS : une affiche en couleur pour l'écran (enseignant et élèves),
+       une fiche A4 à fond blanc pour l'imprimante, un rappel d'une ligne dans « Avant ».
+       Aucun mot sur l'aptitude : l'élève qui ne court pas apparaît avec son rôle, « en mission ».
+       ================================================================= */
+    const AF_D = {
+        inv: "M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4",
+        suiv: "M3 12h17M14 6l6 6-6 6",
+        boucle: "M5 5v5h5M5.5 10a8 8 0 1 1-1 5",
+        pb: "M6 4h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM9 2h6v4H9zM8 12l2 2 4-4M8 18h8"
+    };
+    const afSvg = (k, t) => `<svg class="af-i" viewBox="0 0 24 24" ${t ? `role="img" aria-label="${t}"` : 'aria-hidden="true"'}><path d="${AF_D[k]}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    const AF_M = { tout: "Équipes et binômes", eq: "Équipes seules", bi: "Binômes seuls" };
+    const AF_C = { tout: "Tout", eq: "Équipes", bi: "Binômes" };
+    const AF_L = [["inv", "chacun observe l'autre"], ["suiv", "j'observe le suivant"], ["boucle", "le dernier observe le premier"], ["pb", "en mission pour la classe"]];
+    /* Mélange avec du blanc : fond clair d'une équipe */
+    const afClair = (c, p) => { const v = parseInt(c.slice(1), 16), m = x => Math.round(255 - (255 - x) * p); return `rgb(${m(v >> 16)},${m(v >> 8 & 255)},${m(v & 255)})`; };
+    /* Prénom et initiale, allongée si deux élèves se confondent */
+    function afNoms() {
+        const L = cls().students, m = {}, n = (s, k) => `${s.prenom || "?"}${s.nom ? " " + s.nom.slice(0, k) + (s.nom.length > k ? "." : "") : ""}`;
+        L.forEach(s => { let k = 1; while (k < 4 && L.some(x => x !== s && n(x, k) === n(s, k))) k++; m[s.id] = n(s, k); });
+        return m;
+    }
+    /* Binômes : ceux de l'enseignant ; sur la tablette, reconstruits depuis le QR */
+    function afUnits() {
+        if (isProf()) return evUnits().reduce((a, g) => a.concat(g.u), []);
+        const M = S.settings.obsMap || {}, vus = {}, ok = id => cls().students.some(s => s.id === id && s.stat !== "abs");
+        return cls().students.map(s => s.id).filter(id => M[id]).map(id => { const u = []; while (id && !vus[id] && ok(id)) { vus[id] = 1; u.push(id); id = M[id]; } return u; }).filter(u => u.length > 1);
+    }
+    const afMis = s => s.runs === false && s.stat !== "abs";
+    const afRole = s => s.irole != null && INAP_ROLES[s.irole] || "Observateur";
+    /* Ce qui est affiché : une carte par équipe, puis les binômes formés entre deux équipes */
+    function afData(mode) {
+        const st = {}, U = mode === "eq" ? [] : afUnits(), T = classTeams(), L = sortStudents(cls().students.filter(s => s.stat !== "abs"), "prenom"), C = [];
+        L.forEach(s => { st[s.id] = s; });
+        const eq = id => st[id] ? teamKey(st[id].equipe) : "", mono = u => u.every(id => eq(id) === eq(u[0])), eqs = T.length > 1 && mode !== "bi";
+        if (eqs) {
+            T.map(t => ({ k: t.key, n: t.label })).concat(L.some(s => !eq(s.id)) ? [{ k: "", n: "Sans équipe" }] : []).forEach(t => {
+                const X = L.filter(s => eq(s.id) === t.k), u = U.filter(a => mono(a) && eq(a[0]) === t.k), d = {};
+                if (!X.length) return;
+                u.forEach(a => a.forEach(id => { d[id] = 1; }));
+                C.push({ n: t.n, c: t.k ? teamColor(t.n) : "#41546B", nb: X.length, u: u.concat(X.filter(s => !afMis(s) && !d[s.id]).map(s => [s.id])), m: X.filter(afMis) });
+            });
+        }
+        const R = eqs ? U.filter(a => !mono(a)) : U.concat(mode === "bi" ? [] : L.filter(s => !afMis(s) && !U.some(a => a.indexOf(s.id) >= 0)).map(s => [s.id])), mi = eqs ? [] : L.filter(afMis);
+        if (R.length || mi.length) C.push({ n: eqs ? "Binômes entre équipes" : U.length ? "Qui observe qui ?" : cls().name, c: "#07346D", nb: 0, u: R, m: mi, x: true });
+        return { C, st, nm: afNoms(), T: T.length > 1, U, sig: ["inv", "suiv", "boucle", "pb"].filter(k => k === "pb" ? L.some(afMis) : U.some(a => k === "inv" ? a.length === 2 : a.length > 2)) };
+    }
+    const afCoul = (D, s) => D.T && s.equipe ? teamColor(s.equipe) : "#0A62C4";
+    const afTitre = mode => mode === "eq" ? "Équipes du jour" : mode === "bi" ? "Qui observe qui ?" : "Équipes et observateurs";
+    const afDate = () => new Date((isEleve() ? seanceDay() : dayKey()) + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+    const afModes = () => { const T = classTeams().length > 1, U = isEleve() && S.settings.rap !== 2 ? 0 : afUnits().length; return T && U ? ["tout", "eq", "bi"] : T ? ["eq"] : U ? ["bi"] : []; };
+
+    /* ---------- Écran ---------- */
+    function afEcran(mode, me, M) {
+        const D = afData(mode), bib = id => { const s = D.st[id]; return `<div class="af-b ${id === me ? "moi" : ""}" style="border-bottom-color:${afCoul(D, s)}"><b>${esc(D.nm[id])}</b></div>`; };
+        const un = u => `<div class="af-u n${Math.min(3, u.length)} ${u.length > 3 ? "l" : ""} ${me && u.length > 1 && u.indexOf(me) >= 0 ? "moi" : ""}">${u.map((id, i) => (i ? afSvg(u.length === 2 ? "inv" : "suiv", u.length === 2 ? "et" : "observe") : "") + bib(id)).join("")}${u.length > 2 ? afSvg("boucle", "observe le premier") : ""}</div>`;
+        return `<div class="af-h"><div class="af-ti"><h1>À vos marques !</h1><p><b>${afTitre(mode)}</b><br>${esc(cls().name)}, ${afDate()}</p></div>${illu("s-ensemble", "", "af-im").replace(' loading="lazy"', "")}</div>
+      <div class="af-g">${D.C.map(c => `<section class="${c.x ? "x" : ""}"><h2 style="background:${c.c};color:${c.x ? "#fff" : inkOn(c.c)}">${esc(c.n)}${c.nb ? `<small>${c.nb} élève${pl(c.nb)}</small>` : ""}</h2><div class="af-us" style="--f:${afClair(c.c, .13)}">${c.u.map(un).join("")}${c.m.map(s => `<p class="af-m ${s.id === me ? "moi" : ""}">${afSvg("pb")}<span><b>${esc(D.nm[s.id])}</b> ${esc(afRole(s))}</span></p>`).join("")}</div></section>`).join("") || `<p class="af-v">Aucune équipe ni aucun binôme pour l'instant.</p>`}</div>
+      <div class="af-f"><div class="af-l">${AF_L.filter(x => D.sig.indexOf(x[0]) >= 0).map(x => `<span class="af-l${x[0]}">${afSvg(x[0])}${x[1]}</span>`).join("")}</div><div class="af-c">${M.length > 1 ? M.map(k => `<button data-af="m" data-v="${k}" aria-label="${AF_M[k]}" aria-pressed="${k === mode}">${AF_C[k]}</button>`).join("") : ""}<button data-af="x" class="x">Fermer</button></div></div>`;
+    }
+    let afO = null;
+    function afMontrer(mode, me) {
+        const M = afModes();
+        if (!M.length) return toast(isProf() ? "Formez d'abord des équipes ou des binômes." : "Aucune équipe reçue.");
+        if (M.indexOf(mode) < 0) mode = M[0];
+        const d = document.getElementById("af") || document.createElement("div");
+        d.id = "af";
+        d.className = "af";
+        d.setAttribute("role", "dialog");
+        d.setAttribute("aria-modal", "true");
+        d.setAttribute("aria-label", "Équipes et observateurs");
+        d.innerHTML = afEcran(mode, me, M);
+        document.body.appendChild(d);
+        document.body.classList.add("af-on");
+        const neuf = !afO;
+        afO = { mode, me };
+        /* trop petit pour être lu de loin : on ouvre directement sur les binômes, le reste est à une touche */
+        if (afFit() < 13 && neuf && mode === "tout" && M.length > 1) return afMontrer("bi", me);
+        d.querySelector(".x").focus({ preventScroll: true });
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (afO) afFit(); });
+    }
+    function afFermer() { const d = document.getElementById("af"); if (d) d.remove(); document.body.classList.remove("af-on"); afO = null; const b = document.getElementById("afv") || document.getElementById("afm"); if (b) b.focus({ preventScroll: true }); }
+    /* La plus grande taille qui fait tenir toute la classe, en essayant plusieurs nombres de colonnes */
+    function afFit() {
+        const g = document.querySelector("#af .af-g");
+        if (!g) return;
+        const w = g.clientWidth, n = g.children.length, tel = w < 620, col = k => { g.style.gridTemplateColumns = `repeat(${k},minmax(0,1fr))`; };
+        const tient = f => { g.style.fontSize = f + "px"; if (g.scrollHeight > g.clientHeight + 1) return false; const B = g.querySelectorAll(".af-b,.af-us"); for (let i = 0; i < B.length; i++) if (B[i].scrollWidth > B[i].clientWidth + 1) return false; return true; };
+        if (tel) { col(1); g.style.fontSize = "16px"; return 16; }
+        let best = [0, 1];
+        for (let k = 1; k <= Math.min(n, 4); k++) { col(k); for (let f = 26; f > best[0]; f--) if (tient(f)) { best = [f, k]; break; } }
+        col(best[0] ? best[1] : Math.min(n, 3));
+        g.style.fontSize = (best[0] || 11) + "px";
+        return best[0] || 11;
+    }
+    window.addEventListener("resize", () => { if (afO) afFit(); });
+    window.addEventListener("click", e => {
+        const t = e.target.closest && e.target.closest("[data-af]");
+        if (!t) return;
+        if (t.dataset.af === "x") afFermer();
+        else if (t.dataset.af === "m" && afO) afMontrer(t.dataset.v, afO.me);
+    });
+    window.addEventListener("keydown", e => {
+        if (!afO) return;
+        if (e.key === "Escape") { e.stopPropagation(); afFermer(); }
+        else if (e.key === "Tab") { const B = document.querySelectorAll("#af button"), i = [].indexOf.call(B, document.activeElement); e.preventDefault(); B[(i + (e.shiftKey ? -1 : 1) + B.length) % B.length].focus(); }
+    }, true);
+
+    /* ---------- Fiche A4 : fond blanc, traits marine, la couleur seulement en bande d'équipe ---------- */
+    const AF_W = 794, AF_H = 1123, AF_P = '"Atkinson Next",system-ui,sans-serif';
+    /* Place les élèves dans une grille de `c` cases ; un binôme n'est jamais coupé, une longue chaîne passe à la ligne */
+    function afRangs(U, c) {
+        const R = [];
+        U.forEach(u => {
+            if (u.length > c) { for (let i = 0; i < u.length; i += c) R.push({ n: c, L: [{ x: 0, u: u.slice(i, i + c), t: u, i }] }); return; }
+            let r = R.find(z => z.n + u.length <= c);
+            if (!r) R.push(r = { n: 0, L: [] });
+            r.L.push({ x: r.n, u, t: u, i: 0 });
+            r.n += u.length;
+        });
+        return R;
+    }
+    /* Mise en page : la plus grande taille de nom qui tient sur une page */
+    function afPlan(g, D) {
+        const IW = 690, G = 28, top = 246, bas = 1052;
+        let best = null;
+        [4, 5, 6].forEach(c => {
+            const w = (IW - c * G) / c, noms = [].concat.apply([], D.C.map(x => [].concat.apply([], x.u))).map(id => D.nm[id]);
+            g.font = `800 100px ${AF_P}`;
+            const mx = noms.reduce((a, t) => Math.max(a, g.measureText(t).width), 1) / 100, C = D.C.map(x => ({ x, R: afRangs(x.u, c) }));
+            for (let h = 48; h >= 16; h -= 1) {
+                const f = Math.min(h * .44, (w - 14) / mx), e = Math.max(4, h * .19), tete = Math.max(24, Math.min(46, h * .98)), fm = Math.max(10, Math.min(17.5, tete * .4)), lm = tete + 4;
+                let y = top;
+                C.forEach(z => {
+                    g.font = `800 ${tete * .56}px ${AF_P}`;
+                    const x0 = g.measureText(z.x.n).width + 110;
+                    /* missions : à droite du titre, puis sur les lignes suivantes */
+                    z.M = [];
+                    let l = 0, xd = IW - 8;
+                    z.x.m.forEach(s => { g.font = `800 ${fm}px ${AF_P}`; const a = g.measureText(D.nm[s.id]).width; g.font = `400 ${fm * .88}px ${AF_P}`; const wm = a + g.measureText(afRole(s)).width + fm * 3.2; if (xd - wm < (l ? 0 : x0)) { l++; xd = IW - 8; } z.M.push({ s, x: xd - wm, l, w: wm, a }); xd -= wm + 8; });
+                    z.y = y;
+                    z.t = tete;
+                    z.b = y + 7 + tete + l * lm + 5;
+                    z.h = z.b - y + z.R.length * (h + e) - (z.R.length ? e : 0) + 10;
+                    y += z.h + Math.max(7, h * .27);
+                });
+                if (y - Math.max(7, h * .27) <= bas) { if (!best || f > best.f + .2) best = { f, h, e, w, c, G, fm, tete, lm, C: C.map(z => Object.assign({}, z)), fin: y }; break; }
+            }
+        });
+        return best;
+    }
+    function afDessin(g, D, mode, I) {
+        const N = "#07346D", ico = (k, x, y, t, ep) => { g.save(); g.translate(x, y); g.scale(t / 24, t / 24); g.lineWidth = ep || 2.4; g.lineCap = g.lineJoin = "round"; g.strokeStyle = N; g.stroke(new Path2D(AF_D[k])); g.restore(); };
+        const txt = (t, x, y, f, p, max) => { g.font = `${p || 400} ${f}px ${AF_P}`; g.fillText(t, x, y, max); return g.measureText(t).width; };
+        g.fillStyle = "#fff";
+        g.fillRect(0, 0, AF_W, AF_H);
+        g.textBaseline = "alphabetic";
+        g.textAlign = "left";
+        g.fillStyle = N;
+        txt("À vos marques !", 38, 78, 54, 800);
+        txt(afTitre(mode), 40, 116, 19, 800);
+        txt(cls().name + ", " + afDate(), 40, 142, 19, 400, 430);
+        if (I) { g.save(); kxRond(g, 486, 34, 270, 128, 12); g.clip(); const k = Math.max(270 / I.width, 128 / I.height), w = I.width * k, h = I.height * k; g.drawImage(I, 486 + (270 - w) / 2, 34 + (128 - h) * .22, w, h); g.restore(); g.strokeStyle = N; g.lineWidth = 2; kxRond(g, 486, 34, 270, 128, 12); g.stroke(); }
+        [[212, 5], [221, 1.5], [230, 1.5]].forEach(a => { g.beginPath(); g.moveTo(-20, a[0]); g.quadraticCurveTo(420, a[0] - 64, 820, a[0] - 6); g.lineWidth = a[1]; g.strokeStyle = N; g.stroke(); });
+        const P = afPlan(g, D);
+        if (!P) return false;
+        P.C.forEach(z => {
+            const X = 38, W = 718, r = Math.min(12, z.h / 5), x0 = X + 24;
+            g.save();
+            kxRond(g, X, z.y, W, z.h, r);
+            g.fillStyle = "#fff";
+            g.fill();
+            if (!z.x.x) { g.clip(); g.fillStyle = z.x.c; g.fillRect(X, z.y, 14, z.h); }
+            g.restore();
+            g.strokeStyle = N;
+            g.lineWidth = 2;
+            kxRond(g, X, z.y, W, z.h, r);
+            g.stroke();
+            if (!z.x.x) { g.beginPath(); g.moveTo(X + 14, z.y); g.lineTo(X + 14, z.y + z.h); g.lineWidth = 1.4; g.stroke(); }
+            g.fillStyle = N;
+            const yt = z.y + 7 + P.tete * .7, lt = txt(z.x.n, x0, yt, P.tete * .56, 800, 420);
+            if (z.x.nb) txt(`${z.x.nb} élève${pl(z.x.nb)}`, x0 + Math.min(lt, 420) + 12, yt, Math.max(10, P.tete * .33), 600);
+            z.M.forEach(m => {
+                const yy = z.y + 7 + m.l * P.lm, xm = x0 + m.x;
+                if (g.setLineDash) g.setLineDash([6, 4]);
+                g.lineWidth = 2;
+                kxRond(g, xm, yy, m.w, P.tete - 2, 6);
+                g.stroke();
+                if (g.setLineDash) g.setLineDash([]);
+                ico("pb", xm + P.fm * .5, yy + (P.tete - 2) / 2 - P.fm * .65, P.fm * 1.3);
+                txt(D.nm[m.s.id], xm + P.fm * 2.1, yy + P.tete / 2 + P.fm * .3, P.fm, 800);
+                txt(afRole(m.s), xm + P.fm * 2.6 + m.a, yy + P.tete / 2 + P.fm * .3, P.fm * .88, 400);
+            });
+            z.R.forEach((R, j) => R.L.forEach(b => b.u.forEach((id, i) => {
+                const x = x0 + (b.x + i) * (P.w + P.G), y = z.b + j * (P.h + P.e), s = D.st[id], t = Math.min(20, P.h * .62), n = b.i + i;
+                g.strokeStyle = N;
+                g.lineWidth = 1.7;
+                kxRond(g, x, y, P.w, P.h, 6);
+                g.stroke();
+                /* binôme entre équipes : la bande de chaque élève garde sa couleur */
+                if (z.x.x && D.T && s.equipe) { g.save(); kxRond(g, x, y, P.w, P.h, 6); g.clip(); g.fillStyle = teamColor(s.equipe); g.fillRect(x, y, 7, P.h); g.restore(); kxRond(g, x, y, P.w, P.h, 6); g.stroke(); }
+                else [x + 7, x + P.w - 7].forEach(a => { g.beginPath(); g.arc(a, y + 7, 2.3, 0, 7); g.lineWidth = 1; g.stroke(); });
+                g.textAlign = "center";
+                txt(D.nm[id], x + P.w / 2 + (z.x.x && D.T ? 3 : 0), y + P.h / 2 + P.f * .34, P.f, 800, P.w - 10);
+                g.textAlign = "left";
+                if (b.t.length > 1 && (b.t.length > 2 || n === 0)) ico(b.t.length === 2 ? "inv" : n === b.t.length - 1 ? "boucle" : "suiv", x + P.w + (P.G - t) / 2, y + (P.h - t) / 2, t, 2.8);
+            })));
+        });
+        const L = AF_L.filter(x => D.sig.indexOf(x[0]) >= 0);
+        if (L.length) {
+            g.strokeStyle = N;
+            g.lineWidth = 2;
+            g.beginPath();
+            g.moveTo(38, 1064);
+            g.lineTo(756, 1064);
+            g.stroke();
+            g.font = `400 14px ${AF_P}`;
+            const tot = L.reduce((a, x) => a + 23 + g.measureText(x[1]).width, 0), esp = Math.min(40, (718 - tot) / Math.max(1, L.length - 1));
+            let x = 38;
+            L.forEach(l => { ico(l[0], x, 1075, 18, 2.6); x += 23 + txt(l[1], x + 23, 1089, 14) + esp; });
+        }
+        return P;
+    }
+    function afPdf(mode) {
+        toast("Préparation de la fiche…");
+        const pol = document.fonts && document.fonts.load ? Promise.all([400, 600, 800].map(w => document.fonts.load(`${w} 40px "Atkinson Next"`))).catch(() => 0) : Promise.resolve();
+        return pol.then(() => kxImg("img/s-ensemble.jpg")).then(i => i || kxImg("img/s-ensemble.webp")).then(I => {
+            const W = 1860, H = 2631, cv = document.createElement("canvas"), g = cv.getContext("2d");
+            cv.width = W;
+            cv.height = H;
+            g.setTransform(W / AF_W, 0, 0, H / AF_H, 0, 0);
+            const doc = new PDFDoc(), page = n => {
+                const b = atob(cv.toDataURL("image/jpeg", .92).split(",")[1]), u = new Uint8Array(b.length);
+                for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i);
+                doc.addJpeg("AF" + n, u, W, H);
+                doc.addPage();
+                doc.image("AF" + n, 0, 0, 210, 297);
+            };
+            /* Noms trop petits sur une page (grande classe et binômes entre équipes) : équipes, puis binômes */
+            const P = afDessin(g, afData(mode), mode, I);
+            if (mode === "tout" && (!P || P.f < 12 && afData(mode).C.some(c => c.x)) && afModes().length > 1) ["eq", "bi"].forEach((m, i) => { afDessin(g, afData(m), m, I); page(i); });
+            else if (!P) return toast("La classe est trop nombreuse pour une seule page.");
+            else page(0);
+            const nom = (mode === "eq" ? "equipes" : mode === "bi" ? "binomes" : "equipes-et-binomes") + "-" + (cls().name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "") || "classe") + "-" + dayKey() + ".pdf";
+            download(nom, doc.blob(afTitre(mode) + ", " + cls().name));
+        });
+    }
+
+    /* ---------- Rappel sur la tablette élève ---------- */
+    /* 0 : rien ; 1 : équipe seule (les élèves choisissent qui observer) ; 2 : équipe et binôme */
+    const afLibre = () => evAnyM().c && EVX().coWho !== "plan";
+    const afNiv = () => { const U = evUnits().length, T = classTeams().length > 1, v = cls().rap; if (v === false || (v == null && !U)) return 0; return U && !afLibre() ? 2 : T ? 1 : 0; };
+    const seancePacketF = seancePacket;
+    seancePacket = function (t) {
+        const p = seancePacketF(t), n = afNiv(), c = cls().teamCol;
+        if (n) p.set.rap = c && Object.keys(c).length ? { n, c } : { n };
+        /* Les piliers de la leçon partent toujours, même retirés du menu ; les autres sans leurs degrés, pour un QR plus léger */
+        const L = p.set.sp;
+        if (Array.isArray(L)) {
+            const c2 = EVX(), S2 = c2.pil === "choix" ? c2.pilSel : [], P_ = p.set.pil;
+            CY().piliers.forEach(q => { if (L.indexOf(q.id) >= 0 && !P_.some(x => x[0] === q.id)) P_.push([q.id, q.name, q.ico || "", q.desc || [], q.cont || []]); });
+            p.set.pil = P_.map(x => L.indexOf(x[0]) >= 0 || S2.indexOf(x[0]) >= 0 ? x : [x[0], x[1], x[2], [], []]);
+        }
+        return p;
+    };
+    const applySeanceF = applySeance;
+    applySeance = function (p) {
+        const r = applySeanceF.apply(this, arguments), x = p && p.set && p.set.rap;
+        S.settings.rap = x && +x.n || 0;
+        if (x && x.c && typeof x.c === "object") { const k = cls(), T = {}; Object.keys(x.c).slice(0, 20).forEach(q => { if (/^#[0-9a-f]{6}$/i.test(x.c[q])) T[q] = x.c[q]; }); k.teamCol = T; }
+        persist();
+        return r;
+    };
+    function afRappel(s, pv) {
+        const n = isEleve() ? S.settings.rap || 0 : afNiv(), L = cls().students, t = n === 2 ? (isEleve() ? (S.settings.obsMap || {}) : obsMap())[s.id] : null, a = t && L.find(x => x.id === t);
+        if (!n || (!a && !s.equipe)) return "";
+        const M = isEleve() ? S.settings.obsMap || {} : obsMap(), b = a && L.find(x => M[x.id] === s.id), eq = s.equipe && classTeams().length > 1;
+        return `<div class="af-r"><i style="background:${eq ? teamColor(s.equipe) : "#0A62C4"}"></i><p>${eq ? `Équipe <b>${esc(s.equipe)}</b>. ` : ""}${a ? `J'observe <b>${ceNom(a)}</b>${b && b !== a ? `, <b>${ceNom(b)}</b> m'observe.` : b ? ", qui m'observe aussi." : "."}` : ""}</p><button id="afv" data-ce="afV">Voir la classe</button></div>`;
+    }
+    const ceAvantF = ceAvant;
+    ceAvant = function (X) { const h = ceAvantF(X), r = afRappel(X.s, X.pv), i = h.indexOf('<section class="ce-s'); return r && i > 0 ? h.slice(0, i) + r + h.slice(i) : h; };
+    window.addEventListener("click", e => {
+        const t = e.target.closest && e.target.closest('[data-ce="afV"]');
+        if (!t || t.disabled || !isEleve()) return;
+        const s = ceMoi();
+        afMontrer((S.settings.rap || 0) === 2 ? "tout" : "eq", s && s.id);
+    });
+
+    /* ---------- Ma classe › Binômes : montrer, imprimer, rappeler ---------- */
+    const renderBinF = renderBin;
+    renderBin = function () {
+        renderBinF();
+        const M = afModes(), h = $("#main .bi .nte-t"), n = afNiv(), a = $("#main .bi .bi-a");
+        if (!M.length || !h) return;
+        h.insertAdjacentHTML("beforeend", `<button class="btn ghost" id="afm" data-action="jx" data-k="afM">Montrer</button><button class="btn ghost" id="afp" data-action="jx" data-k="afP">Imprimer</button>`);
+        a.insertAdjacentHTML("afterend", `<div class="ce-ck un af-ck"><button id="afrap" data-action="jx" data-k="afR" role="checkbox" aria-checked="${!!n}"><i>✓</i>Rappeler sur les tablettes, dans « Avant »${n === 1 ? " (équipes seulement)" : ""}</button></div>`);
+    };
+    Object.assign(J1, {
+        afM: () => afMontrer("tout"),
+        afR: () => { cls().rap = !afNiv(); persist(); reN(); },
+        afP: () => {
+            const M = afModes(), ok = cls().appelOk === dayKey();
+            modal(`<div class="jx-cas"><h2>Imprimer la fiche A4</h2><p>Fond blanc, peu d'encre, lisible aussi en noir et blanc.</p>${ok ? "" : `<p class="ev-av"><b>L'appel du jour n'est pas enregistré.</b> Faites-le d'abord pour que la fiche tienne compte des absents.</p>`}<div class="af-ch">${M.map((k, i) => `<button class="btn ${i ? "ghost" : "primary"}" data-action="jx" data-k="afF" data-v="${k}">${AF_M[k]}</button>`).join("")}</div></div>`, "jx-modal");
+        },
+        afF: el => { closeModal(); afPdf(el.dataset.v); }
+    });
+
+    /* =================================================================
+       PILIERS : tous au menu par défaut ; une page courte pour en retirer ou en décrire un.
+       ================================================================= */
+    const defaultCycleF = defaultCycle;
+    defaultCycle = function () { const d = defaultCycleF.apply(this, arguments); d.piliers.forEach(p => { p.on = true; }); d.tous = 1; return d; };
+    function pilTous() { const c = CY(); if (isEleve() || !c || c.tous) return; c.piliers.forEach(p => { p.on = true; }); c.tous = 1; persist(); }
+    /* Leçon reçue sans pilier choisi : aucune grille, plutôt que tous les piliers */
+    const pilVide = () => isEleve() && S.seance && Array.isArray(S.seance.pil) && !S.seance.pil.length;
+    const epsPilF = epsPil, obsPiliersF = obsPiliers, evAnyOnF = evAnyOn;
+    epsPil = function () { return pilVide() ? [] : epsPilF(); };
+    obsPiliers = function () { return pilVide() ? [] : obsPiliersF(); };
+    evAnyOn = function () { return evAnyOnF() && (!isEleve() || evItems().length > 0); };
+    const renderCycleF = renderCycle;
+    renderCycle = function () {
+        pilTous();
+        renderCycleF();
+        const P_ = document.querySelectorAll("#main > .panel"), L = $("#main .pil-list");
+        if (P_.length < 2 || !L) return;
+        const cy = CY(), o = ui.cyM, n = pilOn().length, d = document.createElement("div");
+        d.className = "nte cy";
+        d.innerHTML = `<div class="nte-t">${ui.cyRet ? `<button class="btn ghost" id="cyR" data-action="jx" data-k="cyRet">Retour à la leçon</button>` : ""}<h1>Piliers du menu</h1><span class="nte-sp"></span><button class="btn ghost" data-action="pilAdd" id="cyA">Ajouter un pilier</button></div>
+      <p class="ob-q">Les piliers cochés sont proposés dans « Je conçois » et suivis dans « J'évalue ». Un pilier retiré n'est jamais effacé : ses critères et les évaluations déjà faites sont gardés. <b>${n} sur ${cy.piliers.length} au menu.</b></p>`;
+        P_[0].parentNode.insertBefore(d, P_[0]);
+        /* ouverte depuis la leçon : la page courte seule, sans les onglets de « J'évalue » */
+        if (ui.cyRet) { while (d.previousSibling) d.previousSibling.remove(); setTimeout(() => { const t = $("#tb-main"); if (t && ui.cyRet) t.textContent = "Je conçois"; }, 0); }
+        /* chaque carte d'origine reste entière, repliée sous sa ligne */
+        [].forEach.call(L.children, (c, i) => {
+            const p = cy.piliers[i], r = document.createElement("div"), ok = (p.desc || []).filter(Boolean).length, cr = (p.crit || []).length, b = c.querySelector('[data-k="on"]');
+            r.className = "cy-l" + (o === p.id ? " o" : "");
+            r.innerHTML = `<label></label><small>${ok === 4 ? "4 degrés décrits" : ok ? `${ok} degré${pl(ok)} décrit${pl(ok)} sur 4` : "Degrés à décrire"}${cr ? `, ${cr} critère${pl(cr)}` : ""}</small><button class="btn ghost" id="cym-${p.id}" data-action="jx" data-k="cyM" data-v="${esc(p.id)}" aria-expanded="${o === p.id}">${o === p.id ? "Fermer" : "Modifier"}</button>`;
+            const l = r.firstChild, v = b.closest("label");
+            b.id = "cyo-" + p.id;
+            l.appendChild(b);
+            l.appendChild(document.createTextNode(" " + p.name));
+            v.remove();
+            const w = document.createElement("div");
+            w.className = "cy-w";
+            c.parentNode.insertBefore(w, c);
+            w.appendChild(r);
+            w.appendChild(c);
+            c.hidden = o !== p.id;
+        });
+        const h = P_[1].querySelector(".row.between"), q = P_[1].querySelector(".hint"), rs = P_[1].querySelector('[data-action="pilReset"]'), D = document.createElement("details");
+        D.className = "cy-d";
+        D.open = !!ui.cyD;
+        D.innerHTML = `<summary data-cyd>Nom du cycle et des quatre degrés</summary>`;
+        if (rs) { rs.className = "linkbtn"; rs.textContent = "Rétablir les piliers d'origine"; const z = document.createElement("p"); z.className = "jc-lk"; z.appendChild(rs); D.appendChild(P_[0]); P_[1].parentNode.insertBefore(D, P_[1].nextSibling); D.parentNode.insertBefore(z, D.nextSibling); }
+        if (h) h.remove();
+        if (q) q.remove();
+    };
+    document.addEventListener("toggle", e => { if (e.target.classList && e.target.classList.contains("cy-d")) ui.cyD = e.target.open; }, true);
+    /* Un pilier ajouté s'ouvre aussitôt */
+    window.addEventListener("click", e => { if (e.target.closest && e.target.closest('[data-action="pilAdd"]') && isProf()) setTimeout(() => { const L = CY().piliers; if (!L.length || ui.view !== "prep" || ui.sub !== "cycle") return; ui.cyM = L[L.length - 1].id; render(); const x = $(`#main .cy-w:last-child .pil-name`); if (x) { x.scrollIntoView({ block: "center" }); x.focus({ preventScroll: true }); x.select(); } }, 0); });
+    const goF = go;
+    go = function (v, s) { if (v !== "prep" || s !== "cycle") { ui.cyRet = false; ui.cyM = null; } if (afO) afFermer(); if (isProf() && ui.unlocked) pilTous(); return goF(v, s); };
+    Object.assign(J1, {
+        cyOuv: () => { ui.cyRet = true; go("prep", "cycle"); window.scrollTo(0, 0); },
+        cyRet: () => { go("prep", "lecon"); ui.jc = "pil"; render(); },
+        cyM: el => { ui.cyM = ui.cyM === el.dataset.v ? null : el.dataset.v; const y = window.scrollY; render(); window.scrollTo(0, y); const b = document.getElementById("cym-" + el.dataset.v); if (b) b.focus({ preventScroll: true }); }
+    });
+    try { pilTous(); } catch (e) { }
 
     render();
 })();
