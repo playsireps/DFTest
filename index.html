@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.23 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.24 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2228,6 +2228,11 @@ body.nt.hc .jy-t.e0 button:first-child *,body.nt.hc .jy-t.e2 button:first-child 
 @media (min-aspect-ratio:4/3) and (max-height:500px){.nt[data-jeu] .jx-show .jx-s1 .btn{min-height:36px!important;height:36px;min-width:0!important;padding:0 12px!important;font-size:13px!important}.nt[data-jeu] .jx-show .jx-s1 span,.nt[data-jeu] .jx-show .jx-s1 b{white-space:nowrap}}
 @media (min-aspect-ratio:4/3) and (min-height:900px){.nt[data-jeu]:not(.hc) .jx-show .jx-s1{font-size:3.1vmin}.nt[data-jeu] .jx-show .jx-s1 .btn{min-height:5.6vmin!important;padding:0 2.4vmin!important;font-size:2.2vmin!important}}
 .lx-k{margin:0 0 10px 16px}.lx-k select{width:100%}.lx-k .nte-ck{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;min-height:44px;margin-top:4px}.lx-k input{margin-right:8px}
+.jx-qm .btn{display:block;width:100%;min-height:56px;margin:12px 0 0!important}
+@media (max-width:1000px){.jx-show .jx-ql{display:none}}
+@media (max-width:640px){.jx-play .jx-ql{display:none}.jx-tb .btn{margin-bottom:5px!important}}
+@media (max-width:1240px){.nt[data-jeu=kart] .jx-play .jx-top{grid-template-columns:auto minmax(0,1fr);grid-gap:4px 20px;gap:4px 20px}.nt[data-jeu=kart] .jx-play .jx-tb{grid-column:1/3;-webkit-justify-content:flex-start;justify-content:flex-start}.nt[data-jeu=kart] .jx-play .jx-tb .btn{margin:0 7px 4px 0!important}}
+.nt .btn.jx-q{gap:4px}.nt[data-jeu=kart] .jx-play .jx-bt .btn:first-child{margin-left:6px!important}
 @media (pointer:coarse),(max-width:899px){
 .nt.is-prof:not(.animer){--nav:56px}
 .nt.is-prof #topbar{padding-bottom:6px!important}
@@ -30617,7 +30622,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.23", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.24", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -39058,10 +39063,11 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         const et = x.ab ? "Abandon" : inf ? "Infecté" : S ? S[0] : x.z.inf ? "Infecté, à noter" : "À noter", plus = [x.ch ? "chasseur" : "", isForme(s.id) ? "petite forme" : ""].filter(Boolean).join(", ");
         return `<button class="jx-t ${x.ab ? "ab" : S ? S[1] : ""}" id="jt-${s.id}" data-action="jx" data-k="note" data-sid="${s.id}" style="border-left-color:${teint(s)}" aria-label="${esc(nomE(s))}, ${et}${tg ? ", cible " + tg.txt : ""}"><b>${esc(s.prenom)} ${esc((s.nom || "")[0] || "")}${s.nom ? "." : ""}</b><em title="Ressources">${x.z.res}</em><span>${et}</span><strong>${tg ? tg.txt : "–"}</strong>${plus ? `<small>${plus}</small>` : ""}</button>`;
     }
+    const QUIT = `Quitter<span class="jx-ql"> le jeu</span>`;
     function jxPlay(E) {
         const P1 = jxPhase(E), X = E.X, reste = E.actifs - E.notes(X.f), av = E.fui && E.parti && E.rang !== X.f;
-        $("#main").innerHTML = `<div class="nte jx jx-play"><div class="jx-top ${E.parti && !E.fui || E.st.end ? "pl" : ""}" data-xt="${jxKey()}"><b class="jx-time" data-xt-t role="timer">${mmss(E.st.left)}</b><div><h1>${P1[0]}</h1><p>${P1[1]}</p></div><div class="jx-tb">${jxDepart(E)}${jxB("suite", "Phase suivante", "btn jx-o", null, E.st.end ? "disabled" : "")}${jxB("zero", "Remettre à zéro", "btn jx-o", null, E.parti ? "" : "disabled")}</div></div>
-    <div class="jx-l2"><p title="${esc(jxSuiv(E))}"><b>${E.tot}</b> ressource${pl(E.tot)}</p><div class="jx-camp">${jxCamp(E)}</div><div class="jx-bt"><button class="btn ghost" data-action="go" data-view="exos" data-sub="jeux">Jeux</button>${jxB("piste", "Piste", "btn ghost", null, `aria-pressed="${!!X.piste}"`)}${jxB("show", "Montrer aux élèves")}${jxB("prep", "Régler")}</div></div>
+        $("#main").innerHTML = `<div class="nte jx jx-play"><div class="jx-top ${E.parti && !E.fui || E.st.end ? "pl" : ""}" data-xt="${jxKey()}"><b class="jx-time" data-xt-t role="timer">${mmss(E.st.left)}</b><div><h1>${P1[0]}</h1><p>${P1[1]}</p></div><div class="jx-tb">${jxDepart(E)}${jxB("suite", "Phase suivante", "btn jx-o", null, E.st.end ? "disabled" : "")}${jxB("zero", "Remettre à zéro", "btn jx-o", null, E.parti ? "" : "disabled")}${jxB("quit", QUIT, "btn jx-o jx-q")}</div></div>
+    <div class="jx-l2"><p title="${esc(jxSuiv(E))}"><b>${E.tot}</b> ressource${pl(E.tot)}</p><div class="jx-camp">${jxCamp(E)}</div><div class="jx-bt">${jxB("piste", "Piste", "btn ghost", null, `aria-pressed="${!!X.piste}"`)}${jxB("show", "Montrer aux élèves")}${jxB("prep", "Régler")}</div></div>
     <div class="jx-l3"><b>Fuite</b><div class="jx-fu" role="group" aria-label="Fuite à noter">${E.cols.map((c, f) => `<button id="jf-${f}" data-action="jx" data-k="fuite" data-v="${f}" class="${E.notes(f) >= E.actifs && E.actifs ? "ok" : ""}" aria-pressed="${f === X.f}" aria-label="Fuite ${f + 1}">${f + 1}</button>`).join("")}</div>${av ? jxB("fuite", `Noter la fuite ${E.rang + 1}`, "btn ghost jx-av", E.rang) : ""}<span class="nte-sp"></span>${jxB("annule", "Annuler", "btn ghost", null, X.undo.length ? "" : "disabled")}${jxB("cas", "Cas particulier", "btn ghost", null, `aria-pressed="${!!X.cas}"`)}${jxB("tous", E.notes(X.f) && reste ? (reste > 1 ? `Les ${reste} autres échappés` : "Le dernier échappé") : "Tous échappés", "btn ghost", null, reste ? "" : "disabled")}</div>
     <div class="jx-ts">${E.L.map(x => jxTuile(E, x)).join("") || `<p class="nte-q">Aucun partant. Faites l'appel dans Ma classe.</p>`}</div>
     <p class="nte-q jx-aide">${X.cas ? "<b>Touchez l'élève concerné :</b> petite forme, zombie chasseur, abandon ou correction d'une fuite." : "Touchez une tuile : échappé, griffé, rattrapé, puis vide. Appui long : cas particulier."}</p></div>`;
@@ -39102,11 +39108,11 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     function jxShow(E) {
         const n = E.T.phases[E.st.k + 1], P1 = E.st.end ? "Terminé" : !E.parti ? "Prêts ?" : E.fui ? "Fuyez" : /camp/.test(E.cur.n) ? "Au camp" : "Planque", du = s => s < 60 ? `${s} secondes` : s % 60 ? mmss(s) : `${s / 60} minute${pl(s / 60)}`;
         const ap = E.st.end ? "Bravo à tous !" : !E.parti ? (E.c.mode === "dist" ? "Tenez votre allure à chaque fuite" : `Première fuite : ${du(E.T.phases[0].s)}`) : n ? `Ensuite : ${jxNom(n.n).replace(/ (active|passive).*| \d+\/\d+.*/, "").toLowerCase()} de ${du(n.s)}` : "Dernière ligne droite";
-        $("#main").innerHTML = `<div class="jx-show ${E.parti && !E.fui || E.st.end ? "pl" : ""}" data-xt="${jxKey()}"><div class="jx-s1"><b>Zombie Frac'</b><b>${E.c.mode === "dist" ? "" : `Fuite ${Math.max(1, E.rang + 1)} sur ${E.cols.length}`}</b><span>${jxDepart(E)}${jxB("play", "Fermer", "btn jx-o")}</span></div>
+        $("#main").innerHTML = `<div class="jx-show ${E.parti && !E.fui || E.st.end ? "pl" : ""}" data-xt="${jxKey()}"><div class="jx-s1"><b>Zombie Frac'</b><b>${E.c.mode === "dist" ? "" : `Fuite ${Math.max(1, E.rang + 1)} sur ${E.cols.length}`}</b><span>${jxDepart(E)}${jxB("play", "Fermer", "btn jx-o")}${jxB("quit", QUIT, "btn jx-o jx-q")}</span></div>
     <div class="jx-s2"><p>${P1}</p><b data-xt-t role="timer">${mmss(E.st.left)}</b><p class="ap">${ap}</p></div>
     <div class="jx-s3"><p>Notre camp : ${E.tot} ressource${pl(E.tot)}. ${jxSuiv(E)}</p><div class="jx-camp">${jxCamp(E)}</div></div></div>`;
     }
-    /* Pendant le jeu : tout l'écran pour la classe, « Jeux » permet de sortir */
+    /* Pendant le jeu : tout l'écran pour la classe, « Quitter le jeu » permet de sortir */
     function jxCl() {
         const g = jyG(), on = isProf() && ui.unlocked && g, p = on ? jyP(g) : "", c = document.body.classList;
         /* couleur du jeu affiché, lue par la feuille de style */
@@ -39158,10 +39164,25 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     const jxCran = v => v == null ? 2 : v === 2 ? 1 : v === 1 ? 0 : null;
     const jxRe = () => { const y = window.scrollY, a = document.activeElement, id = a && a.id; renderFrac(); window.scrollTo(0, y); const b = id && document.getElementById(id); if (b) try { b.focus({ preventScroll: true }); } catch (e) { } };
     const jxAller = (p, g) => { g = g || jyG() || "frac"; if (g !== "frac") return jyAller(g, p); const X = JX(); X.page = p; X.cas = false; if (ui.view === "exos" && jxFrac()) { render(); window.scrollTo(0, 0); } else { ui._jxGo = true; try { go("exos", "frac"); } finally { ui._jxGo = false; } } };
+    function jxSortir() {
+        const d = document;
+        if (d.fullscreenElement && ui.jxFs && d.exitFullscreen) { ui.jxFs = false; d.exitFullscreen().catch(() => { }); }
+        go("exos", "jeux");
+        window.scrollTo(0, 0);
+    }
     const J1 = {
         play: el => { const d = document; jxAller("play", el.dataset.v); if (d.fullscreenElement && ui.jxFs && d.exitFullscreen) { ui.jxFs = false; d.exitFullscreen().catch(() => { }); } },
         prep: el => jxAller("prep", el.dataset.v),
         tab: () => jxAller("tab"),
+        /* Quitter : tout ce qui est noté est conservé ; si le chrono tourne, l'enseignant choisit */
+        quit: () => {
+            const g = jyG(), T = g && xt(g === "frac" ? jxKey() : jyKey(g));
+            if (!T || !T.run || xtState(T).end)
+                return jxSortir();
+            modal(`<h2>Quitter le jeu ?</h2><p>Le chrono tourne. Les résultats déjà notés sont conservés.</p><div class="jx-qm">${jxB("quitS", "Mettre en pause et quitter", "btn green")}${jxB("quitL", "Quitter sans arrêter le chrono")}<button class="btn ghost" data-action="modalClose">Continuer le jeu</button></div>`, "jx-modal");
+        },
+        quitS: () => { const g = jyG(); closeModal(); if (g) xtAction(g === "frac" ? jxKey() : jyKey(g), "stop"); jxSortir(); },
+        quitL: () => { closeModal(); jxSortir(); },
         show: () => { jxAller("show"); const e = document.documentElement; if (e.requestFullscreen && !document.fullscreenElement) { const p = e.requestFullscreen(); ui.jxFs = true; if (p && p.catch) p.catch(() => { ui.jxFs = false; }); } },
         piste: () => { JX().piste = !JX().piste; render(); },
         cas: () => { JX().cas = !JX().cas; jxRe(); },
@@ -39353,13 +39374,13 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     }
     const jyLiens = (a, L) => `<div class="jy-li" role="group">${L.map(x => `<button data-action="${a}" data-v="${x[0]}"><b>${x[1]}</b><span>${x[2]}</span></button>`).join("")}</div>`;
     const jyDep = (g, T, st) => `<button class="btn jx-go" data-action="xt" data-key="${jyKey(g)}" data-a="${T.run ? "stop" : "go"}" ${T.phases && T.phases.length ? "" : "disabled"}>${T.run ? "Pause" : T.acc && !st.end ? "Reprendre" : "Départ"}</button>`;
-    const jyBande = (g, T, st, cl, t, sub, plus) => `<div class="jx-top ${cl}" data-xt="${jyKey(g)}"><b class="jx-time" data-xt-t role="timer">${mmss(st.left)}</b><div><h1>${t}</h1><p>${sub}</p></div><div class="jx-tb">${jyDep(g, T, st)}${plus}${jxB("zero", "Remettre à zéro", "btn jx-o", jyKey(g), T.run || T.acc > 0 ? "" : "disabled")}</div></div>`;
-    const jyBoutons = () => `<div class="jx-bt"><button class="btn ghost" data-action="go" data-view="exos" data-sub="jeux">Jeux</button>${jxB("piste", "Piste", "btn ghost", null, `aria-pressed="${!!JX().piste}"`)}${jxB("show", "Montrer aux élèves")}${jxB("prep", "Régler")}</div>`;
+    const jyBande = (g, T, st, cl, t, sub, plus) => `<div class="jx-top ${cl}" data-xt="${jyKey(g)}"><b class="jx-time" data-xt-t role="timer">${mmss(st.left)}</b><div><h1>${t}</h1><p>${sub}</p></div><div class="jx-tb">${jyDep(g, T, st)}${plus}${jxB("zero", "Remettre à zéro", "btn jx-o", jyKey(g), T.run || T.acc > 0 ? "" : "disabled")}${jxB("quit", QUIT, "btn jx-o jx-q")}</div></div>`;
+    const jyBoutons = () => `<div class="jx-bt">${jxB("piste", "Piste", "btn ghost", null, `aria-pressed="${!!JX().piste}"`)}${jxB("show", "Montrer aux élèves")}${jxB("prep", "Régler")}</div>`;
     const jyVues = (v, L) => `<div class="jy-v" role="group" aria-label="Affichage">${L.map(x => `<button id="jv-${x[0]}" data-action="jx" data-k="vue" data-v="${x[0]}" aria-pressed="${v === x[0]}">${x[1]}</button>`).join("")}</div>`;
     const jyAn = g => jxB("retour", "Annuler", "btn ghost", null, jyPeut(g) ? "" : "disabled");
     const jyFin = (T, st) => !!(st.end && T.phases && T.phases.length);
     /* Écran à montrer : aucun nom d'élève */
-    const jyMontre = (g, T, st, cl, haut, titre, apres, bas) => `<div class="jx-show ${cl}" data-xt="${jyKey(g)}"><div class="jx-s1"><b>${JY_N[g]}</b><b>${haut}</b><span>${jyDep(g, T, st)}${jxB("play", "Fermer", "btn jx-o")}</span></div>
+    const jyMontre = (g, T, st, cl, haut, titre, apres, bas) => `<div class="jx-show ${cl}" data-xt="${jyKey(g)}"><div class="jx-s1"><b>${JY_N[g]}</b><b>${haut}</b><span>${jyDep(g, T, st)}${jxB("play", "Fermer", "btn jx-o")}${jxB("quit", QUIT, "btn jx-o jx-q")}</span></div>
     <div class="jx-s2"><p>${titre}</p><b data-xt-t role="timer">${mmss(st.left)}</b><p class="ap">${apres}</p></div><div class="jx-s3">${bas}</div></div>`;
     /* Écrans d'origine (cartes, leçons, grilles, bilan) avec un retour et le temps restant */
     function jyTab(g, html) {
