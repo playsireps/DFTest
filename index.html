@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.35 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.36 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2626,6 +2626,71 @@ body.ch-av #dock{display:none!important}body.ch-av #main{max-width:none!importan
 #asC .rc-v{display:none}#asC .rcp .go{background:#256F16;border-color:#256F16;color:#fff}#asC>div>button{border:0;background:none;text-decoration:underline;padding:0 2px;min-height:34px;margin-top:2px}#asC>div>b+button{border:2px solid #07346D;background:#fff;text-decoration:none;padding:0 12px;display:block;min-height:44px}#asC .rcp{margin:4px 0 0}#asC .rc-b{margin-top:3px}
 .mi-gr{-webkit-align-items:start;align-items:start}
 #asC .rc9{line-height:1.55}#asC .rc9 p{display:inline;padding:1px 4px;border-radius:5px;margin:0!important;font-size:15.5px;line-height:1.55}#asC .rc9 .a{font-size:15.5px}#asC .rc9 b{display:none}.asM #dock .dk-track{-webkit-flex-shrink:0;flex-shrink:0;max-height:none}.asM #dock{overflow-y:auto}
+/* Espace élève simplifié */
+#elNav{display:-webkit-flex;display:flex;-webkit-justify-content:center;justify-content:center;background:#fff;border-bottom:1px solid #C9D5E3}
+#elNav button{position:relative;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;-webkit-flex:0 1 230px;flex:0 1 230px;min-height:54px;margin:0;border:0;background:none;color:#41546B;font:inherit;font-size:17px;font-weight:700;padding:0 6px}
+#elNav svg{width:25px;height:25px;margin-right:9px;-webkit-flex:none;flex:none}#elNav [aria-current]{color:#07346D}#elNav [aria-current]:after{content:"";position:absolute;left:14%;right:14%;bottom:0;height:5px;border-radius:5px 5px 0 0;background:#256F16}
+@media (pointer:coarse),(max-width:899px){
+#elNav{position:fixed;left:0;right:0;bottom:0;z-index:60;border-bottom:0;border-top:1px solid #C9D5E3;box-shadow:0 -3px 14px rgba(7,52,109,.09);height:58px;height:calc(58px + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px)}
+#elNav button{height:58px}#elNav [aria-current]:after{top:0;bottom:auto;border-radius:0 0 5px 5px}
+.nt.el-n #main{padding-bottom:78px!important;padding-bottom:calc(78px + env(safe-area-inset-bottom,0px))!important}.nt.el-n .toast{bottom:76px;bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+}
+@media (max-width:599px){#elNav button{-webkit-flex-direction:column;flex-direction:column;font-size:14.5px;-webkit-flex:1 1 0;flex:1 1 0}#elNav svg{margin:0 0 3px;width:23px;height:23px}}
+.el-im{position:absolute;left:0;top:0;right:0;bottom:0;display:block}.el-im img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+/* accueil */
+.el-a{width:100%;max-width:1120px;margin:0 auto;color:#172B42}.el-he{position:relative;border-radius:20px;overflow:hidden;background:#07346D;min-height:360px}.el-he .el-im{left:30%}.el-he .el-im img{object-position:50% 40%}
+.el-ht{position:relative;width:56%;min-height:360px;box-sizing:border-box;padding:30px 60px 30px 36px;color:#fff;font-size:19px;line-height:1.4;background:-webkit-linear-gradient(left,#07346D 0,#07346D 62%,rgba(7,52,109,0) 100%);background:linear-gradient(90deg,#07346D 0,#07346D 62%,rgba(7,52,109,0) 100%)}.el-ht p{margin:0;max-width:390px}.el-ht .k{color:#CFE6FA}.el-ht h1{color:#fff;font-size:38px;line-height:1.1;margin:5px 0 16px;max-width:400px;background:none;border:0;padding:0;overflow-wrap:break-word}
+.el-go{display:block;min-height:66px;border:0;border-radius:14px;background:#90D82D;color:#052862;font:inherit;font-size:22px;font-weight:800;padding:8px 28px;min-width:300px;margin:24px 0 0}.el-ht .el-lk{color:#fff;margin-top:8px;padding-left:0}
+.el-lk{border:0;background:none;color:#0A4E9E;font:inherit;font-size:17px;font-weight:700;text-decoration:underline;min-height:46px;padding:0 13px}.el-f{text-align:center;margin:8px 0 0}
+.el-2,.el-4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-gap:14px;gap:14px;margin-top:14px}
+.el-ph{position:relative;display:block;width:100%;min-height:178px;margin:0;padding:0;border:0;border-radius:18px;overflow:hidden;background:#07346D;color:#fff;font:inherit;text-align:left}
+.el-ph>span{position:absolute;left:0;right:0;bottom:0;padding:56px 20px 16px;background:-webkit-linear-gradient(top,rgba(5,40,98,0),rgba(5,40,98,.9) 58%,rgba(5,40,98,.96));background:linear-gradient(180deg,rgba(5,40,98,0),rgba(5,40,98,.9) 58%,rgba(5,40,98,.96))}.el-ph>span b{display:block;font-size:25px;line-height:1.2;color:#fff}.el-ph>span small{display:block;font-size:17px;line-height:1.3;color:#fff;margin-top:2px}
+.el-pt{display:-webkit-flex;display:flex;max-width:330px;margin:0 0 10px}.el-pt i{-webkit-flex:1;flex:1;height:9px;border-radius:5px;background:rgba(255,255,255,.45);margin-right:8px}.el-pt i.ok{background:#90D82D}.el-pt i.on{background:#F59A1B}
+/* ma leçon */
+.ce.el-l,.ce.el-ce,.ce.el-pe,.ce.el-e,.ce.el-u{max-width:1060px}.el-t{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;margin-bottom:12px}.el-t p{color:#41546B}.el-t .ce-qui{margin:0 0 0 16px!important;-webkit-flex:none;flex:none}
+.el-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-gap:14px;gap:14px}.el-m{min-height:300px;border:5px solid #C9D5E3}.el-m.fait{border-color:#256F16}.el-m.on{border-color:#F59A1B}.el-m .ce-t{position:absolute;z-index:1;top:12px;right:12px;font-style:normal}.el-m:not(.on):not(.fait) .ce-t{background:#fff}
+.el-pi{position:relative;height:26px;border-radius:13px;background:#E4674C;margin:24px 0 20px}.el-pi:before{content:"";position:absolute;left:16px;right:16px;top:12px;border-top:2px dashed #fff}.el-pi i{position:absolute;top:-9px;width:44px;height:44px;margin-left:-22px;box-sizing:border-box;border:3px solid #fff;border-radius:50%;color:#fff;font-style:normal;font-weight:800;font-size:16px;line-height:38px;text-align:center;box-shadow:0 0 0 2px #07346D}
+.ce .el-v{margin:0 0 12px}.el-x .ce-b{min-height:50px}.el-l .ce-lk{margin-top:4px!important}
+/* étapes */
+.el-ba{display:-webkit-flex;display:flex;margin:0 -4px 12px}.el-ba button{-webkit-flex:1 1 0;flex:1 1 0;min-width:0;min-height:48px;margin:0;padding:4px;border:0;background:none;color:#41546B;font-size:16px;font-weight:700;text-align:left}.el-ba i{display:block;height:9px;border-radius:5px;background:#D9E1EB;margin-bottom:5px}.el-ba .ok i{background:#256F16}.el-ba [aria-current] i{background:#F59A1B}.el-ba [aria-current]{color:#07346D}.el-ba span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.el-st{display:none}.el-st.on{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);grid-gap:22px;gap:22px;min-height:360px}.el-st.un.on{display:block;min-height:0}.el-st>.el-im{position:relative;border-radius:18px;overflow:hidden;min-height:300px;max-height:460px}
+.el-c>h2:first-child,.el-c .ce-s h2,.el-c .ce-q>h2{font-size:27px;margin:0 0 14px}.el-c .ce-s,.el-c .ce-q{border:0;padding:0;margin:0;background:none;border-radius:0}.el-c .ce-s .h{margin-bottom:6px}.el-c .ce-s h2{margin-bottom:6px}.el-c .ce-s p,.el-c .ce-s li{font-size:19px}.el-st:not(.un) .ce-g.g3,.el-st:not(.un) .ce-g.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.el-c .ce-q .ce-b[aria-pressed=true]{background:#07346D;border-color:#07346D;color:#fff}.el-c .ce-pj b{font-size:34px}
+.el-pn{display:-webkit-flex;display:flex;margin-top:18px}.el-pn>.ce-b{-webkit-flex:0 0 170px;flex:0 0 170px;margin-right:12px;min-height:66px}.el-su,.el-fi{display:none;-webkit-flex:1;flex:1;min-width:0}.el-su.on{display:block}.el-fi.on{display:-webkit-flex;display:flex}.ce .el-su .ce-b,.ce .el-fi .ce-b{margin:0;min-height:66px}.el-fi .ce-b+.ce-b{margin-left:12px!important}
+.el-ce .ce-h{margin-bottom:10px}
+/* pendant */
+.el-pg,.el-en{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-gap:18px;gap:18px}.el-vi{min-height:380px;height:100%}.el-vi>div{position:absolute;left:0;right:0;bottom:0;padding:90px 24px 22px;background:-webkit-linear-gradient(top,rgba(5,40,98,0),rgba(5,40,98,.9) 40%,rgba(5,40,98,.97));background:linear-gradient(180deg,rgba(5,40,98,0),rgba(5,40,98,.9) 40%,rgba(5,40,98,.97))}.ce .el-vi h1{color:#fff;font-size:37px;margin:2px 0 8px}.el-vi p{font-size:18.5px;color:#fff}
+.nt .el-ac .rl-ch{display:block;margin:0}.nt .el-ac .rl-ch button{display:block;width:100%;min-height:72px;margin:0 0 11px}.nt .el-ac .rl-ch button:first-child{min-height:112px;background:#256F16;border-color:#256F16;color:#fff}.nt .el-ac .rl-ch button:first-child b{font-size:26px;color:#fff}.nt .el-ac .rl-ch button:first-child small{color:#fff}.nt .el-ac .rl-ch button:last-child{margin-bottom:0}.el-ac .rl-cs{margin-bottom:12px}.el-ac .ce-b.v{margin:0 0 11px}.el-pe .ce-int{margin-top:14px}.el-pe .ce-n{margin-top:14px}
+/* je m'entraîne */
+.el-en{margin-bottom:16px}.el-en h2{margin:14px 0 8px;font-size:19.5px}.el-e .ce-b{min-height:52px;padding:5px;font-size:17px}.el-e .el-fo{grid-template-columns:repeat(6,minmax(0,1fr))}.el-fo .ce-b{grid-column:span 2}.el-fo .ce-b:nth-child(n+4){grid-column:span 3}.el-en .ce-lk{text-align:left;margin:2px 0 0!important}.el-en .ce-lk button{padding-left:0;text-align:left}
+.el-du{display:-webkit-flex;display:flex;margin-top:14px}.el-du .el-go{margin:0 12px 0 0;-webkit-flex:1.5;flex:1.5;min-width:0;padding:8px}.el-du .ce-b{-webkit-flex:1;flex:1;width:auto}.el-stop{border-radius:18px;background:#FDEAE5;border:3px solid #BC3A22;padding:26px;font-size:20px}.el-stop p{margin-top:14px}.ce .el-stop h1{color:#86240F}
+.el-r{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-gap:12px;gap:12px}.el-r button{border:2px solid #C9D5E3;border-radius:14px;overflow:hidden;background:#fff;color:#07346D;font-size:17px;padding:0;margin:0;line-height:1.2;text-align:center}.el-r .el-im{position:relative;height:84px}.el-r b{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;min-height:52px;padding:4px 6px}.el-e>.s{text-align:center}
+.el-sec{max-height:52vh;overflow-y:auto;margin:12px 0 16px}.el-sec button{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;width:100%;min-height:58px;margin:0 0 8px;padding:7px 14px;border:2px solid #C9D5E3;border-radius:12px;background:#fff;color:#172B42;font:inherit;text-align:left}.el-sec i{-webkit-flex:none;flex:none;width:32px;height:32px;line-height:28px;box-sizing:border-box;border:2px solid #07346D;border-radius:8px;margin-right:14px;font-style:normal;font-weight:800;text-align:center;color:transparent}.el-sec b,.el-sec small{display:block}.el-sec b{font-size:18px;color:#07346D}.el-sec small{font-size:15.5px;line-height:1.3;color:#41546B}.el-sec [aria-checked=true]{border-color:#256F16;background:#F4FAEC}.el-sec [aria-checked=true] i{background:#256F16;border-color:#256F16;color:#fff}
+/* outils */
+.el-4 .el-ph{min-height:236px}.el-u h2:first-child{margin-top:4px}.el-bd{min-height:150px;margin-bottom:16px}.el-o{min-height:92px;border:2px solid #C9D5E3;border-radius:14px;background:#fff;color:#172B42;text-align:left;padding:14px 18px;margin:0}.el-o b{display:block;font-size:20px;color:#07346D}.el-o small{display:block;font-size:16.5px;line-height:1.35;color:#41546B;margin-top:3px}.el-u .el-pn>.ce-b{-webkit-flex-basis:240px;flex-basis:240px}
+@media (max-width:899px){.el-ht{width:70%}.el-m{min-height:240px}.el-pg,.el-en{grid-template-columns:minmax(0,1fr)}.el-vi{min-height:300px}}
+@media (max-width:699px){
+.el-he{min-height:0}.el-he .el-im{left:0;bottom:auto;height:230px}.el-ht{width:100%;min-height:0;padding:140px 18px 20px;background:-webkit-linear-gradient(top,rgba(7,52,109,0) 0,#07346D 190px);background:linear-gradient(180deg,rgba(7,52,109,0) 0,#07346D 190px)}.el-ht h1{font-size:29px;margin-bottom:12px}.el-go{width:100%;min-width:0;margin-top:16px}
+.el-2,.el-4{grid-template-columns:minmax(0,1fr);grid-gap:11px;gap:11px;margin-top:11px}.el-ph{min-height:124px}.el-4 .el-ph{min-height:128px}.el-ph>span{padding:40px 15px 11px}.el-ph>span b{font-size:22px}.el-ph>span small{font-size:16px}
+.el-t{display:block}.el-t .ce-qui{margin:8px 0 0!important}.el-3{grid-template-columns:minmax(0,1fr);grid-gap:10px;gap:10px}.el-m{min-height:112px;border-width:4px}.el-pi{display:none}.ce .el-v{margin-top:14px}
+.el-ba button{min-height:44px}.el-ba span{display:none}.el-st.on{display:block;min-height:0}.el-st>.el-im{height:130px;min-height:0;margin-bottom:14px}.el-c>h2:first-child,.el-c .ce-s h2,.el-c .ce-q>h2{font-size:23px}.el-pn>.ce-b{-webkit-flex:0 0 96px;flex:0 0 96px}.el-pn{margin-top:14px}.el-u .el-pn>.ce-b{-webkit-flex:1;flex:1}.ce .el-su .ce-b{font-size:19px}.el-fi.on{display:block}.el-fi .ce-b+.ce-b{margin:10px 0 0!important}
+.el-vi{min-height:230px}.el-vi>div{padding:60px 16px 15px}.ce .el-vi h1{font-size:27px}.el-e .ce-g.g6{grid-template-columns:repeat(3,minmax(0,1fr))}.el-e .ce-g.g3,.el-u .ce-g.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.el-u .ce-g.g2{grid-template-columns:minmax(0,1fr)}.el-r{grid-template-columns:repeat(2,minmax(0,1fr))}.el-r .el-im{height:70px}.el-fo .ce-b,.el-fo .ce-b:nth-child(n+4){grid-column:span 3}.el-fo .ce-b:last-child{grid-column:span 6}
+}
+/* même style dans toutes les pages d'entraînement et d'outils */
+.nt.el:not(.hc) .bd-title,.nt.el:not(.hc) .bd-title em,.nt.el:not(.hc) .pp-h,.nt.el:not(.hc) .tb-link b,.nt.el:not(.hc) .tb-cat h3 span{font-style:normal;text-transform:none;letter-spacing:0;font-weight:800}
+.nt.el:not(.hc) .bd-tag{-webkit-transform:none;transform:none;text-transform:none;letter-spacing:0;font-weight:700;font-size:16px;background:#E6EEF8;color:#07346D;border:0;border-radius:9px;margin-left:0}
+.nt.el:not(.hc) .bd-band{border:0;border-radius:18px;box-shadow:none;-webkit-clip-path:none;clip-path:none;background:#E6EEF8}.nt.el:not(.hc) .bd-band .bd-tag{background:#fff}
+.nt.el:not(.hc) .pp-card,.nt.el:not(.hc) .pp-card:nth-child(n),.nt.el:not(.hc) .tb-it,.nt.el:not(.hc) .tb-card,.nt.el:not(.hc) .tb-link{border:2px solid #C9D5E3;border-radius:14px;box-shadow:none;background:#fff}
+.nt.el:not(.hc) .pq h3,.nt.el:not(.hc) .pq h4{text-transform:none;letter-spacing:0;color:#07346D;font-size:19px}.nt.el:not(.hc) .ep2-chip{border:2px solid #C9D5E3;border-radius:12px;min-height:50px;font-size:17px}.nt.el:not(.hc) .ep2-chip[aria-pressed=true]{background:#07346D;border-color:#07346D;color:#fff}
+.nt.el:not(.hc) #main .bd2-name,.nt.el:not(.hc) #main .bd2-h,.nt.el:not(.hc) #main .ep2-scan-h,.nt.el:not(.hc) #main .ep2-num,.nt.el:not(.hc) #main .ep2-ch,.nt.el:not(.hc) #main .ep2-rh,.nt.el:not(.hc) #main .ep2-runh,.nt.el:not(.hc) #main .pp-ct,.nt.el:not(.hc) #main .pp-h3,.nt.el:not(.hc) #main .cd-t,.nt.el:not(.hc) #main .bdp-cap,.nt.el:not(.hc) #main .ep2-lh h2,.nt.el:not(.hc) #main .ep2-card h3,.nt.el:not(.hc) #main .ep2-box h3,.nt.el:not(.hc) #main .pp-prop-t h3,.nt.el:not(.hc) #main .pp-secb b,.nt.el:not(.hc) #main .pp-wus h3,.nt.el:not(.hc) #main .pp-bulle b,.nt.el:not(.hc) #main .pp-stopbox h3,.nt.el:not(.hc) #main .rpe-t h3,.nt.el:not(.hc) #main .lex dt,.nt.el:not(.hc) #main .bdx h3,.nt.el:not(.hc) #main .bdk h3,.nt.el:not(.hc) #main .kn h3{font-style:normal;text-transform:none;letter-spacing:0;font-weight:800}
+.nt.el:not(.hc) #main .ep2-scan,.nt.el:not(.hc) #main .ep2-lesson,.nt.el:not(.hc) #main .ep2-parc,.nt.el:not(.hc) #main .ep2-card,.nt.el:not(.hc) #main .ep2-role,.nt.el:not(.hc) #main .ep2-tli,.nt.el:not(.hc) #main .pq-all,.nt.el:not(.hc) #main .pp-prop,.nt.el:not(.hc) #main .pph-main,.nt.el:not(.hc) #main .pp-perso,.nt.el:not(.hc) #main .pp-note,.nt.el:not(.hc) #main .pb-top,.nt.el:not(.hc) #main .pp-secb,.nt.el:not(.hc) #main .pp-wu,.nt.el:not(.hc) #main .pp-bulle,.nt.el:not(.hc) #main .tb-card,.nt.el:not(.hc) #main .bdp-b,.nt.el:not(.hc) #main .bdk,.nt.el:not(.hc) #main .qz-q,.nt.el:not(.hc) #main .qz-end,.nt.el:not(.hc) #main .ps,.nt.el:not(.hc) #main .pc-kpis div{box-shadow:none;border:2px solid #C9D5E3;border-radius:14px}
+.nt.el:not(.hc) #main .cd.has,.nt.el:not(.hc) #main .cd-big,.nt.el:not(.hc) #main .pp-r{box-shadow:none}
+.nt.el.el-n .ce-ac,.nt.el.el-n #main>.btn-row.el-ko{display:none}
+.el-ms .btn[data-el]{background:#256F16;border-color:#256F16;color:#fff}
+.hc .el-ph,.hc .el-he,.hc .el-ht,.hc .el-ph>span,.hc .el-vi>div,.hc #elNav,.hc .el-stop{background:#fff!important;color:#000!important}.hc .el-ph,.hc .el-he,.hc .el-stop{border:3px solid #000!important}.hc .el-im{display:none!important}.hc .el-ht *,.hc .el-ph *,.hc #elNav button,.hc .el-ba button,.hc .el-sec *,.hc .el-o *,.hc .el-stop *{color:#000!important}.hc .el-go{background:#FFD400;border:3px solid #000}.hc .el-st.on{display:block}.hc .el-pi{display:none}.hc #elNav [aria-current]{text-decoration:underline}
+@media print{#elNav{display:none!important}}
+.el-ff .ce-l{margin-bottom:14px}.el-ff .ce-l .p{background:#F59A1B}
+.ce.el-e .ce-d>summary{line-height:1.35;padding:11px 0}
+.hc .el-v{margin-top:14px}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -17116,7 +17181,7 @@ function render() {
         v = ui.view = "home";
     if (isEleve() && v === "bilans" && !["synthese", "seance"].includes(ui.sub))
         ui.sub = "synthese";
-    if (isEleve() && v !== "home" && v !== "receive" && !(S.seance && S.seance.classId === cls().id))
+    if (isEleve() && v !== "home" && v !== "receive" && !/^(perso|boite|reglEl|[pt][A-Z].*)$/.test(v) && !(S.seance && S.seance.classId === cls().id))
         v = ui.view = "home";
     if (isEleve() && (v === "course" || v === "observer") && !seanceToday())
         v = ui.view = "home";
@@ -30857,7 +30922,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.35", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.36", date: "30 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -41676,7 +41741,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     const ceTag = (k, t) => `<span class="ce-t ${k}">${t}</span>`;
 
     /* ---------- Morceaux communs ---------- */
-    const ceTete = (t, s, r) => `<div class="ce-h eq" style="--tc:${s.equipe ? teamColor(s.equipe) : "#07346D"}"><div><h1>${t}</h1><p><b>${ceNom(s)}</b>, leçon ${isEleve() && S.seance ? "du " + new Date(seanceDay() + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) : "du jour"}</p></div><button data-action="go" data-view="${r || "eps"}">${r === "epsPendant" ? "Mes séries" : "Mon carnet"}</button></div>`;
+    const ceTete = (t, s, r) => `<div class="ce-h eq" style="--tc:${s.equipe ? teamColor(s.equipe) : "#07346D"}"><div><h1>${t}</h1><p><b>${ceNom(s)}</b>, leçon ${isEleve() && S.seance ? "du " + new Date(seanceDay() + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) : "du jour"}</p></div><button data-action="go" data-view="${r || "eps"}">${r === "epsPendant" ? "Mes séries" : "Ma leçon"}</button></div>`;
     const ceFerme = () => isEleve() && !seanceOpen() ? `<p class="ce-lock"><b>Séance fermée.</b> Tu peux relire ton carnet. Pour la leçon d'aujourd'hui, scanne le nouveau QR code.</p>` : "";
     const ceChoix = (path, L, cur, cl) => `<div class="ce-g ${cl || ""}">${L.map((t, j) => `<button class="ce-b" data-ce="set" data-p="${path}" data-v="${j}" aria-pressed="${cur === j}">${t}</button>`).join("")}</div>`;
     const ceQ = (n, t, h) => `<section class="ce-q q${n}"><h2>${t}</h2>${h}</section>`;
@@ -41760,7 +41825,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     function cePendant(X) {
         const s = X.s, D = X.D, F = ceFiches(s, D, X.pv), i0 = F.findIndex(x => !x.ok), q = D.q || {}, it = [q.int != null ? EPS_INT[q.int] : "", q.intT || ""].filter(Boolean).join(", "), jour = !isEleve() || seanceToday(), S_ = ceSeries(s, X.pv);
         const lig = (F.length ? F : S_.map(x => ({ L: [x], t: x.c.name + ", " + x.lab.toLowerCase() }))).map((x, i) => {
-            const y = x.L[0], un = x.L.length === 1, f = x.L.filter(z => z.fait), txt = un ? (y.bal ? (y.fait ? ceVerdict(y) : "Passage de balise") : `${y.fait ? `<b>${ceV(y.c, y.v)}${ceUnit(y, y.v)}</b>` : ""}${y.t != null ? `${y.fait ? ", " : ""}${y.has ? "projet" : "à viser :"} ${ceV(y.c, y.t)}${y.fait ? "" : ceUnit(y, y.t)}` : ""}${!y.fait && !y.dist && s.vma ? (() => { const r = epsRefs(s, y.c)[y.i]; return r && r.tPlot ? `, un plot en ${fmt(r.tPlot, 0)} s` : ""; })() : ""}${X.pv ? "" : rlMien(y)}`) : `${f.length} série${pl(f.length)} sur ${x.L.length} relevée${pl(f.length)}`;
+            const y = x.L[0], un = x.L.length === 1, f = x.L.filter(z => z.fait), txt = un ? (y.bal ? (y.fait ? ceVerdict(y) : "Passage de balise") : `${y.fait ? `<b>${ceV(y.c, y.v)}${ceUnit(y, y.v)}</b>` : ""}${y.t ? `${y.fait ? ", " : ""}${y.has ? "projet" : "à viser :"} ${ceV(y.c, y.t)}${y.fait ? "" : ceUnit(y, y.t)}` : ""}${!y.fait && !y.dist && s.vma ? (() => { const r = epsRefs(s, y.c)[y.i]; return r && r.tPlot ? `, un plot en ${fmt(r.tPlot, 0)} s` : ""; })() : ""}${X.pv ? "" : rlMien(y)}`) : `${f.length} série${pl(f.length)} sur ${x.L.length} relevée${pl(f.length)}`;
             const h = `<span class="p ${un && y.st ? CE_ST[y.st][0] : ""}"></span><span><b>${esc(x.t)}</b><small>${txt || "Pas encore couru"}</small></span>`;
             return F.length ? `<button class="ce-l ${i === i0 ? "on" : ""}" data-ce="fiche" data-v="${esc(x.k)}">${h}${ceTag(x.ok ? "ok" : i === i0 ? "now" : "", x.ok ? "Noté" : "À remplir")}</button>` : `<div class="ce-l">${h}${un && y.st ? ceTag(CE_ST[y.st][0], y.bal ? ceVerdict(y) : CE_ST[y.st][1]) : "<span></span>"}</div>`;
         }).join("");
@@ -41828,7 +41893,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
             }
         }
         const an = X.pv ? [] : epsAnalyse(s), lib = o.on && !cnImp("bil") && !X.pv ? `<div class="ce-lib">${plBilHtml(D)}</div>` : "";
-        return `<div class="ce"><div class="ce-bd"><img src="data:image/jpeg;base64,${LOGO_B64}" alt=""><div><h1>Mon bilan</h1><p>${ceNom(s)}${s.equipe ? `, équipe ${esc(s.equipe)}` : ""}</p></div><button data-action="go" data-view="eps">Mon carnet</button></div>${ceFerme()}
+        return `<div class="ce"><div class="ce-bd"><img src="data:image/jpeg;base64,${LOGO_B64}" alt=""><div><h1>Mon bilan</h1><p>${ceNom(s)}${s.equipe ? `, équipe ${esc(s.equipe)}` : ""}</p></div><button data-action="go" data-view="eps">Ma leçon</button></div>${ceFerme()}
       ${ceBilan(X)}${X.pv ? "" : rcBil(s)}
       ${prog.length ? `<h2>Mes progrès</h2>${prog.map(x => `<div class="ce-pi"><b>${esc(x[0].name)}</b><span class="e" aria-hidden="true">${[1, 2, 3, 4].map(n => `<i style="${n <= x[1][0] ? "background:" + CE_LV[x[1][0] - 1] : ""}"></i>`).join("")}</span><span>${esc(lvlName(x[1][0]))}${x[1][1] != null && x[1][1] < x[1][0] ? ", en progrès" : ""}</span></div>`).join("")}` : ""}
       ${evCartes(X)}${Q.map(x => ceQ(x[0], x[1], x[2])).join("")}${lib}
@@ -41838,7 +41903,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     /* ---------- Mes repères ---------- */
     function ceReperes(s) {
         const C = ceCours(), P_ = cePils(), r = ["epsAvant", "epsPendant", "epsApres"].indexOf(ui.prevView) >= 0 ? ui.prevView : "eps", T = succTxt();
-        return `<div class="ce ce-rp"><div class="ce-h"><div><h1>Mes repères</h1><p>${ceNom(s)}${s.vma ? `, VMA ${fmt(s.vma)} km/h` : ", VMA à demander à ton enseignant"}</p></div><button data-action="go" data-view="${r}">${{ epsAvant: "Avant", epsPendant: "Pendant", epsApres: "Après" }[r] || "Mon carnet"}</button></div>
+        return `<div class="ce ce-rp"><div class="ce-h"><div><h1>Mes repères</h1><p>${ceNom(s)}${s.vma ? `, VMA ${fmt(s.vma)} km/h` : ", VMA à demander à ton enseignant"}</p></div><button data-action="go" data-view="${r}">${{ epsAvant: "Avant", epsPendant: "Pendant", epsApres: "Après" }[r] || "Ma leçon"}</button></div>
       ${C.map(c => `<h2>${esc(c.name)} <small>${esc(courseSummary(c).replace(/ · /g, ", "))}</small></h2>${refsTable(s, c)}`).join("")}
       <p class="s">Un plot : le temps pour aller d'un plot au suivant (${fmt(S.settings.plotDist, 0)} m).${S.settings.trackLen ? ` Un tour : ${S.settings.trackLen} m.` : ""}</p>
       ${stratHtml(s) ? `<h2>Mon projet</h2>${stratHtml(s)}` : ""}
@@ -45247,6 +45312,226 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     const renderVm = render;
     render = function () { const r = renderVm.apply(this, arguments); vmMaj(); return r; };
     setInterval(() => { try { if (ui.view === "vma") vmMaj(); } catch (e) { } }, 500);
+
+    /* =================================================================
+       ESPACE ÉLÈVE SIMPLIFIÉ : trois entrées, une étape à la fois.
+       Les pages d'origine sont gardées ; seule leur présentation change.
+       ================================================================= */
+    const elImg = (n, a, c) => illu(n, a, "el-im " + (c || "")).replace(' loading="lazy"', "");
+    const elI = { l: '<path d="M6 4h13l5 5v17H6z"/><path d="M10 13h10M10 18h10M10 23h6"/>', m: '<circle cx="19" cy="5" r="2.6"/><path d="M7 12l6-3 5 3 2 5 5 1M13 9l-2 8 6 4 1 6M11 17l-3 5-5 1"/>', o: '<circle cx="15" cy="17" r="9"/><path d="M15 17V11M12 4h6M15 4v4M22 9l2-2"/>' };
+    const elPer = v => v === "perso" || /^p[A-Z]/.test(v), elOut = v => v === "boite" || /^t[A-Z]/.test(v);
+    const elSec = () => { const v = ui.view; return elOut(v) ? "o" : elPer(v) ? "m" : /^eps|^(carnet|evalgrid|projetEl|send|receive|observer|bilans)$/.test(v) ? "l" : ""; };
+    /* Pas de menu pendant une course, un chrono ou l'écran partagé */
+    const elNavOn = () => isEleve() && !ui.as && !ui.rlP && !(ptOn() && ui.view === "epsPendant") && ["course", "epsSolo", "pRun", "observer"].indexOf(ui.view) < 0 && !$("#ptG") && !$("#miP");
+    function elNav() {
+        let n = $("#elNav");
+        const on = elNavOn(), b = document.body.classList;
+        b.toggle("el", isEleve());
+        b.toggle("el-n", on);
+        if (!on) { if (n) n.parentNode.removeChild(n); return; }
+        if (!n) { n = document.createElement("nav"); n.id = "elNav"; n.setAttribute("aria-label", "Menu élève"); const t = $("#topbar"); t.parentNode.insertBefore(n, t.nextSibling); }
+        const c = elSec(), h = [["l", "Ma leçon"], ["m", "Je m'entraîne"], ["o", "Mes outils"]].map(x => `<button data-el="nav" data-v="${x[0]}" ${c === x[0] ? 'aria-current="page"' : ""}><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${elI[x[0]]}</svg><span>${x[1]}</span></button>`).join("");
+        if (n._h !== h) { n.innerHTML = h; n._h = h; }
+    }
+    /* Titres des pages d'entraînement et d'outils : ni emoji décoratif, ni ancien numéro */
+    function elCalme() {
+        if (!isEleve()) return;
+        const t = $("#tb-sub");
+        if (t) t.textContent = t.textContent.split(" · ").map(x => x.replace(EMO, "")).join(", ");
+        /* Le retour à l'accueil est déjà en haut de l'écran */
+        const ac = $("#main>.btn-row:first-child"), a1 = ac && ac.children.length === 1 && ac.firstElementChild;
+        if (a1 && a1.dataset.view === "home") ac.classList.add("el-ko");
+        if (!elPer(ui.view) && !elOut(ui.view)) return;
+        document.querySelectorAll("#main h2,#main h3,#main h4,#main .btn,#main summary,#main .seg button,#main .bd-tag,#main .tb-it b,#main .tb-link b,#main .bd-title,#main .ep2-chip").forEach(e => {
+            const n = e.firstChild;
+            if (!n || n.nodeType !== 3) return;
+            const w = n.nodeValue.replace(EMO, "").replace(e.className.indexOf("bd-tag") >= 0 ? /^\s*\d\s·\s/ : /^$/, "");
+            if (w !== n.nodeValue && w.trim()) n.nodeValue = w;
+        });
+    }
+    const renderElS = render;
+    render = function () { const r = renderElS.apply(this, arguments); elNav(); elCalme(); return r; };
+
+    /* ---------- Où en est l'élève ---------- */
+    function elEtat(s, D, pv) {
+        const F = ceFiches(s, D, pv), nF = F.filter(x => x.ok).length, S_ = ceSeries(s, pv), nR = S_.filter(x => x.fait).length, av = !!(D.av || D.okP), ap = !!D.fin;
+        const pe = F.length ? nF === F.length : S_.length > 0 && nR === S_.length;
+        const n = ap ? 4 : !av && !nF && !nR ? 1 : pe ? 3 : 2, x = S_.find(y => !y.fait), rest = S_.length - nR;
+        return { n, av: av || n > 1, pe, ap, F, nF, S_, nR, x, rest };
+    }
+    const elVue = n => ["epsAvant", "epsPendant", "epsApres", "epsApres"][n - 1];
+    const elSer = x => (ceCours().length > 1 ? x.c.name + (x.n > 1 ? ", " + x.lab.toLowerCase() : "") : x.lab.toLowerCase());
+    const elBtn = e => e.n === 1 ? "Je me prépare" : e.n === 2 ? (e.x ? `Je cours : ${esc(elSer(e.x))}` : "Je remplis mes fiches") : e.n === 3 ? "Je fais mon bilan" : "Revoir mon bilan";
+    const elPt = n => `<span class="el-pt" aria-hidden="true">${[1, 2, 3].map(i => `<i class="${i < n ? "ok" : i === n ? "on" : ""}"></i>`).join("")}</span>`;
+
+    /* ---------- Accueil ---------- */
+    const renderHomeEleveS = renderHomeEleve;
+    renderHomeEleve = function () {
+        if (!isEleve()) return renderHomeEleveS();
+        const has = epsHas(), ouv = has && seanceOpen(), t = has ? ceTitre() : "", L = has ? ceEl() : [], me = ouv && !ptOn() ? L.find(x => x.id === ui.ceMe) || (L.length === 1 && !miEl().length ? L[0] : null) : null;
+        let k = "Leçon du jour", h = t ? esc(t) : "Demi-fond", p, b, v = "eps", plus = "", pts = "";
+        if (!has) { k = "Bienvenue"; p = "Scanne le QR code de ton enseignant pour recevoir la leçon."; b = "Scanner la leçon"; v = "receive"; }
+        else if (!ouv) { k = "Leçon d'un autre jour"; p = "Pour la leçon d'aujourd'hui, scanne le nouveau QR code."; b = "Scanner la leçon"; v = "receive"; plus = `<button class="el-lk" data-action="go" data-view="eps">Relire mon carnet</button>`; }
+        else if (ptOn()) { p = `Écran partagé : ${S.pt.ids.map(id => esc(chN(elO(id)))).join(", ")}.`; b = "Reprendre l'écran partagé"; v = "epsPendant"; }
+        else if (me) { const e = elEtat(me, cnStu(me.id)); pts = elPt(e.n); p = `<b>${ceNom(me)}</b>, ${e.n === 1 ? "tout commence par la préparation." : e.n === 2 ? (e.rest ? `il te reste ${e.rest} ${e.rest > 1 ? "séries ou courses" : "série ou course"} à courir.` : "il te reste une fiche à remplir.") : e.n === 3 ? "il te reste ton bilan." : "ton carnet est terminé."}`; b = e.n === 1 ? "Commencer ma leçon" : e.n === 4 ? "Revoir ma leçon" : "Continuer ma leçon"; v = e.n === 4 ? "eps" : elVue(e.n); }
+        else { p = L.length > 1 ? `${L.length} élèves sur cette tablette : chacun choisit son prénom.` : "Avant, pendant, après la course."; b = "Ouvrir ma leçon"; }
+        $("#main").innerHTML = `<div class="el-a"><section class="el-he">${elImg("eps-piste", "Des élèves en cours d'EPS sur la piste d'athlétisme")}<div class="el-ht"><p class="k">${k}</p><h1>${h}</h1>${pts}<p>${p}</p><button class="el-go" data-action="go" data-view="${v}">${b}</button>${plus}</div></section>
+      <div class="el-2"><button class="el-ph" data-el="nav" data-v="m">${elImg("perso-parc", "Un adolescent qui court dans un parc")}<span><b>Je m'entraîne</b><small>Une séance pour moi, en dehors du cours</small></span></button><button class="el-ph" data-el="nav" data-v="o">${elImg("outils", "Le matériel de course : plots, échelle de rythme, cerceaux")}<span><b>Mes outils</b><small>Chronométrer, calculer, comprendre</small></span></button></div>
+      <p class="el-f"><button class="el-lk" data-action="about">Aide, installer l'application</button></p></div>`;
+    };
+
+    /* ---------- Ma leçon : trois moments sur la piste ---------- */
+    ceAcc = function (X) {
+        const s = X.s, D = X.D, o = CN(), e = elEtat(s, D, X.pv), t = ceTitre(), nc = ceCours(s).length;
+        const c = (n, v, img, h, d, ok, tg) => `<button class="el-ph el-m ${ok ? "fait" : ""} ${e.n === n ? "on" : ""}" data-action="go" data-view="${v}">${elImg(img, "")}<em class="ce-t ${ok ? "ok" : e.n === n ? "now" : ""}">${tg}</em><span><b>${n}. ${h}</b><small>${d}</small></span></button>`;
+        const pe = e.F.length ? `${e.nF} fiche${pl(e.nF)} sur ${e.F.length}` : `${e.nR} sur ${e.S_.length}`;
+        const pos = [16.6, 50, 83.4, 83.4][e.n - 1], ini = ((s.prenom || "")[0] || "") + ((s.nom || "")[0] || "");
+        return `<div class="ce el-l"><div class="el-t"><div><h1>${t ? esc(t) : "Leçon du jour"}</h1><p>${esc(cls().name)}${isEleve() ? ", " + new Date(seanceDay() + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }) : ""}</p></div><p class="ce-qui"><b>${ceNom(s)}</b> <button data-ce="qui">Changer</button></p></div>${ceFerme()}
+      <div class="el-3">${c(1, "epsAvant", "chap-avant", "Avant", `Ma leçon${nc ? ", mon objectif" : ""}${o.wu ? ", mon échauffement" : ""}`, e.av, e.av ? "✓ Fait" : "À toi")}${c(2, "epsPendant", "chap-pendant", "Pendant", nc ? `${e.S_.length} ${e.S_.length > 1 ? "séries ou courses" : "course"}` : "Je cours ou j'observe", e.pe, e.pe ? "✓ Fait" : e.n === 2 ? (e.nR || e.nF ? pe : "À toi") : e.nF ? pe : "Ensuite")}${c(3, "epsApres", "chap-apres", "Après", o.on && (o.aime || o.appris) ? "Mes résultats, mon bilan" : "Mes résultats", e.ap, e.ap ? "✓ Fait" : e.n === 3 ? "À toi" : "Ensuite")}</div>
+      <div class="el-pi" aria-hidden="true"><i style="left:${pos}%;background:${s.equipe ? teamColor(s.equipe) : "#07346D"}">${esc(ini)}</i></div>
+      <button class="ce-b v el-v" data-action="go" data-view="${elVue(e.n)}">${elBtn(e)}</button>
+      <div class="ce-g g3 el-x"><button class="ce-b" data-action="go" data-view="epsCoureur">Mes repères</button><button class="ce-b" data-action="go" data-view="epsParcours">Mon parcours</button><button class="ce-b" data-action="go" data-view="send">Envoyer</button></div>
+      <p class="ce-lk"><button data-action="epsRead" data-k="lesson">Écouter la leçon</button>${!X.pv && isEleve() && ceEl().length > 1 && ptBon() ? `<button data-pt="choix">Partager l'écran</button>` : ""}<button data-action="go" data-view="receive">Scanner une autre leçon</button></p></div>`;
+    };
+
+    /* ---------- Avant et Après : une étape à la fois ---------- */
+    const EL_IM = [[/le[çc]on$/i, "chap-avant"], [/objectif|projet/i, "s-allures"], [/départ/i, "eps-piste"], [/échauffement/i, "w-echauffement"], [/surtout/i, "chap-pendant"], [/aimé/i, "fa-objectif"], [/appris/i, "chap-apres"], [/prochaine/i, "chap-parcours"], [/évaluation/i, "s-coach"]];
+    const EL_NO = [[/surtout/i, "Mon but"], [/aimé/i, "Mon avis"], [/appris/i, "J'ai appris"], [/prépare mon entraînement/i, "Ma préparation"]];
+    const elCle = (s, k) => s.id + k;
+    function elPas(h, X, k) {
+        if (X.pv) return h;
+        const d = document.createElement("div");
+        d.innerHTML = h;
+        const ce = d.firstElementChild;
+        if (!ce) return h;
+        const T = [], tete = [], fin = [];
+        let att = [], cur = null;
+        const neuf = (t, x) => { cur = { t, x: att.concat(x ? [x] : []) }; att = []; T.push(cur); };
+        if (k === "ap") neuf("Mes résultats");
+        [].slice.call(ce.children).forEach(x => {
+            const c = " " + x.className + " ", h2 = x.nodeName === "H2" ? x : x.querySelector("h2"), titre = () => { const y = h2.cloneNode(true), i = y.querySelector("i"); if (i) y.removeChild(i); return y.textContent.trim(); };
+            if (/ ce-(h|bd) /.test(c)) tete.push(x);
+            else if (x.nodeName === "BUTTON" && c.indexOf(" ce-b ") >= 0) fin.push(x);
+            else if (/ ce-[sq] /.test(c) && h2) neuf(titre(), x);
+            else if (c.indexOf(" ce-lib ") >= 0) neuf("Mon bilan", x);
+            else if (x.nodeName === "H2" && (k === "av" || /évaluation/i.test(x.textContent))) neuf(titre(), x);
+            else if (cur) cur.x.push(x);
+            else att.push(x);
+        });
+        if (T.length < 2) return h;
+        ui.sp = ui.sp || {};
+        const key = elCle(X.s, k), n = Math.max(0, Math.min(T.length - 1, ui.sp[key] || 0)), nom = t => { const y = EL_NO.find(z => z[0].test(t)); return y ? y[1] : t; }, O = x => x.outerHTML;
+        return `<div class="ce el-ce" data-k="${esc(key)}">${tete.map(O).join("")}<div class="el-ba">${T.map((t, i) => `<button data-el="pas" data-v="${i}" class="${i < n ? "ok" : ""}" ${i === n ? 'aria-current="step"' : ""} aria-label="Étape ${i + 1} : ${esc(nom(t.t))}"><i></i><span>${esc(nom(t.t))}</span></button>`).join("")}</div>
+      ${T.map((t, i) => { const m = EL_IM.find(z => z[0].test(t.t)); return `<div class="el-st ${m ? "" : "un"} ${i === n ? "on" : ""}">${m ? elImg(m[1], "") : ""}<div class="el-c">${t.x.map(O).join("").replace(/<i>\d+<\/i>/g, "")}</div></div>`; }).join("")}
+      <div class="el-pn"><button class="ce-b" data-el="prec">Retour</button><div class="el-su ${n < T.length - 1 ? "on" : ""}"><button class="ce-b v" data-el="suiv">Suivant : <span>${esc(n < T.length - 1 ? elMin(nom(T[n + 1].t)) : "")}</span></button></div><div class="el-fi ${n === T.length - 1 ? "on" : ""}">${fin.map(O).join("")}</div></div></div>`;
+    }
+    const elMin = t => t.charAt(0).toLowerCase() + t.slice(1);
+    function elVa(b, n) {
+        const C = b.closest(".el-ce"), P = [].slice.call(C.querySelectorAll(".el-st")), B = [].slice.call(C.querySelectorAll(".el-ba button")), f = P.length - 1, m = Math.max(0, Math.min(f, n));
+        ui.sp[C.dataset.k] = m;
+        P.forEach((x, i) => x.classList.toggle("on", i === m));
+        B.forEach((x, i) => { x.className = i < m ? "ok" : ""; if (i === m) x.setAttribute("aria-current", "step"); else x.removeAttribute("aria-current"); });
+        C.querySelector(".el-su").classList.toggle("on", m < f);
+        C.querySelector(".el-fi").classList.toggle("on", m === f);
+        if (m < f) C.querySelector(".el-su span").textContent = elMin(B[m + 1].textContent);
+        window.scrollTo(0, 0);
+    }
+    const ceAvantS = ceAvant, ceApresS = ceApres, cePendantS = cePendant;
+    ceAvant = function (X) { return elPas(ceAvantS(X), X, "av"); };
+    ceApres = function (X) { return elPas(ceApresS(X), X, "ap"); };
+
+    /* ---------- Pendant : la prochaine course en grand ---------- */
+    cePendant = function (X) {
+        const h = cePendantS(X);
+        if (X.pv || !isEleve()) return h;
+        const d = document.createElement("div");
+        d.innerHTML = h;
+        const ce = d.firstElementChild, q = x => ce && ce.querySelector(x), ch = q(".rl-ch"), ls = q(".ce-ls");
+        if (!ch) return h;
+        const O = x => x ? x.outerHTML : "", s = X.s, S_ = ceSeries(s), c = rlCour(s), I = S_.filter(x => c && x.c.id === c.id), y = I.find(x => !x.fait) || (I.length ? null : S_.find(x => !x.fait)), z = y && y.i ? I[y.i - 1] : I.length && !y ? I[I.length - 1] : null, tout = S_.every(x => x.fait);
+        const val = x => `${ceV(x.c, x.v)}${ceUnit(x, x.v)}`, r = y && !y.bal && s.vma ? epsRefs(s, y.c)[y.i] : null;
+        const big = !y ? "C'est couru !" : y.bal ? "Chaque balise au bon moment" : y.t ? `${ceV(y.c, y.t)}${ceUnit(y, y.t)} à viser` : "À ton allure";
+        const det = [y && r && !y.dist && r.tPlot ? `Un plot en ${fmt(r.tPlot, 0)} s.` : y && r && y.dist && r.tLap ? `Un tour en ${mmss(r.tLap)}.` : "", z && z.fait && !z.bal ? `${z.n > 1 ? z.lab : "Réalisé"} : ${val(z)}.` : ""].filter(Boolean).join(" ");
+        const seg = I.length > 1 ? `<span class="el-pt" aria-hidden="true">${I.map(x => `<i class="${x.fait ? "ok" : x === y ? "on" : ""}"></i>`).join("")}</span>` : "";
+        const on = ls && ls.querySelector(".ce-l.on"), nb = S_.filter(x => x.fait).length, F = ceFiches(s, X.D), aF = F.find(x => !x.ok && x.L.some(w => w.fait));
+        const reste = [].slice.call(ce.children).filter(x => x !== ch && x !== ls && !/ce-h|ce-lock|ce-int|rl-q|rl-cs|ce-n|ce-b/.test(x.className) && x.nodeName !== "H2");
+        return `<div class="ce el-pe">${O(q(".ce-h"))}${O(q(".ce-lock"))}${aF && on ? `<div class="el-ff"><button class="ce-l on" data-ce="fiche" data-v="${esc(aF.k)}"><span class="p"></span><span><b>Ma fiche : ${esc(aF.t)}</b><small>Je la remplis avant de repartir</small></span>${ceTag("now", "À remplir")}</button></div>` : ""}<div class="el-pg"><div class="el-ph el-vi">${elImg("chap-pendant", "")}<div><p>${esc(y ? elSer(y).charAt(0).toUpperCase() + elSer(y).slice(1) : c ? c.name : "")}</p><h1>${big}</h1>${seg}<p>${det}</p></div></div><div class="el-ac">${O(q(".rl-cs"))}${[].slice.call(ce.children).filter(x => x.nodeName === "BUTTON").map(O).join("")}${O(ch)}</div></div>
+      ${O(q(".ce-int"))}
+      ${tout ? `<button class="ce-b v" data-action="go" data-view="epsApres">Je fais mon bilan</button>` : ""}${ls ? cePli("ser", `Toutes mes séries, ${nb} sur ${S_.length}`, O(ls)) : ""}${reste.map(O).join("")}${O(q(".ce-n"))}${ceEl().length > 1 ? `<p class="ce-lk"><button data-ce="qui">Changer d'élève</button></p>` : ""}</div>`;
+    };
+
+    /* ---------- Je m'entraîne : trois questions, une séance ---------- */
+    const elProp = () => { const a = pPrepAnswers(), p = pPropose(a); return p; };
+    const renderPersoHubS = renderPersoHub;
+    renderPersoHub = function () {
+        renderPersoHubS();
+        if (!isEleve()) return;
+        const M = $("#main"), P_ = perso(), a = pPrepAnswers(), H = x => { const e = M.querySelector(x); return e ? e.outerHTML : ""; };
+        /* La forme du jour se redemande chaque jour */
+        if (P_.prefs.prepD !== todayKey()) { P_.prefs.prepD = todayKey(); delete a.forme; persoSave(); }
+        let n = M.querySelector(".pp-rub"), pass = "";
+        while (n && (n = n.nextElementSibling) && !/tb-link-p/.test(n.className)) pass += n.outerHTML;
+        const res = H(".pp-resume"), priv = H(".bd-privacy"), pr = elProp();
+        const g = (k, t, L, c) => `<h2>${t}</h2><div class="ce-g ${c}">${L.map((x, i) => `<button class="ce-b" data-action="pp" data-k="${k}" data-v="${i}" aria-pressed="${a[k] === i}">${x}</button>`).join("")}</div>`;
+        let c;
+        if (!pr) c = `<div class="el-ph el-vi">${elImg("r-prep", "Un élève qui prépare sa sortie")}<div><p>Ma séance</p><h1>Comment je me sens aujourd'hui ?</h1><p>Ta réponse suffit pour recevoir une séance.</p></div></div>`;
+        else if (pr.stop) c = `<div class="el-stop"><h1>Aujourd'hui, je ne cours pas</h1><p>${esc(pr.msg)}</p>${pr.why.map(w => `<p>${esc(w)}</p>`).join("")}</div>`;
+        else {
+            const se = pBuild(pr), tp = pTpl(pr.tpl);
+            c = `<div class="el-ph el-vi">${elImg(tp.img, tp.t)}<div><p>Proposé pour toi</p><h1>${esc(tp.t)}, ${pDur(se)} min</h1><p>${se.phases.map(p => `${esc(p.t)} ${Math.max(1, Math.round(p.steps.reduce((q, x) => q + x.d, 0) / 60))} min`).join(", ")}</p>${pr.report ? `<p><b>Tu peux aussi reporter ta sortie : se reposer fait partie de l'entraînement.</b></p>` : ""}<div class="el-du"><button class="el-go" data-el="part">Je pars courir</button><button class="ce-b" data-action="go" data-view="pPrep">Voir la séance</button></div></div></div>`;
+        }
+        const t = (v, im, h) => `<button data-action="go" data-view="${v}">${elImg(im, "")}<b>${h}</b></button>`, nS = secuState().ok.length;
+        M.innerHTML = `<div class="ce el-e">${res}<div class="el-en"><div><h1>Ma séance en 3 questions</h1>${g("tps", "Combien de temps ?", PQ.tps.map(x => x + " min"), "g6")}${g("forme", "Comment je me sens ?", PQ.forme.map(x => esc(x.replace("(e)", ""))), "el-fo")}${g("qui", "Avec qui ?", ["Seul", "En famille", "Entre amis"], "g3")}<p class="ce-lk"><button data-action="go" data-view="pPrep">Préciser : objectif, lieu, type de séance, VMA</button></p></div>${c}</div>
+      <div class="el-r">${t("pLib", "r-choix", "Toutes les séances")}${t("pEchauf", "r-echauf", "Je m'échauffe")}${t("pRecup", "r-recup", "Je récupère")}${t("pCarnet", "r-carnet", "Mon carnet de bord")}${t("pFam", "r-famille", "En famille")}</div>
+      ${cePli("ent", "Plus : sécurité, séance construite, passerelles avec l'EPS, mes données", `<div class="ce-g g3"><button class="ce-b" data-action="go" data-view="pSecu">Avant de partir, ${nS} sur ${PSEC.length}</button><button class="ce-b" data-action="go" data-view="pBuilder">Je construis ma séance</button><button class="ce-b" data-action="pRunOpen">${P_.last ? "Reprendre ma dernière séance" : "Lecteur de séance"}</button></div>${pass}${priv}`)}
+      <p class="s">Pour moi seul : rien n'est envoyé à mon enseignant.</p></div>`;
+    };
+    const elSecu = () => { const st = secuState(); return `<h2>Avant de partir, je vérifie</h2><div class="el-sec">${PSEC.map(x => `<button data-el="sec" data-v="${x[0]}" role="checkbox" aria-checked="${st.ok.indexOf(x[0]) >= 0}"><i>✓</i><span><b>${esc(x[1])}</b><small>${esc(x[2])}</small></span></button>`).join("")}</div><div class="ce-g g2"><button class="btn" data-action="modalClose">Pas maintenant</button><button class="btn primary" data-el="parti">Je pars courir</button></div>`; };
+
+    /* ---------- Mes outils : quatre familles ---------- */
+    const EL_FA = [["chr", "Chronométrer", "Chronomètre, minuteur, signaux", "s-metronome", ["tSw", "min", "pBuilder", "pRun"]], ["cal", "Calculer mon allure", "Vitesse, % de VMA, temps de passage", "s-allures", ["speed", "base"]], ["cor", "Mon corps", "Pouls, ressenti, échauffement, récupération", "rc-sensations", ["tRpe", "fc", "pEchauf", "pRecup", "pSecu"]], ["com", "Comprendre", "Mini-BD, quiz, lexique, mes cartes", "seq-sequence", ["tBdList", "tQuizList", "tLex", "tKnow", "tCards"]]];
+    const renderBoiteHubS = renderBoiteHub;
+    renderBoiteHub = function () {
+        if (!isEleve()) return renderBoiteHubS();
+        const off = tbOff(), A = [].concat.apply([], TB_CATS.map(c => c[2])), vus = A.filter(o => tbVisible(o, off)), de = f => f[4].map(k => vus.find(o => tbKey(o) === k)).filter(Boolean);
+        /* Un outil ajouté plus tard, sans famille, reste visible */
+        const pris = [].concat.apply([], EL_FA.map(f => f[4])), seuls = vus.filter(o => pris.indexOf(tbKey(o)) < 0);
+        const b = (o, t) => { const k = o.subs ? tbFirstKey(o, off) : o.k; return `<button class="${t ? "ce-b" : "el-o"}" data-action="${o.a || "go"}" data-view="${o.v}"${k ? ` data-k="${k}"` : ""}>${t || `<b>${esc(o.t.replace(EMO, ""))}</b><small>${esc(o.d)}</small>`}</button>`; };
+        const f = EL_FA.find(x => x[0] === ui.elF);
+        if (f && de(f).length) {
+            $("#main").innerHTML = `<div class="ce el-u"><div class="el-ph el-bd">${elImg(f[3], "")}<span><b>${f[1]}</b><small>${f[2]}</small></span></div><div class="ce-g g2">${de(f).map(o => b(o)).join("")}</div><div class="el-pn"><button class="ce-b" data-el="fam" data-v="">Toutes les familles</button></div></div>`;
+            return;
+        }
+        const ut = epsHas() ? [["tSw", "Chronomètre"], ["tRpe", "Échelle de ressenti"]].map(x => { const o = vus.find(y => tbKey(y) === x[0]); return o ? b(o, x[1]) : ""; }).filter(Boolean) : [];
+        if (epsHas()) ut.splice(1, 0, `<button class="ce-b" data-action="go" data-view="epsCoureur">Mes repères de la leçon</button>`);
+        $("#main").innerHTML = `<div class="ce el-u">${ut.length ? `<h2>Utiles pour la leçon du jour</h2><div class="ce-g g${ut.length}">${ut.join("")}</div>` : ""}<div class="el-4">${EL_FA.filter(x => de(x).length).map(x => `<button class="el-ph" data-el="fam" data-v="${x[0]}">${elImg(x[3], "")}<span><b>${x[1]}</b><small>${x[2]}</small></span></button>`).join("")}</div>${seuls.length ? `<div class="ce-g g2">${seuls.map(o => b(o)).join("")}</div>` : ""}</div>`;
+    };
+
+    /* ---------- Gestes ---------- */
+    window.addEventListener("click", e => {
+        const t = e.target.closest && e.target.closest("[data-el]");
+        if (!t || t.disabled || !isEleve()) return;
+        const k = t.dataset.el, v = t.dataset.v, C = t.closest(".el-ce"), i = C ? ui.sp && ui.sp[C.dataset.k] || 0 : 0;
+        ui.sp = ui.sp || {};
+        if (k === "nav") { ui.elF = null; ui.boxFrom = "home"; ui.mi = null; go(v === "l" ? "eps" : v === "m" ? "perso" : "boite"); window.scrollTo(0, 0); }
+        else if (k === "pas") elVa(t, +v);
+        else if (k === "suiv") elVa(t, i + 1);
+        else if (k === "prec") { if (i) elVa(t, i - 1); else go("eps"); }
+        else if (k === "fam") { ui.elF = v || null; render(); window.scrollTo(0, 0); }
+        else if (k === "part") modal(elSecu(), "el-ms");
+        else if (k === "sec") { const st = secuState(), j = st.ok.indexOf(v); if (j >= 0) st.ok.splice(j, 1); else st.ok.push(v); if (st.ok.length === PSEC.length) pKnow().done.secu = todayKey(); persoSave(); t.setAttribute("aria-checked", String(j < 0)); }
+        else if (k === "parti") { const p = elProp(); closeModal(); if (!p || p.stop) return; ui.pPlan = pBuild(p); ui.pRun = null; go("pRun"); }
+    });
+    /* « Je suis prêt » : « Avant » se rouvrira au début ; s'il manque le plot de départ, l'étape s'affiche */
+    window.addEventListener("click", e => {
+        const t = e.target.closest && e.target.closest('[data-ce="pret"]'), m = t && isEleve() && ceMoi();
+        if (!m) return;
+        setTimeout(() => {
+            if (ui.view !== "epsAvant") { if (ui.sp) ui.sp[elCle(m, "av")] = 0; return; }
+            const b = [].slice.call(document.querySelectorAll(".el-ba button")).find(x => /départ/i.test(x.textContent));
+            if (b) elVa(b, +b.dataset.v);
+        }, 0);
+    }, true);
 
     render();
 })();
