@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.36 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.37 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2691,6 +2691,11 @@ body.ch-av #dock{display:none!important}body.ch-av #main{max-width:none!importan
 .el-ff .ce-l{margin-bottom:14px}.el-ff .ce-l .p{background:#F59A1B}
 .ce.el-e .ce-d>summary{line-height:1.35;padding:11px 0}
 .hc .el-v{margin-top:14px}
+.el-ba.seul{display:none}.el-bl+.el-bl{margin-top:20px}.el-st.duo.on{grid-template-columns:repeat(2,minmax(0,1fr));grid-gap:30px;gap:30px;min-height:0}.el-st.duo .el-im{position:relative;height:170px;border-radius:18px;overflow:hidden;margin-bottom:16px}
+.el-bl .ce-s,.el-bl .ce-q{border:0!important}.el-bl .ce-s h2,.el-bl .ce-q>h2,.el-bl>h2:first-child{font-size:25px;margin:0 0 10px}.el-st.duo textarea{min-height:88px}
+@media (max-width:699px){.el-st.duo .el-im{height:120px}.el-st.duo .el-c+.el-c{margin-top:22px}.el-bl .ce-s h2,.el-bl .ce-q>h2,.el-bl>h2:first-child{font-size:22px}}
+@media (min-width:700px){.el-ce .ce-bd{padding:9px 18px;border-bottom-width:4px;margin-bottom:10px}.el-ce .ce-bd img{width:52px;height:52px}.el-ce .ce-h{margin-bottom:6px;padding-bottom:0}.el-ce .ce-h h1{display:inline-block;margin-right:14px}.el-ce .ce-h p{display:inline-block}.el-ba{margin-bottom:6px}.el-c .ce-d{margin-top:4px}.el-c .ce-d>summary{min-height:40px;line-height:40px}.el-c .ce-s p,.el-c .ce-s li{font-size:18px}.el-c .ce-s li{margin:3px 0}.el-bl+.el-bl{margin-top:12px}.el-c .ce-pj{padding:8px}.el-pn{margin-top:12px}.el-st.duo .ce-b{min-height:54px}.el-st.duo .ce-q .ce-g.g4{grid-template-columns:repeat(4,minmax(0,1fr));grid-gap:8px;gap:8px}.el-st.duo .ce-q .g4 .ce-b{font-size:16px;padding:6px 2px}.el-st>.el-im{max-height:430px}}
+.el-dp{border-left:6px solid #F59A1B;background:#FDEBD0;border-radius:10px;padding:9px 14px;font-size:18px}.el-bl .ce-d .ce-s h2{display:none}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30922,7 +30927,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.36", date: "30 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.37", date: "30 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -44411,6 +44416,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         const b = document.querySelector(".dp-c.now");
         if (b) b.scrollIntoView({ block: "center" });
         toast("Choisis d'abord ton plot de départ.");
+        elDep();
     }, true);
     if (/^127\./.test(location.hostname)) { window.rgC9 = rgC; window.rlTous9 = rlTous; }
 
@@ -45418,12 +45424,38 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
             else if (cur) cur.x.push(x);
             else att.push(x);
         });
-        if (T.length < 2) return h;
+        if (!T.length) return h;
+        const G = elRegr(T, X, k);
         ui.sp = ui.sp || {};
-        const key = elCle(X.s, k), n = Math.max(0, Math.min(T.length - 1, ui.sp[key] || 0)), nom = t => { const y = EL_NO.find(z => z[0].test(t)); return y ? y[1] : t; }, O = x => x.outerHTML;
-        return `<div class="ce el-ce" data-k="${esc(key)}">${tete.map(O).join("")}<div class="el-ba">${T.map((t, i) => `<button data-el="pas" data-v="${i}" class="${i < n ? "ok" : ""}" ${i === n ? 'aria-current="step"' : ""} aria-label="Étape ${i + 1} : ${esc(nom(t.t))}"><i></i><span>${esc(nom(t.t))}</span></button>`).join("")}</div>
-      ${T.map((t, i) => { const m = EL_IM.find(z => z[0].test(t.t)); return `<div class="el-st ${m ? "" : "un"} ${i === n ? "on" : ""}">${m ? elImg(m[1], "") : ""}<div class="el-c">${t.x.map(O).join("").replace(/<i>\d+<\/i>/g, "")}</div></div>`; }).join("")}
-      <div class="el-pn"><button class="ce-b" data-el="prec">Retour</button><div class="el-su ${n < T.length - 1 ? "on" : ""}"><button class="ce-b v" data-el="suiv">Suivant : <span>${esc(n < T.length - 1 ? elMin(nom(T[n + 1].t)) : "")}</span></button></div><div class="el-fi ${n === T.length - 1 ? "on" : ""}">${fin.map(O).join("")}</div></div></div>`;
+        const key = elCle(X.s, k), n = Math.max(0, Math.min(G.length - 1, ui.sp[key] || 0)), O = x => x.outerHTML, B = t => `<div class="el-bl">${t.x.map(O).join("").replace(/<i>\d+<\/i>/g, "")}</div>`;
+        return `<div class="ce el-ce" data-k="${esc(key)}">${tete.map(O).join("")}<div class="el-ba ${G.length < 2 ? "seul" : ""}">${G.map((t, i) => `<button data-el="pas" data-v="${i}" class="${i < n ? "ok" : ""}" ${i === n ? 'aria-current="step"' : ""} aria-label="Étape ${i + 1} : ${esc(t.n)}"><i></i><span>${esc(t.n)}</span></button>`).join("")}</div>
+      ${G.map((t, i) => { const m = t.sans ? null : EL_IM.find(z => z[0].test(t.g[0].t)), im = m ? elImg(m[1], "") : ""; return `<div class="el-st ${t.duo ? "duo" : m ? "" : "un"} ${i === n ? "on" : ""}">${t.duo ? `<div class="el-c">${im}${t.g.slice(0, 1).map(B).join("")}</div><div class="el-c">${t.g.slice(1).map(B).join("")}</div>` : `${im}<div class="el-c">${t.g.map(B).join("")}</div>`}</div>`; }).join("")}
+      <div class="el-pn"><button class="ce-b" data-el="prec">Retour</button><div class="el-su ${n < G.length - 1 ? "on" : ""}"><button class="ce-b v" data-el="suiv">Suivant : <span>${esc(n < G.length - 1 ? elMin(G[n + 1].n) : "")}</span></button></div><div class="el-fi ${n === G.length - 1 ? "on" : ""}">${fin.map(O).join("")}</div></div></div>`;
+    }
+    /* Les étapes courtes sont réunies ; celles qui demandent un vrai choix ou de l'attention restent seules */
+    function elRegr(T, X, k) {
+        const R = T.slice(), nom = t => { const y = EL_NO.find(z => z[0].test(t)); return y ? y[1] : t; }, pr = r => { const i = R.findIndex(t => t && r.test(t.t)); if (i < 0) return null; const t = R[i]; R[i] = null; return t; }, G = [], un = t => ({ n: nom(t.t), g: [t] });
+        if (k === "av") {
+            const l = pr(/leçon$/i), o = pr(/^mon (objectif|projet)$/i), choix = ceCours(X.s).some(c => dpMode(c) === "choix"), d = pr(/^mon départ$/i), e = pr(/échauffement/i), b = pr(/surtout/i), lib = R.filter(Boolean);
+            const g = [l, o, choix ? null : d].filter(Boolean);
+            /* Plot déjà fixé : une ligne, le plan de la piste reste dessous */
+            if (d && !choix) {
+                const z = document.createElement("div"), tx = (x, i) => { const y = x.querySelectorAll("small,b")[i]; return y ? y.textContent.trim() : ""; };
+                z.innerHTML = `<p class="el-dp"><b>Mon départ.</b> ${[].slice.call(d.x[d.x.length - 1].querySelectorAll(".dp-c")).map(x => tx(x, 1) === "?" ? `${esc(tx(x, 0))} : ${esc(elMin(tx(x, 2)))}` : `${esc(tx(x, 0))} : <b>${esc(elMin(tx(x, 1)))}</b>`).join(" ; ")}.</p>${cePli("dep", "Voir sur la piste", d.x.map(x => x.outerHTML).join(""))}`;
+                d.x = [].slice.call(z.children);
+            }
+            if (g.length) G.push({ n: l && o ? "Leçon et " + o.t.toLowerCase().replace("mon ", "") : nom(g[0].t), g });
+            lib.forEach(t => G.push(un(t)));
+            if (d && choix) G.push(un(d));
+            if (e && b) G.push({ n: "Échauffement et but", g: [e, b], duo: 1 });
+            else if (e || b) G.push(un(e || b));
+            return G;
+        }
+        const ap = pr(/appris/i), av = pr(/aimé/i), nx = pr(/prochaine/i), b = [ap, av, nx].filter(Boolean);
+        if (ap && nx) { const pl = nx.x.filter(x => x.dataset && x.dataset.jd === "cepl"); nx.x = nx.x.filter(x => pl.indexOf(x) < 0); ap.x = ap.x.concat(pl); }
+        R.filter(Boolean).forEach(t => G.push(un(t)));
+        if (b.length) G.push({ n: "Mon bilan", g: b, duo: b.length > 1, sans: b.length > 1 });
+        return G;
     }
     const elMin = t => t.charAt(0).toLowerCase() + t.slice(1);
     function elVa(b, n) {
@@ -45522,16 +45554,13 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         else if (k === "sec") { const st = secuState(), j = st.ok.indexOf(v); if (j >= 0) st.ok.splice(j, 1); else st.ok.push(v); if (st.ok.length === PSEC.length) pKnow().done.secu = todayKey(); persoSave(); t.setAttribute("aria-checked", String(j < 0)); }
         else if (k === "parti") { const p = elProp(); closeModal(); if (!p || p.stop) return; ui.pPlan = pBuild(p); ui.pRun = null; go("pRun"); }
     });
-    /* « Je suis prêt » : « Avant » se rouvrira au début ; s'il manque le plot de départ, l'étape s'affiche */
-    window.addEventListener("click", e => {
-        const t = e.target.closest && e.target.closest('[data-ce="pret"]'), m = t && isEleve() && ceMoi();
-        if (!m) return;
-        setTimeout(() => {
-            if (ui.view !== "epsAvant") { if (ui.sp) ui.sp[elCle(m, "av")] = 0; return; }
-            const b = [].slice.call(document.querySelectorAll(".el-ba button")).find(x => /départ/i.test(x.textContent));
-            if (b) elVa(b, +b.dataset.v);
-        }, 0);
-    }, true);
+    /* « Je suis prêt » : la prochaine fois, « Avant » se rouvre au début */
+    window.addEventListener("click", e => { const t = e.target.closest && e.target.closest('[data-ce="pret"]'), m = t && isEleve() && ceMoi(); if (m) setTimeout(() => { if (ui.view !== "epsAvant" && ui.sp) ui.sp[elCle(m, "av")] = 0; }, 0); }, true);
+    /* Plot de départ manquant : l'étape s'affiche */
+    function elDep() {
+        const P = [].slice.call(document.querySelectorAll(".el-st")), i = P.findIndex(x => [].slice.call(x.querySelectorAll("h2")).some(y => /départ/i.test(y.textContent)));
+        if (i >= 0) elVa(P[i], i);
+    }
 
     render();
 })();
