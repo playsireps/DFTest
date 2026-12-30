@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.29 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.30 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2516,6 +2516,18 @@ body.ch-av #dock{display:none!important}body.ch-av #main{max-width:none!importan
 @media (max-width:640px){.ch-hd,.ch-co.pl{grid-template-columns:minmax(0,1fr)}.ch-t .btn{margin:6px 6px 0 0!important;font-size:15.5px;padding:0 11px}body.ch-av #main{width:100%;min-width:0}.ch-av .animer-head{max-width:calc(100vw - 20px)}}
 .ch-hd .ch-k.w p{margin-top:8px}.hc #dock .dk-chrono .btn{border:2px solid #fff!important}
 @media (max-width:640px){body.ch-av .ah-cs{max-width:calc(100vw - 24px);overflow-x:auto;-webkit-overflow-scrolling:touch}}
+
+/* Plot de départ */
+.rg-sg.d5{grid-template-columns:repeat(6,1fr)}.rg-sg.d5 button{grid-column:span 2}.rg-sg.d5 button:nth-child(n+4){grid-column:span 3;border-top:2px solid #07346D!important}.nt .rg-sg.d5 button:nth-child(4){border-left:0}
+.dp-m{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;margin:4px 0 9px;font-size:16px}.dp-w{margin:0 0 8px;background:#FDEBD0;color:#5E3300;border-radius:9px;padding:7px 12px;font-size:15.5px}
+.dp-el{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-gap:18px;gap:18px;-webkit-align-items:center;align-items:center}.dp-el .dep-trk svg,.dp-c .dep-trk svg{width:100%;height:auto;display:block}.dp-b{display:grid;grid-template-columns:repeat(2,1fr);grid-gap:9px;gap:9px}.dp-b button{border:2px solid #C3CFDC;border-radius:12px;background:#fff;color:#07346D;min-height:58px;margin:0;padding:4px 8px;font-size:18px;line-height:1.15}.dp-b small{display:block;font-size:14.5px;color:#41546B;font-weight:500}.dp-b button[aria-pressed=true]{border-color:#256F16;background:#EAF6DC;box-shadow:inset 0 0 0 1px #256F16}.dp-b button:disabled{opacity:.5}
+.dp-g{display:grid;grid-gap:10px;gap:10px}.dp-g.g2{grid-template-columns:1fr 1fr}.dp-c{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;width:100%;border:2px solid #C3CFDC;border-radius:13px;background:#fff;color:#0B2447;padding:10px 14px;text-align:left;margin:0;font-size:16px;min-height:76px;box-sizing:border-box}button.dp-c{border-color:#0A62C4}.dp-c.now{border-color:#F59A1B;background:#FFF9EF}.dp-c span>small,.dp-c span>b{display:block}.dp-c span>small{font-size:15.5px;color:#41546B;line-height:1.3}.dp-c span>b{font-size:24px;color:#07346D;line-height:1.2}.dp-c .dep-trk{width:46%;max-width:240px;-webkit-flex:none;flex:none;margin-left:10px}
+.ch-pg{display:grid;grid-template-columns:repeat(4,1fr);grid-gap:11px;gap:11px;margin-bottom:10px;-webkit-align-items:start;align-items:start}.ch-pg .ch-k h2{font-size:18px}
+@media (max-width:640px){.dp-el,.dp-g.g2,.ch-pg{grid-template-columns:minmax(0,1fr)}}@media (min-width:641px) and (max-width:899px){.ch-pg{grid-template-columns:repeat(3,1fr)}.dp-g.g2{grid-template-columns:1fr}}
+.hc .dp-el *,.hc .dp-c,.hc .dp-c *{color:#000!important;border-color:#000!important}.hc .dp-b button[aria-pressed=true],.hc .dp-b button[aria-pressed=true] *{background:#000!important;color:#fff!important}
+.dp-t{display:block;font-size:16.5px;font-weight:600;color:#41546B}.dp-i{font-style:normal;margin-left:8px;width:52px;white-space:nowrap;color:#41546B;font-size:15px}
+.an-n .an-l{font-size:12.5px;letter-spacing:-.4px}
+.dp-svg{width:100%;height:auto;display:block;max-height:330px}.dp-c .dp-mi{width:190px;-webkit-flex:none;flex:none;margin-left:12px}.dp-g.g2 .dp-mi{width:150px}.hc .dp-svg path{stroke:#000}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -30747,7 +30759,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.29", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.30", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -41641,7 +41653,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         const suite = !lib || X.pv || D.okP;
         let n = 0;
         return `<div class="ce">${ceTete("Avant", s)}${ceFerme()}${pas("Ma leçon", "", lec)}${lib}${suite ? `
-      ${pj.length ? pas(choix || imposed() ? "Mon projet" : "Mon objectif", choix ? ceTag(manque ? "now" : "ok", manque ? "À choisir" : "Fait") : "", `<div class="ce-g ${pj.length > 2 ? "g3" : "g2"}">${pj.map(x => x.h).join("")}</div>${choix ? `<p class="s">Touche une course pour ${manque ? "choisir" : "changer"} ton projet.</p>` : ""}`, choix && !manque) : ""}${ech}
+      ${pj.length ? pas(choix || imposed() ? "Mon projet" : "Mon objectif", choix ? ceTag(manque ? "now" : "ok", manque ? "À choisir" : "Fait") : "", `<div class="ce-g ${pj.length > 2 ? "g3" : "g2"}">${pj.map(x => x.h).join("")}</div>${choix ? `<p class="s">Touche une course pour ${manque ? "choisir" : "changer"} ton projet.</p>` : ""}`, choix && !manque) : ""}${(x => x ? pas("Mon départ", x.tag, x.h, x.ok) : "")(ceLibreCrs() ? null : dpAvant(s, C, X.pv))}${ech}
       ${o.on && o.fc ? cePli("fc", "Mes fréquences cardiaques", X.pv ? "<p>FC de repos, après l'échauffement, maximale.</p>" : cnFcHtml(s, D)) : ""}
       ${o.on ? `<h2>Aujourd'hui, je veux surtout…</h2><div class="ce-g g3">${EPS_INT.map((t, j) => `<button class="ce-b" data-ce="set" data-p="q|int" data-v="${j}" aria-pressed="${q.int === j}">${esc(t)}</button>`).join("")}</div>${X.pv ? "" : cePli("int", "Le dire avec mes mots", qText(s.id, "intT", "Aujourd'hui, je veux surtout…"))}` : ""}
       <button class="ce-b v" data-ce="pret">Je suis prêt</button>` : `<p class="ce-lock">La suite s'affiche quand ta préparation est validée.</p>`}</div>`.replace(/<i>@@<\/i>/g, () => `<i>${++n}</i>`);
@@ -42554,6 +42566,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
             const d = depCfg(), o = { mode: d.mode }, eq = {}, st = {};
             if (d.mode !== "commun") Object.keys(d.eq).forEach(e => { if (+d.eq[e]) eq[e] = +d.eq[e]; });
             if (d.mode === "eleve") cls().students.forEach(s => { if (d.st[s.id] != null && +d.st[s.id] !== (eq[s.equipe || ""] || 0)) st[s.id] = +d.st[s.id]; });
+            if (d.mode === "choix") o.max = dpMax(d);
             if (Object.keys(eq).length) o.eq = eq;
             if (Object.keys(st).length) o.st = st;
             D[c.id] = o;
@@ -42650,9 +42663,9 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         const lieu = bal ? rgSeg([["1", "Couloir, aller et retour"], ["0", "Piste ovale"]], coul ? "1" : "0", v => `id="rgl${v}" data-action="jx" data-k="rgAr" data-v="${v}"`) : "";
         if (coul) return lieu + `<p class="rg-h">Tous partent de la même ligne. La balise de chaque élève est calculée avec sa VMA et le % visé. À chaque signal, il est à la balise, puis au départ, et ainsi de suite.</p>@ar`;
         const K = eq ? teamsList().map(e => ({ k: "e:" + e, l: e || "Sans équipe", c: teamColor(e), v: +D.eq[e] || 0 })) : D.mode === "eleve" ? sortStudents(runners(), "prenom").map(s => ({ k: "s:" + s.id, l: afNoms()[s.id], c: teamColor(s.equipe), v: depOf(s) })) : [];
-        return lieu + rgSeg([["commun", "Commun"], ["equipe", "Par équipe"], ["eleve", "Par élève"]], D.mode, v => `id="rgd-${v}" data-action="depMode" data-v="${v}"`)
-            + (D.mode === "commun" ? `<p class="rg-h">Tous les élèves partent du plot 0.</p>` : `<p class="rg-h">Touchez ${eq ? "une équipe" : "un élève"}, puis son plot de départ. Vous pouvez aussi ${eq ? "la" : "le"} faire glisser.</p><div class="dep-chips">${K.map(x => `<button class="dep-chip ${sel === x.k ? "on" : ""}" data-action="depSel" data-k="${esc(x.k)}" data-dep="${esc(x.k)}" style="--tc:${x.c}">${esc(x.l)} <b>${x.v}</b></button>`).join("")}<button class="linkbtn" data-action="depReset">Tous au plot 0</button></div>`)
-            + `<div class="dep-trk">${trackSvg({ markers: D.mode === "commun" ? [] : depMarkers(), pick: D.mode !== "commun" })}</div>@tab`;
+        return lieu + rgSeg([["commun", "Commun"], ["equipe", "Par équipe"], ["eleve", "Par élève"], ["choix", "Choisi par l'élève"], ["calcul", "Calculé"]], D.mode, v => `id="rgd-${v}" data-action="depMode" data-v="${v}"`).replace("rg-sg", "rg-sg d5")
+            + (D.mode === "commun" ? `<p class="rg-h">Tous les élèves partent du plot 0.</p>` : D.mode === "choix" || D.mode === "calcul" ? dpBloc(c, D) : `<p class="rg-h">Touchez ${eq ? "une équipe" : "un élève"}, puis son plot de départ. Vous pouvez aussi ${eq ? "la" : "le"} faire glisser.</p><div class="dep-chips">${K.map(x => `<button class="dep-chip ${sel === x.k ? "on" : ""}" data-action="depSel" data-k="${esc(x.k)}" data-dep="${esc(x.k)}" style="--tc:${x.c}">${esc(x.l)} <b>${x.v}</b></button>`).join("")}<button class="linkbtn" data-action="depReset">Tous au plot 0</button></div>`)
+            + `<div class="dep-trk">${trackSvg({ markers: D.mode === "commun" ? [] : depMarkers(), pick: D.mode === "equipe" || eq || D.mode === "eleve" })}</div>@tab`;
     }
     function rgPage(p, i) {
         let c = rgIt(ui.jc);
@@ -43019,7 +43032,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
       ${isBal() ? "" : `<h3>Temps de passage</h3><div class="rg-sg n3">${[["ess", "Essentiel"], ["int", "Intermédiaire"], ["exp", "Expert"]].map(x => `<button data-action="cmode" data-v="${x[0]}" aria-pressed="${cMode() === x[0]}">${x[1]}</button>`).join("")}</div>`}
       <div class="an-cks">${penOn() ? ck("fl", o.fl, "Marche, arrêt et allure sur chaque tuile") : ""}${!d && !isBal() ? ck("tr", o.tr, "« +1 tour » aussi pendant la récupération") : ""}${d ? ck("tri", o.tri !== "nom", "Ranger par ordre d'arrivée attendu", "Sinon, par ordre alphabétique") : ""}${ck("prog", o.prog, "Programme et piliers au-dessus des élèves")}</div>
       ${X.length ? `<h3>Courses hors de la leçon</h3><div class="ob-rp">${X.map(c => `<button class="btn ghost" data-action="selCourse" data-id="${c.id}">${esc(c.name)}</button>`).join("")}</div>` : ""}
-      <h3>Autres</h3><div class="ob-rp">${dgUseful() ? `<button class="btn ghost" data-action="dgOpen">Modifier les groupes</button>` : ""}${d || isBal() ? "" : `<button class="btn ghost" data-action="cntOpen">Tours, plots, points affichés</button>`}${chM(foMaitre()) === "fo" || chM(foMaitre()) === "li" ? `<button class="btn ghost" data-action="jx" data-k="chVoir">Choix des élèves</button>` : ""}<button class="btn ghost" data-action="jx" data-k="rv">QR code des résultats</button><button class="btn ghost" data-action="legend">Légende</button><button class="btn ghost" data-action="hcToggle">Fort contraste</button></div></div>`, "jx-modal");
+      <h3>Autres</h3><div class="ob-rp">${dgUseful() ? `<button class="btn ghost" data-action="dgOpen">Modifier les groupes</button>` : ""}${d || isBal() ? "" : `<button class="btn ghost" data-action="cntOpen">Tours, plots, points affichés</button>`}${chK(foMaitre()) ? `<button class="btn ghost" data-action="jx" data-k="chVoir">Choix des élèves</button>` : ""}<button class="btn ghost" data-action="jx" data-k="rv">QR code des résultats</button><button class="btn ghost" data-action="legend">Légende</button><button class="btn ghost" data-action="hcToggle">Fort contraste</button></div></div>`, "jx-modal");
     }
     window.addEventListener("click", e => {
         const t = e.target.closest && e.target.closest(".an-af [data-action]");
@@ -43385,15 +43398,19 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
 
     /* ---------- 2. L'élève choisit ---------- */
     const foEc = (s, x, p) => { const q = x.periods[0], n = x.periods.length, v = +s.vma, f = formeO(s.id); if (!v) return ["VMA à renseigner", ""]; if (x.type === "dist") { const t = q.dist / (v * (p - f) / 100 / 3.6), l = S.settings.trackLen; return [`${mmss(t)}${n > 1 ? " par course" : ""}`, l && l < q.dist ? `un tour en ${mmss(t * l / q.dist)}` : ""]; } const u = x.periods.every(y => y.dur === q.dur), k = x.periods.map(y => roundPl(plotsIn(v, p - f, y.dur))); return [u ? `${fp(k[0])} plots${n > 1 ? " par série" : ""}` : k.map(fp).join(", ") + " plots", `un plot en ${fmt(S.settings.plotDist / (v * (p - f) / 100 / 3.6), 0)} s`]; };
-    function chOuvre(sid, m) {
-        const q = chRep(sid, m);
+    function chOuvre(sid, m, dp) {
+        const q = chRep(sid, m), dq = dpRep(sid, m);
+        if (dp || (chM(m) !== "fo" && chM(m) !== "li")) { ui.chE = { sid, m: m.id, dp: 1, d: dq ? dq.d : null }; return; }
         ui.chE = chM(m) === "fo" ? { sid, m: m.id, f: q ? q.f : "", p: q ? q.p : null } : { sid, m: m.id, B: liBlocs(q && q.l ? q.l : liMod(m)) };
+        ui.chE.d = dq ? dq.d : null;
     }
     const chAtt = (s, x) => withCourse(x.id, () => { const A = ctAtt(s, 0); return A.min == null ? { min: 85, max: 85 } : A; });
     function chEdit(s, m) {
         const E = ui.chE, prof = isProf(), je = prof ? "" : "Je ", v = +s.vma;
         const tete = `<div class="ch-t"><div><h1>${prof ? esc(chN(s)) : esc(m.name)}</h1><p>${prof ? esc(m.name) : `${esc(chN(s))}${v ? `, VMA ${fmt(v)} km/h` : ", VMA à demander à ton enseignant"}`}</p></div><button class="btn" data-che="non">${prof ? "Retour aux groupes" : "Retour"}</button></div>`;
         const pas = (n, t) => `<h2 class="ch-n"><i>${n}</i>${t}</h2>`;
+        const dpx = dpMode(m) === "choix", dp = n => dpx ? pas(n, je ? "Je choisis mon plot de départ" : "Plot de départ") + dpPlan(s, m, E.d) : "", dOk = !dpx || E.d != null;
+        if (E.dp) return `<div class="ch-e">${tete}${pas(1, je ? "Je choisis mon plot de départ" : "Plot de départ")}${dpPlan(s, m, E.d)}<div class="ch-f"><div><span>${prof ? "Départ" : "Mon départ"}</span><b>${E.d == null ? "Touche un plot" : dpNom(E.d)}</b></div>${chOk(E.d != null)}</div></div>`;
         if (chM(m) === "fo") {
             const F = foFam(m), x = F.find(c => foLet(c) === E.f), A = x && chAtt(s, x), im = imposed();
             let al = "";
@@ -43403,8 +43420,8 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
                 al = pas(2, je ? "Je choisis mon allure" : "Allure") + `<div class="ch-g n${L.length}">${L.map(p => `<button class="ch-c" data-che="p" data-v="${p}" aria-pressed="${E.p === p}"><b>${p} %</b><span><strong>${foEc(s, x, p)[0]}</strong><br>${foEc(s, x, p)[1]}</span></button>`).join("")}</div><p class="ch-au">Une autre allure ? <button class="btn" data-che="d" data-v="-1" aria-label="Moins vite">−</button> <b>${E.p != null ? E.p + " %" : "–"}</b> <button class="btn" data-che="d" data-v="1" aria-label="Plus vite">+</button></p>${E.p != null && (E.p < A.min || E.p > A.max) ? `<p class="ch-av1"><b>${E.p > A.max ? "Au-dessus" : "En dessous"} de l'attendu (${plA(A)} %).</b> ${prof ? "" : "Tu peux le garder, mais ton enseignant devra être d'accord."}</p>` : ""}`;
             }
             const p = x ? im ? Math.round((A.min + A.max) / 2) : E.p : null, ok = x && p != null;
-            return `<div class="ch-e">${tete}${pas(1, je ? "Je choisis ma formule" : "Formule")}<div class="ch-g n${F.length}">${F.map(c => `<button class="ch-c" data-che="f" data-v="${foLet(c)}" aria-pressed="${E.f === foLet(c)}"><b>${chTit(c)}</b><span>${chRec(c)}</span>${chBar(c)}<span><strong>${rgDurF(c).env ? "environ " : ""}${rgMn(rgDurF(c).s)}</strong> en tout<br>attendu : ${plA(chAtt(s, c))} % de VMA</span></button>`).join("")}</div>${al}
-      <div class="ch-f"><div><span>${prof ? "Projet" : "Mon projet"}</span><b>${ok ? `${chTit(x)} à ${p} %${v ? ", " + foEc(s, x, p)[0] : ""}` : x ? "Choisis ton allure" : "Choisis ta formule"}</b></div>${chOk(ok)}</div></div>`;
+            return `<div class="ch-e">${tete}${pas(1, je ? "Je choisis ma formule" : "Formule")}<div class="ch-g n${F.length}">${F.map(c => `<button class="ch-c" data-che="f" data-v="${foLet(c)}" aria-pressed="${E.f === foLet(c)}"><b>${chTit(c)}</b><span>${chRec(c)}</span>${chBar(c)}<span><strong>${rgDurF(c).env ? "environ " : ""}${rgMn(rgDurF(c).s)}</strong> en tout<br>attendu : ${plA(chAtt(s, c))} % de VMA</span></button>`).join("")}</div>${al}${x ? dp(im ? 2 : 3) : ""}
+      <div class="ch-f"><div><span>${prof ? "Projet" : "Mon projet"}</span><b>${ok ? `${chTit(x)} à ${p} %${v ? ", " + foEc(s, x, p)[0] : ""}` : x ? "Choisis ton allure" : "Choisis ta formule"}${ok && dpx ? E.d == null ? `<small class="dp-t">Choisis ton plot de départ</small>` : `<small class="dp-t">Départ : ${dpNom(E.d).toLowerCase()}</small>` : ""}</b></div>${chOk(ok && dOk)}</div></div>`;
         }
         /* choix libre, à la balise */
         const o = m.ch, T = liT(m), u = liU(m), N = m.periods.length, L = liVers(E.B, o.r), pb = liPb(m, L), run = L.filter(Boolean).length, rest = N - L.length, st = (k, i, moins, val, sous, plus) => `<div class="ch-s"><button data-che="${k}" data-i="${i}" data-v="-1" ${moins ? "" : "disabled"} aria-label="Moins, bloc ${i + 1}">−</button><div><b>${val}</b><small>${sous}</small></div><button data-che="${k}" data-i="${i}" data-v="1" ${plus ? "" : "disabled"} aria-label="Plus, bloc ${i + 1}">+</button></div>`;
@@ -43413,8 +43430,8 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         return `<div class="ch-e">${tete}<h2>${je ? "Je construis ma course" : "Course"} <small>${N} signaux, ${T === 60 ? "un par minute" : "un toutes les " + rgMn(T)}</small></h2>
       ${E.B.map((b, i) => `${i ? `<div class="ch-r"><b>Récupération ${rgMn(o.r * T)}</b>${m.ar ? " au départ" : ""}<button class="linkbtn" data-che="ote" data-i="${i}">Retirer le bloc ${i + 1}</button></div>` : ""}<div class="ch-b" style="border-left-color:${liCo(b.p)}"><b>Bloc ${i + 1}</b>${st("n", i, b.n - u >= b0, rgMn(b.n * T), m.ar ? `${b.n / 2} aller-retour${b.n > 2 ? "s" : ""}` : `${b.n} signa${b.n > 1 ? "ux" : "l"}`, b.n + u <= b1 && rest >= u && run + u <= tm)}${st("a", i, b.p - 5 >= o.a[0], b.p + " %", "de " + (prof ? "sa" : "ma") + " VMA", b.p + 5 <= o.a[1])}<div class="ch-d"><small>${m.ar ? (prof ? "Balise" : "Ma balise") : "Par signal"}</small><b>${v ? m.ar ? Math.round(liM(s, m, b.p) / 5) * 5 + " m" : fp(liM(s, m, b.p) / S.settings.plotDist) + " plots" : "VMA ?"}</b></div></div>`).join("")}
       <p class="ch-pl"><button class="btn" data-che="plus" ${plein || trop ? "disabled" : ""}>Ajouter un bloc</button> ${plein ? `${prof ? "Les" : "Tes"} ${N} signaux sont remplis. ${prof ? "Raccourcissez" : "Raccourcis"} un bloc pour en ajouter un.` : trop ? `Le maximum est de ${rgMn(o.t[1] * 60)} de course.` : ""}</p>
-      <div class="ch-l"><p><b>${prof ? "Sa" : "Ma"} course, signal par signal</b><span class="${pb ? "no" : ""}">${pb ? esc(pb[1].charAt(0).toUpperCase() + pb[1].slice(1)) : `${rgMn(run * T)} de course, dans les limites`}</span></p>${liBande(L, N, 1)}<div class="li-n">${m.periods.map((_, i) => `<span>${N <= 16 || i % 5 === 4 || !i ? i + 1 : ""}</span>`).join("")}</div></div>
-      <div class="ch-f"><div><span>${prof ? "Projet" : "Mon projet"}</span><b>${E.B.map(b => `${rgMn(b.n * T)} à ${b.p} %`).join(", puis ")}${v ? `, ${fmt(dist, 0)} m` : ""}</b></div>${chOk(!pb || prof)}</div></div>`;
+      <div class="ch-l"><p><b>${prof ? "Sa" : "Ma"} course, signal par signal</b><span class="${pb ? "no" : ""}">${pb ? esc(pb[1].charAt(0).toUpperCase() + pb[1].slice(1)) : `${rgMn(run * T)} de course, dans les limites`}</span></p>${liBande(L, N, 1)}<div class="li-n">${m.periods.map((_, i) => `<span>${N <= 16 || i % 5 === 4 || !i ? i + 1 : ""}</span>`).join("")}</div></div>${dpx ? `<h2>${je ? "Je choisis mon plot de départ" : "Plot de départ"}</h2>${dpPlan(s, m, E.d)}` : ""}
+      <div class="ch-f"><div><span>${prof ? "Projet" : "Mon projet"}</span><b>${E.B.map(b => `${rgMn(b.n * T)} à ${b.p} %`).join(", puis ")}${v ? `, ${fmt(dist, 0)} m` : ""}${dpx ? `<small class="dp-t">${E.d == null ? "Choisis ton plot de départ" : "Départ : " + dpNom(E.d).toLowerCase()}</small>` : ""}</b></div>${chOk((!pb || prof) && dOk)}</div></div>`;
     }
     const chOk = ok => isProf() ? `<button class="btn green" data-che="ok" ${ok ? "" : "disabled"}>Enregistrer</button>` : `<div class="ch-ok">${runners().length > 1 ? `<button class="btn" data-che="suiv" ${ok ? "" : "disabled"}>Valider, élève suivant</button>` : ""}<button class="btn green" data-che="ok" ${ok ? "" : "disabled"}>Je valide et je montre mon QR code</button></div>`;
     window.addEventListener("click", e => {
@@ -43433,16 +43450,18 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         else if (k === "ote") E.B.splice(+t.dataset.i, 1);
         else if (k === "plus") E.B.push({ n: Math.max(liU(m), Math.ceil(liSig(m, o.b[0]) / liU(m)) * liU(m)), p: E.B[E.B.length - 1].p });
         else if (k === "ok" || k === "suiv") {
-            const q = { ts: Date.now() };
+            const q = { ts: Date.now() }, eDp = E.dp;
+            if (E.d != null) dpGarde(E.sid, m, E.d);
             if (isProf()) { const a = chRep(E.sid, m); q.ts = a ? a.ts : 0; q.pr = 1; }
-            if (chM(m) === "fo") { const x = foFam(m).find(c => foLet(c) === E.f), A = chAtt(s, x); q.f = E.f; q.p = imposed() ? Math.round((A.min + A.max) / 2) : E.p; }
+            if (eDp) { }
+            else if (chM(m) === "fo") { const x = foFam(m).find(c => foLet(c) === E.f), A = chAtt(s, x); q.f = E.f; q.p = imposed() ? Math.round((A.min + A.max) / 2) : E.p; }
             else q.l = liVers(E.B, o.r);
             if (isProf()) q.ok = 1;
-            chGarde(E.sid, m, q);
+            if (!eDp) chGarde(E.sid, m, q);
             ui.chE = null;
             if (isProf()) return render();
-            toast("✓ Ton choix est enregistré.");
-            if (k === "suiv") { const L = chEl().filter(x => runners().indexOf(x) >= 0), n = L[L.findIndex(x => x.id === E.sid) + 1]; ui.pjMe = null; ui.ceRet = null; if (n) { ui.pjMe = n.id; chOuvre(n.id, m); } render(); return window.scrollTo(0, 0); }
+            { const y = foPour(m, s), k9 = dpMode(y); toast("✓ Ton choix est enregistré." + (k9 && k9 !== "commun" ? ` Départ : ${dpNom(withCourse(y.id, () => depOf(s))).toLowerCase()}.` : "")); }
+            if (k === "suiv") { const L = chEl().filter(x => runners().indexOf(x) >= 0), n = L[L.findIndex(x => x.id === E.sid) + 1]; ui.pjMe = null; ui.ceRet = null; if (n) { ui.pjMe = n.id; chOuvre(n.id, m, eDp); } render(); return window.scrollTo(0, 0); }
             ui.pjMe = null;
             return go("send");
         }
@@ -43452,6 +43471,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     const renderPjEleveF = renderPjEleve;
     renderPjEleve = function () {
         const m = foMaitre(), k = chM(m), s = ui.pjMe && elO(ui.pjMe);
+        if (isEleve() && s && ui.chE && ui.chE.dp && ui.chE.sid === s.id && ui.chE.m === m.id) { $("#main").innerHTML = chEdit(s, m); return; }
         if (!isEleve() || (k !== "fo" && k !== "li")) return renderPjEleveF();
         if (!s) { ui.chE = null; $("#main").innerHTML = `<div class="ch-e"><div class="ch-t"><div><h1>${esc(m.name)}</h1><p>Touche ton prénom pour choisir ta course.</p></div><button class="btn" data-action="go" data-view="eps">Retour</button></div><div class="ch-q">${sortStudents(runners(), "prenom").map(x => { const q = chRep(x.id, m); return `<button class="btn" data-che="qui" data-sid="${x.id}" style="--tc:${teamColor(x.equipe)}"><b>${esc(chN(x))}</b><small>${q ? chTxt(q, m) : "à choisir"}</small></button>`; }).join("")}</div></div>`; return; }
         if (!ui.chE || ui.chE.sid !== s.id || ui.chE.m !== m.id) chOuvre(s.id, m);
@@ -43471,12 +43491,13 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     seancePacket = function (t) {
         const p = seancePacketG(t), C = {}, F = {}, D = chD(null, p.ld), o = {};
         S.settings.courses.forEach(c => { if (c.ch) C[c.id] = c.ch; if (c.fo && foFam(c).length) F[c.id] = [c.fo, c.fl]; });
+        if (!Object.keys(C).length && S.settings.courses.some(c => dpMode(c) === "choix")) { Object.keys(D).forEach(id => { if (!t || teamKey((elO(id) || {}).equipe) === t) o[id] = D[id]; }); p.chx = o; }
         if (Object.keys(C).length) { p.set.ch = C; p.set.fo = F; Object.keys(D).forEach(id => { if (!t || teamKey((elO(id) || {}).equipe) === t) o[id] = D[id]; }); p.chx = o; }
         /* une formule qui n'est plus proposée ne part pas */
         p.set.courses = p.set.courses.filter(c => { const x = rgC(c.id); return !x || !x.fo || F[c.id] || c.id === p.cur; });
         return p;
     };
-    const chMele = (k, d, o) => { const D = chD(k, d), n = {}; Object.keys(o || {}).forEach(sid => { if (!k.students.some(s => s.id === sid)) return; D[sid] = D[sid] || {}; Object.keys(o[sid]).forEach(mid => { const q = o[sid][mid], a = D[sid][mid]; if (rgC(mid) && q && (!a || (q.ts || 0) >= (a.ts || 0))) { if (isProf()) { delete q.ok; delete q.pr; if (a && a.ok && (a.ts || 0) === (q.ts || 0)) return; } D[sid][mid] = q; n[sid] = 1; } }); }); return Object.keys(n); };
+    const chMele = (k, d, o) => { const D = chD(k, d), n = {}; Object.keys(o || {}).forEach(sid => { if (!k.students.some(s => s.id === sid)) return; D[sid] = D[sid] || {}; Object.keys(o[sid]).forEach(mid => { const q = o[sid][mid], a = D[sid][mid]; if (rgC(mid.replace(/^d\|/, "")) && q && (!a || (q.ts || 0) >= (a.ts || 0))) { if (isProf()) { delete q.ok; delete q.pr; if (a && a.ok && (a.ts || 0) === (q.ts || 0)) return; } D[sid][mid] = q; n[sid] = 1; } }); }); return Object.keys(n); };
     const chPoseTout = k => S.settings.courses.forEach(c => { if (chM(c) && (!isProf() || chLibreIdle(c, k))) chPose(c, k); });
     const applySeanceG = applySeance;
     applySeance = function (p) {
@@ -43541,9 +43562,11 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
 
     /* ---------- 3. Avant le départ : les choix reçus ---------- */
     const chCh = m => foFam(m).length ? foTous(m) : [m];
-    const chAvOn = () => { if (!anOn()) return false; const m = foMaitre(), k = chM(m); return (k === "fo" || k === "li") && !(ui.chVu || {})[m.id + dayKey()] && chCh(m).every(c => raceFor(cls(), c.id).chrono.status === "idle"); };
+    const chK = m => { const k = chM(m); return k === "fo" || k === "li" ? k : !m.of && dpMode(m) === "choix" ? "dp" : ""; };
+    const chAvOn = () => { if (!anOn()) return false; const m = foMaitre(), k = chK(m); return k && !(ui.chVu || {})[m.id + dayKey()] && chCh(m).every(c => raceFor(cls(), c.id).chrono.status === "idle"); };
     function chPbs(m) {
         const L = [];
+        if (chK(m) === "dp") return L;
         chEl().forEach(s => {
             const q = chRep(s.id, m);
             if (!q || q.ok) return;
@@ -43553,16 +43576,21 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         return L;
     }
     function chListe(m) {
-        const E = chEl(), sans = E.filter(s => !chRep(s.id, m)), B = chPbs(m), pb = {}, n = E.length - sans.length;
+        const E = chEl(), rep = s => chK(m) === "dp" ? dpRep(s.id, m) : chRep(s.id, m), sans = E.filter(s => !rep(s)), dpx = dpMode(m) === "choix", dpS = s => { const q = dpx && dpRep(s.id, m); return q ? ", " + (q.d ? "plot " + q.d : "départ") : ""; }, B = chPbs(m), pb = {}, n = E.length - sans.length;
         B.forEach(x => { pb[x.s.id] = 1; });
         const p = (s, d, c) => `<button class="ch-p ${c || ""}${pb[s.id] ? " w" : ""}" data-che="qui" data-sid="${s.id}" style="--tc:${teamColor(s.equipe)}"><b>${esc(chN(s))}</b>${d}</button>`;
-        const alerte = B.length ? `<div class="ch-k w"><h2>À vérifier (${B.length})</h2>${B.slice(0, 4).map(x => `<p><b>${esc(chN(x.s))}</b> ${esc(x.t)}.</p><div class="ch-2"><button class="btn" data-action="jx" data-k="chAc" data-v="${x.s.id}">Accepter</button>${x.b != null ? `<button class="btn" data-action="jx" data-k="chMet" data-v="${x.s.id}" data-p="${x.b}">Mettre ${x.b} %</button>` : ""}</div>`).join("")}${B.length > 4 ? `<p>Et ${B.length - 4} autre${B.length > 5 ? "s" : ""}, en orange.</p>` : ""}</div>` : "";
+        const alerte = B.length ? `<div class="ch-k w"><h2>À vérifier (${B.length})</h2>${B.slice(0, 4).map(x => `<p><b>${esc(chN(x.s))}</b> ${esc(x.t)}.</p><div class="ch-2"><button class="btn" data-action="jx" data-k="chAc" data-v="${x.s.id}">Accepter</button>${x.b != null ? `<button class="btn" data-action="jx" data-k="chMet" data-v="${x.s.id}" data-p="${x.b}">Mettre ${x.b} %</button>` : ""}</div>`).join("")}${B.length > 4 ? `<p>Et ${B.length - 4} autre${B.length > 5 ? "s" : ""}, en orange.</p>` : ""}</div>` : "", surc = dpAlerte(m);
         const tete = `<p class="ch-s1"><b>${n} élève${n > 1 ? "s" : ""} sur ${E.length}</b> ${n > 1 ? "ont" : "a"} répondu. <span>Touchez un élève pour changer son choix.</span></p>`;
+        if (chK(m) === "dp") {
+            const T = {};
+            E.forEach(s => { const q = rep(s); if (q) (T[q.d] = T[q.d] || []).push(s); });
+            return tete + (sans.length || surc ? `<div class="ch-hd">${sans.length ? `<div class="ch-k s"><h2>Sans réponse (${sans.length})</h2>${sans.slice(0, 8).map(s => p(s, "<em>aucun choix</em>", "s")).join("")}${sans.length > 8 ? `<p>Et ${sans.length - 8} autres.</p>` : ""}<p>Sans choix, ils partent de la ligne de départ.</p></div>` : ""}${surc}</div>` : "") + `<div class="ch-pg">${Array.from({ length: dpN() }, (_, i) => `<div class="ch-k"><h2>${dpNom(i)} (${(T[i] || []).length})</h2>${(T[i] || []).map(s => p(s, "")).join("")}</div>`).join("")}</div>`;
+        }
         if (chM(m) === "fo") {
             const F = foFam(m), d = F.find(c => foLet(c) === m.ch.def) || m;
-            return tete + `<div class="ch-co n${F.length}${sans.length || alerte ? "" : " pl"}${E.length > 30 ? " mi" : ""}">${F.map(c => { const L = E.filter(s => (chRep(s.id, m) || {}).f === foLet(c)); return `<div class="ch-k"><div class="ch-h"><b class="fo-L">${foLet(c)}</b><div><b>${chTit(c)}</b><span>${chRec(c)}, ${L.length} élève${L.length > 1 ? "s" : ""}</span></div></div>${L.map(s => p(s, `<em>${chRep(s.id, m).p} %</em>`)).join("")}</div>`; }).join("")}<div class="ch-dr">${sans.length ? `<div class="ch-k s"><h2>Sans réponse (${sans.length})</h2>${sans.slice(0, 8).map(s => p(s, "<em>aucun choix</em>", "s")).join("")}${sans.length > 8 ? `<p>Et ${sans.length - 8} autres.</p>` : ""}<p>Ils courront la formule ${foLet(d)}, à l'allure attendue.</p></div>` : ""}${alerte}</div></div>`;
+            return tete + `<div class="ch-co n${F.length}${sans.length || alerte || surc ? "" : " pl"}${E.length > 30 ? " mi" : ""}">${F.map(c => { const L = E.filter(s => (chRep(s.id, m) || {}).f === foLet(c)); return `<div class="ch-k"><div class="ch-h"><b class="fo-L">${foLet(c)}</b><div><b>${chTit(c)}</b><span>${chRec(c)}, ${L.length} élève${L.length > 1 ? "s" : ""}</span></div></div>${L.map(s => p(s, `<em>${chRep(s.id, m).p} %${dpS(s)}</em>`)).join("")}</div>`; }).join("")}<div class="ch-dr">${sans.length ? `<div class="ch-k s"><h2>Sans réponse (${sans.length})</h2>${sans.slice(0, 8).map(s => p(s, "<em>aucun choix</em>", "s")).join("")}${sans.length > 8 ? `<p>Et ${sans.length - 8} autres.</p>` : ""}<p>Ils courront la formule ${foLet(d)}, à l'allure attendue.</p></div>` : ""}${alerte}${surc}</div></div>`;
         }
-        return tete + (sans.length || alerte ? `<div class="ch-hd">${sans.length ? `<div class="ch-k s"><h2>Sans réponse (${sans.length})</h2><p>Sans choix, ils courent les ${m.periods.length} signaux sans récupération.</p><div class="ch-2"><button class="btn" data-action="jx" data-k="chMod">Donner un modèle</button></div></div>` : ""}${alerte}</div>` : "") + `<div class="ch-li">${sans.concat(E.filter(s => sans.indexOf(s) < 0)).map(s => { const q = chRep(s.id, m); return p(s, q ? liBande(q.l, m.periods.length) + `<em>${rgMn(q.l.filter(Boolean).length * liT(m))}</em>` : "<em>aucun choix</em>", q ? "l" : "s"); }).join("")}</div>`;
+        return tete + (sans.length || alerte || surc ? `<div class="ch-hd">${sans.length ? `<div class="ch-k s"><h2>Sans réponse (${sans.length})</h2><p>Sans choix, ils courent les ${m.periods.length} signaux sans récupération.</p><div class="ch-2"><button class="btn" data-action="jx" data-k="chMod">Donner un modèle</button></div></div>` : ""}${alerte}${surc}</div>` : "") + `<div class="ch-li">${sans.concat(E.filter(s => sans.indexOf(s) < 0)).map(s => { const q = chRep(s.id, m); return p(s, q ? liBande(q.l, m.periods.length) + `<em>${rgMn(q.l.filter(Boolean).length * liT(m))}</em>${dpx ? `<i class="dp-i">${dpRep(s.id, m) ? "plot " + dpRep(s.id, m).d : "–"}</i>` : ""}` : "<em>aucun choix</em>", q ? "l" : "s"); }).join("")}</div>`;
     }
     function chAvant() {
         const m = foMaitre(), M = $("#main");
@@ -43782,7 +43810,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     const anUF = J1.anU;
     J1.anU = el => { const u = ui.undo[ui.undo.length - 1]; if (u && u.c && u.c !== S.currentCourseId && rgC(u.c)) { withCourse(u.c, () => anUF(el)); if (foM()) { foRendu(); updateDockTrack(); } } else anUF(el); };
     const foBar = () => { const F = foGr(), v = foM() ? "tous" : course().id; return `<div class="an-o"><h3>Élèves affichés</h3><div class="an-w fo-n${F.length}"><button data-action="jx" data-k="foV" data-v="tous" aria-pressed="${v === "tous"}">Tous</button>${F.map(c => `<button data-action="jx" data-k="foV" data-v="${c.id}" aria-pressed="${v === c.id}">${foLet(c)}</button>`).join("")}</div>${foM() && ui.anO ? `<p class="fo-c">Choisissez le groupe à corriger.</p>` : ""}</div>`; };
-    const foOut = () => { const m = foMaitre(), k = chM(m), E = chCh(m).map(c => foR(c).chrono.status), idle = E.every(x => x === "idle"), fin = E.indexOf("done") >= 0 && E.indexOf("running") < 0; return (k === "fo" || k === "li") && idle ? `<button class="an-ve ch-vo" data-action="jx" data-k="chVoir">Voir les choix des élèves</button>` : fin ? `<button class="an-ve ch-vo" id="rvB" data-action="jx" data-k="rv">QR code des résultats pour les élèves</button>` : ""; };
+    const foOut = () => { const m = foMaitre(), k = chK(m), E = chCh(m).map(c => foR(c).chrono.status), idle = E.every(x => x === "idle"), fin = E.indexOf("done") >= 0 && E.indexOf("running") < 0; return k && idle ? `<button class="an-ve ch-vo" data-action="jx" data-k="chVoir">Voir les choix des élèves</button>` : fin ? `<button class="an-ve ch-vo" id="rvB" data-action="jx" data-k="rv">QR code des résultats pour les élèves</button>` : ""; };
     /* Tailles : même grille pour tous les groupes */
     const fitTilesF = fitTiles;
     fitTiles = function () {
@@ -43811,8 +43839,8 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         }
         document.body.classList.remove("ch-av");
         f();
-        const m = foMaitre(), k = chM(m);
-        if (isProf() && ui.unlocked && !ui.animer && ui.view === "course" && !ui.wuOn && (k === "fo" || k === "li") && !$("#chInv")) $("#main").insertAdjacentHTML("afterbegin", `<section class="ch-in" id="chInv"><p><b>${esc(m.name)} : les élèves choisissent ${k === "fo" ? "leur formule" : "leur course"}.</b> Leurs réponses, les groupes et le chrono de chacun sont dans « J'anime » en plein écran.</p><button class="btn green" data-action="jx" data-k="chAnim">Voir les choix et animer</button></section>`);
+        const m = foMaitre(), k = chK(m);
+        if (isProf() && ui.unlocked && !ui.animer && ui.view === "course" && !ui.wuOn && k && !$("#chInv")) $("#main").insertAdjacentHTML("afterbegin", `<section class="ch-in" id="chInv"><p><b>${esc(m.name)} : les élèves choisissent ${k === "fo" ? "leur formule" : k === "li" ? "leur course" : "leur plot de départ"}.</b> Leurs réponses sont dans « J'anime » en plein écran.</p><button class="btn green" data-action="jx" data-k="chAnim">Voir les choix et animer</button></section>`);
     };
     renderCourse = foAig(renderCourseF);
     renderCourseDist = foAig(renderCourseDistF);
@@ -43820,8 +43848,110 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     setInterval(() => { try { if (!isProf() || !S.settings) return; if (ui.view !== "course") document.body.classList.remove("ch-av"); if (foFam().length && foRun() && !tickTimer) startTick(); } catch (e) { } }, 1000);
     /* Une autre leçon, un autre jour : la page des choix revient d'abord */
     const goF9 = go;
-    go = function (v, s) { if (v !== "course") { ui.chE = null; ui.chScan = false; } return goF9(v, s); };
+    go = function (v, s) { if (v !== "course" && v !== "projetEl") { ui.chE = null; ui.chScan = false; } return goF9(v, s); };
     if (/^127\./.test(location.hostname)) window.foTest = { fam: () => foFam().map(c => [c.name, foLet(c), courseSummary(c), foAt(c).min, foAt(c).max, c.rest]), fam2: () => foGr().map(c => c.id), gr: () => foGr().map(c => foLet(c) + foR(c).part.length), st: () => foEt().join(), ph: () => foGr().map(c => foPhase(c).t + " " + foPhase(c).v), rv: rvPaquet, choix: (sid, f, p) => chGarde(sid, foMaitre(), { ts: Date.now(), f, p }), libre: (sid, L) => chGarde(sid, foMaitre(), { ts: Date.now(), l: L }), mod: () => liMod(foMaitre()), li: sid => liDe(sid) };
+
+    /* =================================================================
+       PLOT DE DÉPART : commun, par équipe, par élève, choisi par l'élève, ou calculé d'après son projet.
+       ================================================================= */
+    const dpId = c => c.of && rgC(c.of) ? c.of : c.fo && rgC(c.fo) ? c.fo : c.id, dpCle = c => "d|" + dpId(c);
+    const dpN = () => Math.max(1, Math.round(S.settings.trackLen / S.settings.plotDist)), dpNom = v => v ? "Plot " + fp(v) : "Ligne de départ";
+    const dpPiste = c => c.type !== "dist" && !c.game && !c.bac && !(isBal(c) && c.ar);
+    const dpMode = c => dpPiste(c) ? withCourse(c.id, () => depCfg().mode) : "";
+    const dpMax = D => +D.max || Math.ceil(chEl().length / dpN());
+    const dpRep = (sid, c) => (chD()[sid] || {})[dpCle(c)];
+    const dpPris = (c, sauf) => { const T = {}; chEl().forEach(s => { const q = s.id !== sauf && dpRep(s.id, c); if (q) T[q.d] = (T[q.d] || 0) + 1; }); return T; };
+    function dpGarde(sid, c, d) { const D = chD(), a = dpRep(sid, c); D[sid] = D[sid] || {}; D[sid][dpCle(c)] = isProf() ? { d, ts: a ? a.ts : 0, ok: 1 } : { d, ts: Date.now() }; persist(); }
+    /* Calculé : le contrat de l'élève le ramène sur la ligne de départ à la fin de la course */
+    function dpCalc(s) {
+        const c0 = course(), F = c0.fo ? [] : foFam(c0), x = F.length && s.id ? F.find(f => foLet(f) === foDe(s.id, c0)) : null;
+        if (x && x !== c0) return withCourse(x.id, () => dpCalc(s));
+        if (!s || !s.vma) return 0;
+        const N = dpN(), L = isBal(c0) ? liDe(s.id, c0) : null;
+        const som = c0.periods.reduce((a, q, i) => a + (isBal(c0) ? liM(s, c0, L ? L[i] : targetPctF(s.id, i) || q.pct) / S.settings.plotDist : +targetPlots(s, i) || 0), 0);
+        return (Math.round((((-som) % N) + N) % N * 2) / 2) % N;
+    }
+    const depOfD = depOf;
+    depOf = function (s) {
+        const c = course();
+        if (!s || ui.view === "vma" || !c || !dpPiste(c)) return depOfD(s);
+        const m = depCfg().mode;
+        if (m === "choix") return +(dpRep(s.id, c) || {}).d || 0;
+        if (m === "calcul") return dpCalc(s);
+        return depOfD(s);
+    };
+    const depAssignD = depAssign;
+    depAssign = function (k, v) { if (depCfg().mode === "choix" && /^s:/.test(k)) { dpGarde(k.slice(2), course(), v); return render(); } depAssignD(k, v); };
+
+    /* ---------- Réglage ---------- */
+    function dpBloc(c, D) {
+        if (D.mode === "calcul") return `<p class="rg-h">L'application place chacun d'après son projet : s'il le tient, il finit la course sur la ligne de départ. Un élève sans VMA part du plot 0.</p>`;
+        const N = dpN(), n = chEl().length, m = dpMax(D), r = chEl().filter(s => dpRep(s.id, c)).length;
+        return `<p class="rg-h">L'élève touche son plot sur le plan, dans « Avant ». Son choix arrive avec son QR code, et vous pouvez le corriger avant le départ.</p><div class="dp-m"><b>Élèves par plot, au maximum</b>${rgIn("dpMax", 'data-dp="max" min="1" max="40"', m, "")}</div>${m * N < n ? `<p class="dp-w">${N} plots de ${m} élève${m > 1 ? "s" : ""} : ${m * N} places pour ${n} élèves.</p>` : ""}<p class="rg-h">${r ? `${r} choix reçu${r > 1 ? "s" : ""} aujourd'hui.` : "Aucun choix reçu pour l'instant."}</p>`;
+    }
+    window.addEventListener("change", e => { const t = e.target; if (!t.dataset || t.dataset.dp !== "max" || !profC()) return; e.stopPropagation(); const v = Math.round(parseNum(t.value)); if (v >= 1 && v <= 40) depCfg().max = v; persist(); setTimeout(render, 0); }, true);
+
+    /* ---------- Côté élève ---------- */
+    /* Plan simple : gros plots numérotés, l'élève à son départ, une flèche pour le sens */
+    function dpSvg(s, v, T, m) {
+        const st = S.settings, g = trackGeom(), k = g.Pt / st.trackLen, N = dpN(), o = (st.startOffset || 0) * k, r = Math.max(9, Math.min(19, st.plotDist * k * .4)), c = teamColor(s.equipe);
+        const D = Array.from({ length: 73 }, (_, i) => g.at(o + i / 72 * g.Pt)).map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join("") + "Z";
+        const X = D.match(/[ML](\S+)/g).map(x => +x.slice(1)), Y = D.match(/ ([\d.]+)/g).map(Number), x0 = Math.min.apply(null, X), x1 = Math.max.apply(null, X), y0 = Math.min.apply(null, Y), y1 = Math.max.apply(null, Y);
+        const pt = (p, e, moi) => { const q = g.at(o + p * st.plotDist * k), plein = !moi && T && (T[p] || 0) >= m; return moi ? `<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="${r + 7}" fill="${c}" stroke="#0B2447" stroke-width="3"/><text x="${q[0].toFixed(1)}" y="${(q[1] + r * .42).toFixed(1)}" text-anchor="middle" font-size="${r * 1.15}" font-weight="800" fill="${inkOn(c)}">${esc(initials(s))}</text>` : `<g ${T ? `data-plot="${p}" style="cursor:pointer"` : ""} opacity="${plein ? .4 : 1}"><circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="${r}" fill="#fff" stroke="#07346D" stroke-width="3"/><text x="${q[0].toFixed(1)}" y="${(q[1] + r * .38).toFixed(1)}" text-anchor="middle" font-size="${r * 1.1}" font-weight="800" fill="#07346D">${p || "D"}</text></g>`; };
+        const a = g.at(o + .5 * st.plotDist * k), b = g.at(o + .5 * st.plotDist * k + 6), an = Math.atan2(b[1] - a[1], b[0] - a[0]) * 180 / Math.PI, cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+        return `<svg class="dp-svg" viewBox="${(x0 - 32).toFixed(0)} ${(y0 - 32).toFixed(0)} ${(x1 - x0 + 64).toFixed(0)} ${(y1 - y0 + 64).toFixed(0)}" role="img" aria-label="${v == null ? "Plan de la piste" : "Départ : " + dpNom(v)}"><path d="${D}" fill="#E4F3D6" stroke="#EB6A4E" stroke-width="24"/><path d="M-9 -8L9 0L-9 8z" fill="#fff" transform="translate(${a[0].toFixed(1)} ${a[1].toFixed(1)}) rotate(${an.toFixed(0)})"/><text x="${cx}" y="${cy - 3}" text-anchor="middle" font-size="17" font-weight="700" fill="#174A0D">Piste ${fmt(st.trackLen, 0)} m</text><text x="${cx}" y="${cy + 17}" text-anchor="middle" font-size="14" fill="#174A0D">D = ligne de départ</text>${Array.from({ length: N }, (_, i) => i === v ? "" : pt(i)).join("")}${v == null ? "" : pt(v, 0, 1)}</svg>`;
+    }
+    function dpPlan(s, c, v) {
+        return withCourse(c.id, () => {
+            const D = depCfg(), N = dpN(), m = dpMax(D), T = dpPris(c, s.id);
+            return `<div class="dp-el">${dpSvg(s, v, T, isProf() ? 99 : m)}<div class="dp-b">${Array.from({ length: N }, (_, i) => { const p = (T[i] || 0) >= m && !isProf(); return `<button data-dpl="${i}" aria-pressed="${v === i}" ${p ? "disabled" : ""}><b>${i ? "Plot " + i : "Départ"}</b>${p ? "<small>complet</small>" : T[i] ? `<small>${T[i]} élève${T[i] > 1 ? "s" : ""}</small>` : ""}</button>`; }).join("")}</div></div>`;
+        });
+    }
+    window.addEventListener("click", e => {
+        const b = e.target.closest && e.target.closest(".dp-el [data-dpl],.dp-el [data-plot]");
+        if (b) {
+            e.stopPropagation();
+            e.preventDefault();
+            if (!ui.chE || b.disabled) return;
+            const v = +(b.dataset.dpl != null ? b.dataset.dpl : b.getAttribute("data-plot")), z = document.querySelector(`.dp-el [data-dpl="${v}"]`), y = window.scrollY;
+            if (z && z.disabled) return toast("Ce plot est complet.");
+            ui.chE.d = v;
+            render();
+            window.scrollTo(0, y);
+            return;
+        }
+        const t = e.target.closest && e.target.closest("[data-dpc]");
+        if (!t) return;
+        const m = rgC(t.dataset.dpc), s = t.dataset.sid;
+        if (!m || !s) return;
+        ui.pjMe = s;
+        ui.ceRet = 1;
+        S.currentCourseId = m.id;
+        chOuvre(s, m, 1);
+        go("projetEl");
+        window.scrollTo(0, 0);
+    }, true);
+    /* « Avant » : où je pars */
+    function dpAvant(s, C, pv) {
+        const L = C.map(c => ({ c, m: dpMode(c) })).filter(x => x.m && x.m !== "commun");
+        if (!L.length) return null;
+        let manque = false;
+        const h = L.map(x => {
+            const c = foMaitre(x.c), k = chM(c), q = dpRep(s.id, c), choix = x.m === "choix", att = x.m === "calcul" && (k === "fo" || k === "li") && !chRep(s.id, c), v = choix && !q || att ? null : withCourse(x.c.id, () => depOf(s));
+            if (choix && !q) manque = true;
+            const tx = `<small>${esc(c.name)}</small><b>${v == null ? "?" : dpNom(v)}</b><small>${att ? "Choisis d'abord ta course" : choix ? q ? "Touche pour changer" : "Touche pour choisir" : x.m === "calcul" ? "Si tu tiens ton projet, tu finis sur la ligne de départ" : x.m === "equipe" ? "Avec ton équipe" : "Donné par ton enseignant"}</small>`;
+            const pl = v == null ? "" : `<span class="dp-mi">${dpSvg(s, v)}</span>`;
+            return choix && !pv ? `<button class="dp-c${q ? "" : " now"}" ${k === "fo" || k === "li" ? `data-ce="pj" data-v="${c.id}"` : `data-dpc="${c.id}" data-sid="${s.id}"`}><span>${tx}</span>${pl}</button>` : `<div class="dp-c"><span>${tx}</span>${pl}</div>`;
+        }).join("");
+        return { h: `<div class="dp-g${L.length > 1 ? " g2" : ""}">${h}</div>`, tag: manque ? ceTag("now", "À choisir") : "", ok: false };
+    }
+    /* Alerte : un plot trop chargé */
+    function dpAlerte(m) {
+        if (dpMode(m) !== "choix") return "";
+        const T = dpPris(m), x = withCourse(m.id, () => dpMax(depCfg())), P9 = Object.keys(T).filter(p => T[p] > x);
+        return P9.length ? `<div class="ch-k w"><h2>Plots trop chargés</h2>${P9.map(p => `<p><b>${dpNom(+p)}</b> : ${T[p]} élèves, ${x} au maximum.</p>`).join("")}<p>Touchez un élève pour changer son plot.</p></div>` : "";
+    }
+    if (/^127\./.test(location.hostname)) { window.dpT = (sid, v) => dpGarde(sid, course(), v); window.chMod9 = () => J1.chMod(); }
 
     render();
 })();
