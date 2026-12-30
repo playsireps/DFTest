@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.34 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.35 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -2611,6 +2611,21 @@ body.ch-av #dock{display:none!important}body.ch-av #main{max-width:none!importan
 @media (max-width:760px){.mi-gr.n3,.mi-gr.n4{grid-template-columns:minmax(0,1fr)}}
 .asM #chVo,.asM .ch-vo{display:none!important}
 .rl h3{margin:16px 0 6px;font-size:18px;color:#07346D}.rl .mi{margin-bottom:9px}.mi>.btn-row{margin:9px 0}
+
+/* Conseils R.A.C. */
+.rcp{margin:0 0 8px}.rc9 p{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;margin:0 0 5px!important;border-radius:10px;padding:6px 10px;font-size:17px;line-height:1.25;color:#0B2447}.rc9 b{-webkit-flex:none;flex:none;width:27px;height:27px;border-radius:50%;background:#07346D;color:#fff;font-size:15px;line-height:27px;text-align:center;margin-right:10px}.rc9 .r{background:#E0F3FB}.rc9 .a{background:#FFF3C4;font-weight:700;font-size:19px}.rc9 .c{background:#E6EEF8}.rcp.g .rc9 p{font-size:21px;padding:10px 14px}.rcp.g .rc9 .a{font-size:24px}
+.rc-b,.rc-v,.rc-3{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;margin:7px -6px 0 0}.rcp button{border:2px solid #C3CFDC;border-radius:11px;background:#fff;color:#07346D;font-size:16.5px;font-weight:700;min-height:46px;margin:0 6px 6px 0;padding:4px 11px;-webkit-flex:1 1 auto;flex:1 1 auto;line-height:1.2}.rcp .go{background:#256F16;border-color:#256F16;color:#fff;-webkit-flex-grow:2;flex-grow:2}.rcp .on{background:#07346D;border-color:#07346D;color:#fff}.rcp .li{border:0;background:none;color:#0A4E9E;text-decoration:underline;min-height:34px;font-size:15.5px;-webkit-flex:none;flex:none;padding:0 4px}
+.rc-o button{display:block;width:100%;text-align:left;font-weight:500;font-size:16.5px;padding:9px 13px;color:#0B2447;margin:0 0 7px}.rc-o .no{border-color:#F59A1B;background:#FFF9EF;opacity:.75}.rc-i{margin:5px 0 6px!important;font-size:16.5px}.rc-ok{background:#EAF6DC;color:#174A0D;border-radius:10px;padding:8px 13px;font-weight:700;margin:0!important}.rcp .mi-ck{border:0;border-bottom:1.5px solid #E1E8F0;border-radius:0;width:100%;-webkit-flex:none;flex:none;font-weight:500;color:#0B2447;margin:0;padding:4px 0;min-height:44px}.mi-ph{display:none}
+.mi-p .rcp{padding-top:2px}.rk{display:grid;grid-template-columns:minmax(110px,.8fr) 2fr 1.5fr;grid-gap:12px;gap:12px;-webkit-align-items:center;align-items:center;border:1.5px solid #C3CFDC;border-left:9px solid var(--tc);border-radius:12px;padding:8px 12px;margin-top:8px}.rk b{display:block;font-size:17px}.rk small{display:block;font-size:14.5px;color:#41546B;line-height:1.3}.rk .rg-sg button{font-size:15px;padding:0 4px}.rk.c{grid-template-columns:minmax(110px,.6fr) 3fr}.rk.c p{margin:0 0 3px}.rk-h{margin:18px 0 4px!important}.mi-nv9{grid-column:1/-1;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;font-size:15px;color:#41546B}.mi-nv9 .rg-sg{-webkit-flex:1;flex:1;margin:0 0 0 12px;max-width:470px}.rc-bi{border:1.5px solid #C3CFDC;border-radius:12px;padding:9px 14px}.rc-bi p{margin:0 0 4px}
+#asC button{min-height:42px;border:2px solid #07346D;border-radius:10px;background:#fff;color:#07346D;font-weight:700;font-size:15.5px;margin:6px 6px 0 0;padding:0 11px}#asC .rc9 p{font-size:15.5px;padding:4px 8px}#asC .rc9 .a{font-size:16.5px}#asC .rc9 b{width:22px;height:22px;line-height:22px;font-size:13px;margin-right:7px}
+/* Tests VMA : le chrono de la course n'est pas affiché à côté de celui du test */
+.vm-s #dock .dk-chrono,.vm-n #dock{display:none!important}.vm-n .layout,.vm-n #main{grid-column:auto}.vm-b{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;background:#FDEBD0;border:2px solid #F59A1B;border-radius:12px;padding:8px 13px;margin:0 0 12px;color:#5E3300}.vm-b span{-webkit-flex:1;flex:1;margin:0 14px;font-variant-numeric:tabular-nums}.vm-b .btn{margin:0}
+@media (max-width:760px){.rk,.rk.c{grid-template-columns:minmax(0,1fr)}.vm-b{-webkit-flex-wrap:wrap;flex-wrap:wrap}.mi-nv9{display:block}.mi-nv9 .rg-sg{margin:5px 0 0}}
+.hc .rc9 *,.hc .rc9 p,.hc .rcp button,.hc .rk,.hc .rk *{background:#fff!important;color:#000!important;border-color:#000!important}.hc .rc9 b,.hc .rcp .go,.hc .rcp .on,.hc .rk [aria-pressed=true]{background:#000!important;color:#fff!important}
+.mi-st.ne{background:#E6EEF8;color:#07346D}
+#asC .rc-v{display:none}#asC .rcp .go{background:#256F16;border-color:#256F16;color:#fff}#asC>div>button{border:0;background:none;text-decoration:underline;padding:0 2px;min-height:34px;margin-top:2px}#asC>div>b+button{border:2px solid #07346D;background:#fff;text-decoration:none;padding:0 12px;display:block;min-height:44px}#asC .rcp{margin:4px 0 0}#asC .rc-b{margin-top:3px}
+.mi-gr{-webkit-align-items:start;align-items:start}
+#asC .rc9{line-height:1.55}#asC .rc9 p{display:inline;padding:1px 4px;border-radius:5px;margin:0!important;font-size:15.5px;line-height:1.55}#asC .rc9 .a{font-size:15.5px}#asC .rc9 b{display:none}.asM #dock .dk-track{-webkit-flex-shrink:0;flex-shrink:0;max-height:none}.asM #dock{overflow-y:auto}
 </style>
 <script data-app="1">
 /* QR Code Generator for JavaScript – Copyright (c) 2009 Kazuhiko Arase – licence MIT */
@@ -16846,7 +16861,7 @@ function sectHeader() {
     return `<div class="btn-row">${backBtn()}</div>${pgFromBar()}${ban}
     <div class="card strong compact sect-head"><h2>${P_.ico} ${P_.t}${SK === "u2" && isProf() && !isLec ? ` · ${esc(pgName(ui.view, ui.sub))}` : ""}</h2>${isEleve() ? `<div class="class-chips left"><span class="class-chip on">🏫 ${esc(cls().name)}</span>${teamChip()}</div>` : classBadge()}
       ${showCourse ? `<h3>${ui.view === "prep" ? "Courses de la séance" : "Course"}</h3>${courseBar(ui.view === "prep")}` : ""}</div>
-    ${tabs.length > 1 ? `<div class="tabs" role="tablist">${tabs.map(([k, l, tv]) => { const vv = tv || ui.view, on = vv === ui.view && (ui.sub === k || (k === "position" && SK === "u5" && ui.view === "piliers" && ["position", "auto", "compare", "suivi"].indexOf(ui.sub) >= 0) || (k === "cooper" && ui.view === "vma") || (k === "jeux" && ui.view === "exos") || (k === "saisie" && ui.view === "piliers" && ["grille", "fiches"].includes(ui.sub)) || (k === "contrats" && ui.view === "projet" && !ui.sub) || (k === "cartes" && ui.view === "cartesProf")); return `<button class="tab ${on ? "on" : ""}" role="tab" aria-selected="${on}" data-action="go" data-view="${vv}" data-sub="${k}">${l}</button>`; }).join("")}</div>` : ""}
+    ${tabs.length > 1 ? `<div class="tabs" role="tablist">${tabs.map(([k, l, tv]) => { const vv = tv || ui.view, on = vv === ui.view && (ui.sub === k || (k === "position" && SK === "u5" && ui.view === "piliers" && ["position", "auto", "compare", "suivi"].indexOf(ui.sub) >= 0) || (k === "cooper" && ui.view === "vma" && !tabs.some(x => x[0] === "vameval")) || (k === "jeux" && ui.view === "exos") || (k === "saisie" && ui.view === "piliers" && ["grille", "fiches"].includes(ui.sub)) || (k === "contrats" && ui.view === "projet" && !ui.sub) || (k === "cartes" && ui.view === "cartesProf")); return `<button class="tab ${on ? "on" : ""}" role="tab" aria-selected="${on}" data-action="go" data-view="${vv}" data-sub="${k}">${l}</button>`; }).join("")}</div>` : ""}
     ${ui.view === "piliers" && ["saisie", "grille", "fiches"].includes(ui.sub) ? `<div class="seg wrap ev-sub" role="group" aria-label="Évaluation de fin de cycle">${[["saisie", "✍️ Évaluer les élèves"], ["grille", "📝 Grille d'évaluation"], ["fiches", "📄 Fiches familles"]].map(([k, l]) => `<button data-action="go" data-view="piliers" data-sub="${k}" aria-pressed="${ui.sub === k}">${l}</button>`).join("")}</div>` : ""}`;
 }
 function homeCard() {
@@ -30842,7 +30857,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.34", date: "19 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.35", date: "19 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -38009,7 +38024,7 @@ catch (e) { }
         if (navKey() === "evalue")
             return seg2("J'évalue", [["go", "bilans", "synthese", "Résultats", v === "bilans"], ["go", "piliers", "position", "Évaluation", u === "evalue"], ["go", "carnetcfg", "carnet", "Carnet de l'élève", v === "carnetcfg"]].concat([["nte", "", "", "Envoyer à N'Teacher", v === "prep" && ui.sub === "eleves", "ret"]]));
         if (navKey() === "anime")
-            return seg2("J'anime", [["go", "course", "", "Leçon du jour", v === "course"], ["go", "exos", "jeux", "Jeux", v === "exos"], ["go", "vma", "cooper", "Tests de VMA", v === "vma"]]);
+            return seg2("J'anime", [["go", "course", "", "Leçon du jour", v === "course"], ["go", "exos", "jeux", "Jeux", v === "exos"], ["go", "vma", "", "Tests de VMA", v === "vma"]]);
         if (navKey() === "classe")
             return seg2("Ma classe", [["go", "prep", "eleves", "Élèves", !ui.dgOn && NE().page !== "bin"], ["dgOpen", "", "", "Groupes", !!ui.dgOn], ["nte", "", "", "Binômes", !ui.dgOn && NE().page === "bin", "bin"]]);
         return "";
@@ -41814,7 +41829,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         }
         const an = X.pv ? [] : epsAnalyse(s), lib = o.on && !cnImp("bil") && !X.pv ? `<div class="ce-lib">${plBilHtml(D)}</div>` : "";
         return `<div class="ce"><div class="ce-bd"><img src="data:image/jpeg;base64,${LOGO_B64}" alt=""><div><h1>Mon bilan</h1><p>${ceNom(s)}${s.equipe ? `, équipe ${esc(s.equipe)}` : ""}</p></div><button data-action="go" data-view="eps">Mon carnet</button></div>${ceFerme()}
-      ${ceBilan(X)}
+      ${ceBilan(X)}${X.pv ? "" : rcBil(s)}
       ${prog.length ? `<h2>Mes progrès</h2>${prog.map(x => `<div class="ce-pi"><b>${esc(x[0].name)}</b><span class="e" aria-hidden="true">${[1, 2, 3, 4].map(n => `<i style="${n <= x[1][0] ? "background:" + CE_LV[x[1][0] - 1] : ""}"></i>`).join("")}</span><span>${esc(lvlName(x[1][0]))}${x[1][1] != null && x[1][1] < x[1][0] ? ", en progrès" : ""}</span></div>`).join("")}` : ""}
       ${evCartes(X)}${Q.map(x => ceQ(x[0], x[1], x[2])).join("")}${lib}
       ${X.pv ? "" : cePli("pl", "Aller plus loin", `${an.length ? `<h3>Ce que disent mes résultats</h3><ul>${an.map(t => `<li>${esc(t.replace(/Contrat : /, "Projet : "))}</li>`).join("")}</ul>` : ""}${o.on ? `<h3>Mon allure m'a semblé…</h3>${qChips(s.id, "reg", EPS_REG)}<h3>Pendant la course, j'avais…</h3>${qChips(s.id, "sen", EPS_SEN, true)}` : ""}${passStrip("apres")}<p class="ce-lk"><button data-action="go" data-view="bilans" data-sub="synthese">Résultats de la classe</button></p>`)}
@@ -44646,7 +44661,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
             return `<div class="mi-l" style="--tc:${teamColor(s.equipe)}"><div class="n"><b>${esc(chN(s))}</b><small>${ia ? "inapte" : m.c === "" || !m.c ? s.runs === false ? "ne court pas aujourd'hui" : "court aussi" : `ne court pas : ${esc((rgC(m.c) || {}).name || "")}`}</small></div>
         <label><small>Mission</small><select data-mis="r|${s.id}"><option value="">Au choix de l'élève</option>${Object.keys(MI_R).map(r => `<option value="${r}" ${m.r === r ? "selected" : ""}>${MI_R[r][0]}${r === "ju" && !C.some(isBal) ? " (pas de balise aujourd'hui)" : ""}</option>`).join("")}</select></label>
         <label><small>Suit</small><select data-mis="g|${s.id}" ${m.r === "ma" ? "disabled" : ""}><option value="">${m.r === "ma" ? "Personne" : "À choisir par l'élève"}</option>${T.map(t => `<option value="t:${esc(t.key)}" ${g === "t:" + t.key ? "selected" : ""}>Équipe ${esc(t.label)}</option>`).join("")}<option value="x" ${Array.isArray(g) ? "selected" : ""}>${Array.isArray(g) ? `${n} élève${pl(n)} choisi${pl(n)}` : "Choisir les élèves…"}</option></select></label>
-        <div class="b">${Array.isArray(g) ? `<button class="linkbtn" data-action="jx" data-k="miO" data-v="${s.id}">${ouv ? "Fermer la liste" : "Modifier la liste"}</button>` : ""}${miA(s.id) && miA(s.id).ts ? `<button class="linkbtn" data-action="jx" data-k="miV" data-v="${s.id}">Voir son bilan</button>` : ""}${ia ? "" : `<button class="linkbtn" data-action="jx" data-k="miX" data-v="${s.id}">Retirer</button>`}</div>
+        ${rcRole(m.r) ? `<div class="mi-nv9">Aide pour conseiller<div class="rg-sg n3">${[1, 2, 3].map(n9 => `<button data-action="jx" data-k="rcL" data-v="${s.id}|${n9}" aria-pressed="${rcNiv(s.id) === n9}">${RC_N[n9]}</button>`).join("")}</div></div>` : ""}<div class="b">${Array.isArray(g) ? `<button class="linkbtn" data-action="jx" data-k="miO" data-v="${s.id}">${ouv ? "Fermer la liste" : "Modifier la liste"}</button>` : ""}${miA(s.id) && miA(s.id).ts ? `<button class="linkbtn" data-action="jx" data-k="miV" data-v="${s.id}">Voir son bilan</button>` : ""}${ia ? "" : `<button class="linkbtn" data-action="jx" data-k="miX" data-v="${s.id}">Retirer</button>`}</div>
         ${ouv && Array.isArray(g) ? `<div class="mi-ch">${sortStudents(cls().students.filter(x => x.id !== s.id && miCourt(x)), "prenom").map(x => `<button data-action="jx" data-k="miC" data-v="${s.id}|${x.id}" aria-pressed="${g.indexOf(x.id) >= 0}" style="--tc:${teamColor(x.equipe)}">${esc(chN(x))}</button>`).join("")}</div>` : ""}</div>`;
         };
         const reste = sortStudents(cls().students.filter(s => s.stat !== "abs" && !miDe(s.id)), "prenom");
@@ -44654,7 +44669,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
       <p>${L.length ? `<b>${L.length} élève${pl(L.length)} en mission.</b> ${L.length > 1 ? "Leurs missions partent" : "Sa mission part"} avec le QR code de la leçon.` : "Aucun élève en mission. Les élèves notés inaptes à l'appel apparaissent ici tout seuls."}</p>
       ${L.map(lig).join("")}
       ${ui.miP ? `<div class="mi-aj"><h3>Quel élève ne court pas ?</h3><div class="rg-sg n${Math.min(4, C.length + 1)}">${[["", "Toute la leçon"]].concat(C.map(c => [c.id, c.name])).map(x => `<button data-action="jx" data-k="miPc" data-v="${x[0]}" aria-pressed="${(ui.miPc || "") === x[0]}">${esc(x[1])}</button>`).join("")}</div><div class="mi-ch">${reste.map(x => `<button data-action="jx" data-k="miAdd" data-v="${x.id}" style="--tc:${teamColor(x.equipe)}">${esc(chN(x))}</button>`).join("")}</div></div>` : ""}
-      <div class="btn-row"><button class="btn ghost" data-action="jx" data-k="miP">${ui.miP ? "Annuler" : "Ajouter un élève qui ne court pas"}</button></div>
+      <div class="btn-row"><button class="btn ghost" data-action="jx" data-k="miP">${ui.miP ? "Annuler" : "Ajouter un élève qui ne court pas"}</button>${L.some(s => miA(s.id) && miA(s.id).ts) ? `<button class="btn primary" data-action="jx" data-k="rcap">Récapitulatif de fin de cours</button>` : ""}</div>
       ${as ? `<div class="mi-2"><section><h3>L'enseignant assistant</h3><p>Il lance la course de son groupe, relève les plots ou les temps et conseille.</p>${[["obj", "Il voit les objectifs en % de VMA"], ["ch", "Il choisit l'ordre des courses de la leçon"], ["so", "Sa tablette donne les signaux sonores"]].map(x => `<button class="mi-ck" data-action="jx" data-k="miD" data-v="${x[0]}" role="checkbox" aria-checked="${!!D[x[0]]}"><i>✓</i>${x[1]}</button>`).join("")}</section><section class="g"><h3>Toujours réservé à l'enseignant</h3><p>Modifier la leçon, les VMA et les projets. Évaluer. Voir les autres groupes, les fréquences cardiaques et les remarques.</p><p><b>Sans votre code :</b> il ouvre sa mission en touchant son prénom, et n'en sort que vers l'espace élève.</p></section></div>` : ""}</div>`;
     }
     const miRe = () => { const b = document.querySelector(".mi"), y = b ? b.parentNode.scrollTop : 0; modal(miPage(), "jx-modal mi-md"); const n = document.querySelector(".mi"); if (n) n.parentNode.scrollTop = y; };
@@ -44681,7 +44696,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     function miStats(sid) {
         const M = miA(sid) || {}, r = miRole(sid), G = miG(sid), out = [];
         if (r === "ju") { let n = 0, h = 0; const W = {}; Object.keys(M.ju || {}).forEach(c => Object.keys(M.ju[c]).forEach(s => (M.ju[c][s] || []).forEach(x => { if (!x) return; n++; if (x === "h") h++; else { W[s] = W[s] || { a: 0, r: 0 }; W[s][x]++; } }))); const w = Object.keys(W).sort((a, b) => W[b].a + W[b].r - W[a].a - W[a].r)[0], s = w && elO(w); out.push([n, `passage${pl(n)} jugé${pl(n)}`], [h, "à l'heure"]); if (s) out.push([s.prenom, `${Math.max(W[w].a, W[w].r) > 1 ? "souvent" : "une fois"} en ${W[w].a >= W[w].r ? "avance" : "retard"}`]); }
-        else if (r === "ob") { const n = Object.keys(M.ob || {}).length, c = Object.keys(M.ob || {}).filter(k => M.ob[k].co != null).length; out.push([`${n} sur ${G.length || n}`, `élève${pl(n)} observé${pl(n)}`], [c, `conseil${pl(c)} donné${pl(c)}`]); }
+        else if (r === "ob") { const n = Object.keys(M.ob || {}).length, c = (M.cl || []).length || Object.keys(M.ob || {}).filter(k => M.ob[k].co != null).length; out.push([`${n} sur ${G.length || n}`, `élève${pl(n)} observé${pl(n)}`], [c, `conseil${pl(c)} donné${pl(c)}`]); }
         else if (r === "ma") { const n = Object.keys(M.ck || {}).filter(k => k[0] === "m" && M.ck[k]).length; out.push([n, `point${pl(n)} vérifié${pl(n)}`]); if (M.wu != null) out.push([M.wu, `exercice${pl(M.wu)} guidé${pl(M.wu)}`]); }
         else { let n = 0; const w = r === "as" ? "a" : "o"; S.settings.courses.filter(rlOk).forEach(c => { const R = raceFor(cls(), c.id).rl || {}; Object.keys(R).forEach(s => R[s].forEach(x => { if (x && x[w] && x[w].by === sid) n++; })); }); out.push([n, `résultat${pl(n)} relevé${pl(n)}`], [G.length, `élève${pl(G.length)} suivi${pl(G.length)}`]); if (r === "co" || M.cs) { const c = Object.keys(M.cs || {}).reduce((a, k) => a + M.cs[k], 0); out.push([c, `conseil${pl(c)} donné${pl(c)}`]); } }
         return out;
@@ -44689,8 +44704,8 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     function miBilan(sid) {
         const M = miA(sid), r = miRole(sid);
         if (!M || !M.ts) return `<p>Son bilan n'est pas encore arrivé.</p>`;
-        const Q = (MI_Q[r] || []).map((q, i) => M.ev && M.ev[i] != null ? `<p>${q} : <b>${MI_D[M.ev[i]].toLowerCase()}</b></p>` : "").join(""), O = r === "ob" ? Object.keys(M.ob || {}).map(id => { const o = M.ob[id], s = elO(id); return s ? `<p><b>${esc(chN(s))}</b> : ${esc(MI_O.map(x => o[x[0]] != null ? x[2][o[x[0]]].toLowerCase() : "").concat(o.t || "").filter(Boolean).join(", "))}</p>` : ""; }).join("") : r === "ju" ? Object.keys(M.ju || {}).map(c => Object.keys(M.ju[c]).map(id => { const s = elO(id), L = (M.ju[c][id] || []).filter(Boolean), n = k => L.filter(x => x === k).length; return s && L.length ? `<p><b>${esc(chN(s))}</b> : ${n("h")} à l'heure, ${n("a")} en avance, ${n("r")} en retard</p>` : ""; }).join("")).join("") : "";
-        return `<div class="mi-b"><p><b>${r ? MI_R[r][0] : "Mission non choisie"}</b>${miGN(sid) ? `, ${esc(miGN(sid))}` : ""}. ${miStats(sid).map(x => `${esc(String(x[0]))} ${x[1]}`).join(", ")}.</p>${O}${Q}${(M.cp || []).length ? `<p>A compris : ${M.cp.map(i => MI_C[i].toLowerCase()).join(" ; ")}.</p>` : ""}${M.tx ? `<p>Sa phrase : « ${esc(M.tx)} »</p>` : ""}</div>`;
+        const Q = (MI_Q[r] || []).map((q, i) => M.ev && M.ev[i] != null ? `<p>${q} : <b>${MI_D[M.ev[i]].toLowerCase()}</b></p>` : "").join(""), O = r === "ob" ? Object.keys(M.ob || {}).map(id => { const o = M.ob[id], s = elO(id); return s && Object.keys(o).length ? `<p><b>${esc(chN(s))}</b> : ${esc(MI_O.map(x => o[x[0]] != null ? x[2][o[x[0]]].toLowerCase() : "").concat(o.t || "").filter(Boolean).join(", "))}</p>` : ""; }).join("") : r === "ju" ? Object.keys(M.ju || {}).map(c => Object.keys(M.ju[c]).map(id => { const s = elO(id), L = (M.ju[c][id] || []).filter(Boolean), n = k => L.filter(x => x === k).length; return s && L.length ? `<p><b>${esc(chN(s))}</b> : ${n("h")} à l'heure, ${n("a")} en avance, ${n("r")} en retard</p>` : ""; }).join("")).join("") : "";
+        return `<div class="mi-b"><p><b>${r ? MI_R[r][0] : "Mission non choisie"}</b>${miGN(sid) ? `, ${esc(miGN(sid))}` : ""}. ${miStats(sid).map(x => `${esc(String(x[0]))} ${x[1]}`).join(", ")}.</p>${rcStat(M) ? `<p><b>Conseils, niveau « ${RC_N[rcStat(M).N]} »</b> : ${rcMot(rcStat(M))}. ${rcDet(rcStat(M))}</p>` : ""}${O}${Q}${(M.cp || []).length ? `<p>A compris : ${M.cp.map(i => MI_C[i].toLowerCase()).join(" ; ")}.</p>` : ""}${M.tx ? `<p>Sa phrase : « ${esc(M.tx)} »</p>` : ""}</div>`;
     }
     const cnViewHtmlM = cnViewHtml;
     cnViewHtml = function (sid) { const h = cnViewHtmlM.apply(this, arguments); return miA(sid) && miA(sid).ts ? h.replace("</h2>", `</h2><div class="cn-v"><b>Mission du jour</b>${miBilan(sid)}</div>`) : h; };
@@ -44699,20 +44714,20 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
 
     /* ---------- Échanges ---------- */
     const seancePacketM = seancePacket;
-    seancePacket = function () { const p = seancePacketM.apply(this, arguments), o = {}; if (p && p.set) { miL().forEach(s => { const m = miDe(s.id); o[s.id] = m.c ? [m.r, m.g, m.c] : [m.r, m.g]; }); if (Object.keys(o).length) p.set.mi = { d: dayKey(), m: o, r: miDr() }; } return p; };
+    seancePacket = function () { const p = seancePacketM.apply(this, arguments), o = {}; if (p && p.set) { miL().forEach(s => { const m = miDe(s.id); o[s.id] = [m.r, m.g, m.c || "", rcNiv(s.id)]; }); if (Object.keys(o).length) p.set.mi = { d: dayKey(), m: o, r: miDr() }; } return p; };
     const applySeanceM = applySeance;
     applySeance = function (p) {
         const r = applySeanceM.apply(this, arguments);
         if (p && !p.rv && p.cls) {
             const k = S.classes.find(x => x.id === p.cls.id), q = (p.set || {}).mi;
-            if (k) { const J = {}; if (q && q.m) Object.keys(q.m).forEach(id => { const a = q.m[id]; if (k.students.some(s => s.id === id) && (!a[0] || MI_R[a[0]])) J[id] = { r: a[0] || "", g: Array.isArray(a[1]) ? a[1].slice(0, 60) : String(a[1] || ""), c: a[2] || "" }; }); k.mis = k.mis || {}; k.mis[q && q.d || dayKey()] = J; k.misD = Object.assign({ obj: 0, ch: 0, so: 0 }, q && q.r); persist(); }
+            if (k) { const J = {}; if (q && q.m) Object.keys(q.m).forEach(id => { const a = q.m[id]; if (k.students.some(s => s.id === id) && (!a[0] || MI_R[a[0]])) J[id] = { r: a[0] || "", g: Array.isArray(a[1]) ? a[1].slice(0, 60) : String(a[1] || ""), c: a[2] || "", n: Math.min(3, Math.max(1, +a[3] || 1)) }; }); k.mis = k.mis || {}; k.mis[q && q.d || dayKey()] = J; k.misD = Object.assign({ obj: 0, ch: 0, so: 0 }, q && q.r); persist(); }
         }
         return r;
     };
     const resultsPacketM = resultsPacket;
     resultsPacket = function () {
         const J = (cls().misR || {})[dayKey()] || {}, o = {}, W = {};
-        Object.keys(J).forEach(id => { if (J[id].ts) { o[id] = J[id]; if (J[id].as) miG(id).forEach(s => { W[s.id] = 1; }); } });
+        Object.keys(J).forEach(id => { if (J[id].ts) { o[id] = Object.assign({}, J[id]); ["rq", "av9", "dit", "juT", "wuT"].forEach(x => { delete o[id][x]; }); if (J[id].as) miG(id).forEach(s => { W[s.id] = 1; }); } });
         const U = Object.keys(W);
         ui.asG = U.length ? runners().map(s => s.id).concat(U) : null;
         let R;
@@ -44766,11 +44781,11 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     function miTuile(x, co) {
         const z = x.z, s = x.s, d = rlD(x.c), M = miMm(), b = (t, k, v, g) => `<button class="${g || ""}" data-rl="${k}" ${v != null ? `data-v="${v}"` : ""}>${t}</button>`, lp = S.settings.trackLen / S.settings.plotDist, n = x.c.periods.length;
         if (!z) { const V = x.c.periods.map((_, i) => ofL(s.id, x.c, i)); return `<div class="mi-z"><h2>${esc(chN(s))}</h2><p class="mi-g">${V.some(v => v != null) ? V.map(v => rlVal(x.c, v)).join(", ") : `objectif ${withCourse(x.c.id, () => { const t = d ? targetTime(s, 0) : targetPlots(s, 0); return t == null ? "à fixer" : rlVal(x.c, t) + rlU(x.c, t); })}`}</p></div>`; }
-        const kk = z.ph === "rest" || z.ph === "fin" ? Math.max(0, z.k - 1) : z.k, N = z.n[kk] || 0, E = co ? miEcart(z) : null, tg = withCourse(x.c.id, () => d ? targetTime(s, kk) : targetPlots(s, kk)), cle = z.cid + ":" + kk + ":" + (z.ph === "run" ? "c" : "r"), av = E ? ((M.av9 || {})[s.id] || 0) % 3 : 0, dit = E && ((M.dit || {})[s.id] || "") === cle + E.k;
-        const st = E ? z.ph === "run" ? { r: ["far", "en retard"], a: ["near", "en avance"], o: ["ok", "dans le rythme"] }[E.k] : { r: ["far", "sous l'objectif"], a: ["near", "au-dessus"], o: ["ok", "objectif tenu"] }[E.k] : null;
+        const kk = z.ph === "rest" || z.ph === "fin" ? Math.max(0, z.k - 1) : z.k, N = z.n[kk] || 0, X9 = co ? rcCtx(s.id) : null, E = X9 && X9.k ? X9 : null, tg = withCourse(x.c.id, () => d ? targetTime(s, kk) : targetPlots(s, kk));
+        const nv = rcNiv(ui.mi.sid), q9 = co ? rcQ(rcCtx(s.id)) : {}, vuS = nv === 1 || q9.done || q9.said, st = !E ? null : !vuS ? ["ne", "à toi de voir"] : z.ph === "run" ? { r: ["far", "en retard"], a: ["near", "en avance"], o: ["ok", "dans le rythme"] }[E.k] : { r: ["far", "sous l'objectif"], a: ["near", "au-dessus"], o: ["ok", "objectif tenu"] }[E.k];
         const act = z.ph === "run" ? d ? b("Passage", "pas") + b("Arrivée", "arr", null, "go") : b("−1 plot", "nb", -1) + b("+1 plot", "nb", 1, "go") + b("+1 tour", "nb", lp) : d ? "" : b("−1 plot", "nb", -1) + b("+½ plot", "nb", .5) + b("+1 plot", "nb", 1);
         return `<div class="mi-z"><div class="mi-zh"><h2>${esc(chN(s))}</h2>${st ? `<span class="mi-st ${st[0]}">${st[1]}</span>` : ""}</div><p class="mi-g"><b>${d ? z.ph === "run" ? z.L.length ? mmss(z.L[z.L.length - 1]) : "en course" : mmss(N) : fp(N)}</b>${d ? z.ph === "run" && z.L.length ? ` passage ${z.L.length}` : "" : tg != null ? ` sur ${fp(tg)} plots` : " plots"}${n > 1 ? `, ${d ? "course" : "série"} ${kk + 1}` : ""}</p>
-      ${E ? `<div class="mi-ph"><p>« ${MI_P[E.k][av]} »</p><button data-mi="dit" data-v="${s.id}|${cle + E.k}" class="${dit ? "ok" : ""}">${dit ? "✓ Conseil donné" : "Je l'ai dit"}</button><button data-mi="autre" data-v="${s.id}">Autre phrase</button></div>` : ""}<div class="mi-zb n${(act.match(/<button/g) || []).length}">${act}</div></div>`;
+      ${co ? nv === 1 || ui.rcT === s.id ? rcPan(s.id) : `<div class="rcp"><div class="rc-b"><button data-mi="cons9" data-v="${s.id}">${q9.f ? "✓ Conseil donné" : "Conseiller"}</button></div></div>` : ""}<div class="mi-zb n${(act.match(/<button/g) || []).length}">${act}</div></div>`;
     }
     function miGrille(s, r) {
         const c = miC(rlOk), G = miG(s.id);
@@ -44796,7 +44811,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         const G = miG(s.id), M = miMm(), O = M.ob || {}, x = G.find(y => y.id === ui.mi.o) || G.find(y => !O[y.id]) || G[0];
         if (!x) return `<p>Choisis d'abord les élèves que tu suis, dans « Avant ».</p>`;
         const o = O[x.id] || {}, i = G.indexOf(x);
-        return `<div class="pz-pl mi-ob">${G.map(y => `<button data-mi="obsE" data-v="${y.id}" aria-pressed="${y === x}" class="${O[y.id] ? "ok" : ""}">${O[y.id] ? "✓ " : ""}${esc(chN(y))}</button>`).join("")}</div><section class="mi-p mi-of" style="--tc:${teamColor(x.equipe)}"><h2>${esc(chN(x))}</h2>${MI_O.map(q => `<h3>${q[1]}</h3><div class="mi-3">${q[2].map((t, j) => `<button data-mi="obs" data-v="${x.id}|${q[0]}|${j}" aria-pressed="${o[q[0]] === j}">${t}</button>`).join("")}</div>`).join("")}<h3>Ma remarque</h3><textarea rows="2" data-mitx="ob|${x.id}" placeholder="Si je veux ajouter quelque chose">${esc(o.t || "")}</textarea></section><div class="mi-a">${mB("vue", "Mon bilan", "", "ap")}${mB("obsE", i < G.length - 1 ? "Élève suivant" : "Revenir au premier", "go", G[(i + 1) % G.length].id)}</div>`;
+        return `<div class="pz-pl mi-ob">${G.map(y => `<button data-mi="obsE" data-v="${y.id}" aria-pressed="${y === x}" class="${O[y.id] ? "ok" : ""}">${O[y.id] ? "✓ " : ""}${esc(chN(y))}</button>`).join("")}</div><section class="mi-p mi-of" style="--tc:${teamColor(x.equipe)}"><h2>${esc(chN(x))}</h2>${MI_O.slice(0, 3).map(q => `<h3>${q[1]}</h3><div class="mi-3">${q[2].map((t, j) => `<button data-mi="obs" data-v="${x.id}|${q[0]}|${j}" aria-pressed="${o[q[0]] === j}">${t}</button>`).join("")}</div>`).join("")}<h3>Le conseil que je donne</h3>${rcPan(x.id, 1)}<h3>Ma remarque</h3><textarea rows="2" data-mitx="ob|${x.id}" placeholder="Si je veux ajouter quelque chose">${esc(o.t || "")}</textarea></section><div class="mi-a">${mB("vue", "Mon bilan", "", "ap")}${mB("obsE", i < G.length - 1 ? "Élève suivant" : "Revenir au premier", "go", G[(i + 1) % G.length].id)}</div>`;
     }
     function miMat(s) {
         const M = miMm(), n = dpN(), eq = classTeams().length, U = S.settings.wuEl, W = U && U.L && U.L.length ? U.L[Math.min(ui.mi.w || 0, U.L.length - 1)] : null, i = M.wuI == null ? -1 : M.wuI, st = W ? W.s : [];
@@ -44933,24 +44948,19 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         const d = $("#dock"), o = $("#asC");
         if (!asM() || !d) { if (o) o.remove(); return; }
         const ch = race().chrono, V = [];
-        let vu = 0;
         let h = "";
-        if (ch.status === "running" && !isBal()) {
-            const F = foM() ? foGr() : [course()];
-            F.forEach(c => withCourse(c.id, () => {
-                if (isDist()) return;
-                const L = locate(elapsed());
-                if (!L.seg || L.seg.type === "rest" || L.into < 25) return;
-                vu = 1;
-                racers().forEach(s => { const t = targetPlots(s, L.seg.p), n = countsOf(s.id)[L.seg.p] || 0; if (t == null) return; const e = n - t * L.into / L.seg.dur; if (e < -1.5 || e > 1) V.push([s, e]); });
-            }));
-            V.sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]));
-            const t9 = isDist() ? document.querySelector("#tiles .stile.tard") : null, x = t9 && elO(t9.id.replace("tile-", ""));
-            h = V.length ? `<b>${esc(chN(V[0][0]))} est en ${V[0][1] < 0 ? "retard" : "avance"}.</b> « ${MI_P[V[0][1] < 0 ? "r" : "a"][0]} »` : x ? `<b>${esc(chN(x))} dépasse son temps prévu.</b> « Tiens bon, garde ta foulée jusqu'à la ligne. »` : !vu ? "" : `<b>Le groupe est dans le rythme.</b> « ${MI_P.o[0]} »`;
+        if (ch.status === "running" || foM() && foRun()) {
+            const nv = rcNiv(ui.as.sid);
+            if (nv === 1) {
+                let pire = null;
+                racers().concat(foM() ? runners() : []).filter((x, i, a) => a.indexOf(x) === i).forEach(s => { const X = rcCtx(s.id); if (!X.k || rcQ(X).f) return; V.push([s, X]); if (!pire || X.k !== "o" && pire[1].k === "o") pire = V[V.length - 1]; });
+                if (pire) h = `<b>${esc(chN(pire[0]))}</b>${pire[1].k ? `, ${pire[1].ph === "c" ? RC_S[pire[1].k] : "pour la suite"}` : ""}${rcPan(pire[0].id)}`;
+            }
+            h = (h || (nv > 1 ? "<b>À toi de voir qui en a besoin.</b>" : "")) + `<button data-mi="asCo">Conseiller ${nv === 1 && h ? "un autre élève" : "un élève"}</button>`;
         }
         if (!h) { if (o) o.remove(); return; }
         const p = o || (() => { const e = document.createElement("div"); e.id = "asC"; const t = $("#dkTools"); if (t) t.parentNode.insertBefore(e, t); else d.appendChild(e); return e; })();
-        if (p._h !== h) { p.innerHTML = `<small>Conseil à donner</small><p>${h}</p>`; p._h = h; }
+        if (p._h !== h) { p.innerHTML = `<small>Conseil à donner</small><div>${h}</div>`; p._h = h; }
     }
 
     /* ---------- Rendu et gestes ---------- */
@@ -45000,6 +45010,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         e.stopPropagation();
         if (asM()) {
             if (k === "asQ") { const q = () => { asFin("pe"); goM("eps"); window.scrollTo(0, 0); }; return race().chrono.status === "running" ? confirmBox("Quitter l'animation", "Le chrono continue. Tu pourras reprendre la course.", "Quitter", q) : q(); }
+            if (k === "asCo") return rcMod(null);
             if (k === "cons") return modal(`<div class="mi"><div class="an-aft"><h2>Consignes</h2><button class="btn primary" data-action="modalClose">Fermer</button></div>${asDire(foMaitre()).map((x, i) => `<p>${i + 1}. ${x}</p>`).join("")}</div>`, "jx-modal mi-md");
             return;
         }
@@ -45018,6 +45029,7 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         else if (k === "dep") { const c = rgC(v), t0 = Date.now(), X = miZ(c); if (X.some(x => x.z && (x.z.ph === "run" || x.z.ph === "rest"))) return toast("Un chrono tourne déjà pour un de ces élèves."); X.forEach(x => { const z = zNeuf(x.s.id, s.id, x.c); zDep(z); z.t0 = t0; }); if (S.settings.sonEl) playKind("horn"); keepAwake(true); }
         else if (k === "stop") return confirmBox("Arrêter les chronos", "Les plots déjà comptés sont gardés.", "Arrêter", () => { zs().filter(z => z.by === s.id).forEach(z => { withZ(z, () => { if (z.ph === "run" && !rlD(rcC()) && z.n[z.k]) rcNote(z.k); }); delete S.rlZ[z.sid]; }); miNote(); miRend(); });
         else if (k === "clos") { zs().filter(z => z.by === s.id).forEach(z => { delete S.rlZ[z.sid]; }); const L = miCrs(rlOk), i = L.indexOf(miC(rlOk)); if (i < L.length - 1) { ui.mi.cid = L[i + 1].id; toast("✓ Résultats enregistrés. Course suivante prête."); } else { ui.mi.v = "ap"; toast("✓ Résultats enregistrés."); } miNote(); return haut(); }
+        else if (k === "cons9") { ui.rcT = ui.rcT === v ? null : v; return miRend(); }
         else if (k === "dit") { const a = v.split("|"); M.dit = M.dit || {}; M.cs = M.cs || {}; if (M.dit[a[0]] === a[1]) return; M.dit[a[0]] = a[1]; M.cs[a[0]] = (M.cs[a[0]] || 0) + 1; }
         else if (k === "autre") { M.av9 = M.av9 || {}; M.av9[v] = ((M.av9[v] || 0) + 1) % 3; }
         else if (k === "jdep") { M.juT = { cid: v, t0: Date.now() }; ui.mi.pj = -1; ui.mi.p = null; if (S.settings.sonEl) playKind("horn"); keepAwake(true); }
@@ -45041,6 +45053,200 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
     }, true);
     document.addEventListener("input", e => { const v = e.target && e.target.dataset && e.target.dataset.mitx; if (!v || !ui.mi || !isEleve()) return; const M = miMm(), t = e.target.value.slice(0, 400), a = v.split("|"); if (a[0] === "tx") M.tx = t; else { M.ob = M.ob || {}; (M.ob[a[1]] = M.ob[a[1]] || {}).t = t; } miNote(); });
     if (/^127\./.test(location.hostname)) window.miT = { de: miDe, a: miA, g: id => miG(id).map(s => s.id), asM: () => asM(), ju: d => { const M = miMm(); M.juT.t0 -= d * 1000; }, pose: (id, r, g, c) => miPose(id, m => { m.r = r; m.g = g; if (c) m.c = c; }) };
+
+    /* =================================================================
+       CONSEILLER : méthode R.A.C. (reconnaître, agir, cibler le résultat), trois niveaux d'aide.
+       1 : je dis la formule. 2 : je choisis la bonne. 3 : je formule seul, puis je me vérifie.
+       ================================================================= */
+    const RC_N = ["", "Je dis", "Je choisis", "Je formule seul"];
+    const RC_S = { a: "en avance", o: "dans le rythme", r: "en retard", ep: "épaules crispées", so: "souffle court", re: "regard au sol", ma: "il marche" };
+    /* Pendant la course */
+    const RC_F = {
+        a: [["Belle énergie.", "Ralentis un peu jusqu'au prochain plot", "pour tenir jusqu'au bout."], ["Tu es bien en action.", "Cale ton allure sur un rythme régulier", "pour garder de la réserve."]],
+        o: [["Ton allure est régulière.", "Garde ce rythme jusqu'au prochain plot", "pour atteindre ton objectif."], ["Tu gères bien ton effort.", "Synchronise ta respiration avec tes foulées", "pour rester régulier."]],
+        r: [["Tu restes dans ta course.", "Allonge un peu ta foulée jusqu'au prochain plot", "pour revenir à ton allure."], ["Tu continues, c'est bien.", "Accélère doucement jusqu'au prochain plot", "pour te rapprocher de ton objectif."]],
+        ep: [["Ta foulée est régulière.", "Relâche tes épaules et tes mains", "pour économiser ton énergie."]],
+        so: [["Tu t'accroches, bravo.", "Souffle longuement sur trois foulées", "pour retrouver ton souffle."]],
+        re: [["Tu es dans ton effort.", "Porte ton regard loin devant toi", "pour mieux respirer."]],
+        ma: [["Tu as pris le temps de souffler.", "Repars en trottinant jusqu'au prochain plot", "pour rester dans ta course."]],
+        fin: [["Tu as bien géré ton effort.", "Accélère doucement jusqu'au signal", "pour finir fort."]]
+    };
+    /* En récupération, le conseil porte sur la série suivante */
+    const RC_R = {
+        so: [["Tu t'accroches, bravo.", "Marche en soufflant longuement", "pour retrouver ton souffle."]],
+        a: [["Tu as beaucoup d'énergie.", "Pars un peu plus doucement à la prochaine série", "pour garder la même allure partout."]],
+        o: [["Tu as tenu ton allure.", "Marche en soufflant lentement", "pour bien repartir."]],
+        r: [["Tu as terminé ta série.", "Relance ton allure dès le premier plot de la prochaine", "pour te rapprocher de ton objectif."]]
+    };
+    /* Après la dernière série */
+    const RC_Z = {
+        so: [["Tu t'accroches, bravo.", "Marche en soufflant longuement", "pour retrouver ton souffle."]],
+        a: [["Tu as beaucoup d'énergie.", "Pars plus doucement à la prochaine leçon", "pour garder la même allure partout."]],
+        o: [["Tu as tenu ton allure.", "Marche en soufflant lentement", "pour bien récupérer."]],
+        r: [["Tu as tenu jusqu'au bout.", "Pars à ton allure dès le premier plot la prochaine fois", "pour te rapprocher de ton objectif."]]
+    };
+    const rcT = X => X.ph === "r" ? RC_R : X.ph === "f" ? RC_Z : RC_F;
+    const rcForm = (X, k, i) => { const T = k === "o" && X.fin ? { o: RC_F.fin } : rcT(X), L = T[k] || RC_F[k]; return L[(i || 0) % L.length]; };
+    const rcTxt = f => `${f[0]} ${f[1]} ${f[2]}`;
+    const rcBlo = f => `<div class="rc9"><p class="r"><b>R</b><span>${f[0]}</span></p><p class="a"><b>A</b><span>${f[1]}</span></p><p class="c"><b>C</b><span>${f[2]}</span></p></div>`;
+    const rcRap = () => rcBlo(["Je dis ce qui est réussi.", "Je donne une seule consigne à faire.", "J'explique ce que ça lui apporte."]);
+    const rcMoi = () => ui.as ? ui.as.sid : ui.mi && ui.mi.sid, rcMm = () => miB(rcMoi()), rcRole = r => r === "co" || r === "as" || r === "ob";
+    const rcNiv = sid => { const m = miDe(sid) || {}; return +m.n || +(cls().cnN || {})[sid] || 1; };
+
+    /* ---------- La situation du coureur ---------- */
+    /* d : écart en plots par rapport à l'allure prévue ; près d'une limite, les deux réponses sont acceptées */
+    function rcEtat9(n, tg, fr, run) { const d = n - tg * (run ? fr : 1), lo = run ? -1.25 : -.75, k = d < lo ? "r" : d > .75 ? "a" : "o", acc = [k]; if (Math.abs(d - lo) < .35) acc.push(k === "r" ? "o" : "r"); if (Math.abs(d - .75) < .35) acc.push(k === "a" ? "o" : "a"); return { k, acc }; }
+    function rcCtx(sid) {
+        const X = { sid, k: null, acc: [], ph: "c", cid: "", p: 0, cle: "x" }, s = elO(sid), r = ui.as ? "as" : miRole(rcMoi());
+        if (r === "ob") { const o = (rcMm().ob || {})[sid] || {}, L = []; if (o.at === 1) L.push("ep"); if (o.re === 2) L.push("so"); if (o.at === 2) L.push("re"); if (o.al === 1) L.push("a"); if (o.al === 2) L.push("r"); if (!L.length && (o.al === 0 || o.re === 0 || o.at === 0)) L.push("o"); X.obs = 1; X.k = L[0] || null; X.acc = L; X.cle = "ob"; return X; }
+        if (r === "co") {
+            const z = zDe(sid);
+            if (!z) return X;
+            const c = rgC(z.cid), run = z.ph === "run", kk = run ? z.k : Math.max(0, z.k - 1), n = c.periods.length;
+            X.cid = c.id; X.p = kk; X.ph = run ? "c" : z.ph === "fin" ? "f" : "r"; X.cle = c.id + ":" + kk + X.ph;
+            if (rlD(c)) return X;
+            const tg = withCourse(c.id, () => targetPlots(s, kk)), into = run ? c.periods[kk].dur - withZ(z, rcEtat).v : 0;
+            if (tg == null) return X;
+            if (run && into < Math.min(30, c.periods[kk].dur / 3)) { X.tot = 1; return X; }
+            X.fin = run && kk === n - 1 && into / c.periods[kk].dur > .7;
+            return Object.assign(X, rcEtat9(z.n[kk] || 0, tg, into / c.periods[kk].dur, run));
+        }
+        const c = foPour(foMaitre(), s);
+        return withCourse(c.id, () => {
+            X.cid = c.id;
+            const st = race().chrono.status;
+            if (isDist() || isBal()) { X.cle = c.id; return X; }
+            if (st === "idle") { X.tot = 1; return X; }
+            const L = locate(elapsed()), done = st === "done" || !L.seg, n = P().length, run = !done && L.seg.type !== "rest", kk = done ? n - 1 : L.seg.p, tg = targetPlots(s, kk);
+            X.p = kk; X.ph = run ? "c" : done ? "f" : "r"; X.cle = c.id + ":" + kk + X.ph;
+            if (tg == null) return X;
+            if (run && L.into < Math.min(30, L.seg.dur / 3)) { X.tot = 1; return X; }
+            X.fin = run && kk === n - 1 && L.into / L.seg.dur > .7;
+            return Object.assign(X, rcEtat9(countsOf(sid)[kk] || 0, tg, run ? L.into / L.seg.dur : 1, run));
+        });
+    }
+    /* Question en cours pour ce coureur ; elle recommence à la série suivante */
+    function rcQ(X) { const M = rcMm(); M.rq = M.rq || {}; const q = M.rq[X.sid]; return q && q.c === X.cle ? q : M.rq[X.sid] = { c: X.cle, t: [], i: 0 }; }
+    const rcCle = (X, q) => q.v || q.k || X.k;
+    const rcWhy = (X, k) => { const p = esc(elO(X.sid).prenom); return X.ph !== "c" && (k === "a" || k === "o" || k === "r") ? { a: `${p} a dépassé son objectif : partir plus doucement aide à rester régulier.`, o: `${p} a tenu son objectif : bien récupérer aide à recommencer.`, r: `${p} n'a pas encore atteint son objectif : prendre son allure dès le départ va l'aider.` }[k] : { a: `${p} a de l'avance sur son objectif : ralentir un peu l'aide à tenir.`, o: `${p} est dans son rythme : l'encourager aide à rester régulier.`, r: `${p} a un peu de retard sur son objectif : allonger la foulée l'aide à revenir.`, ep: "Des épaules relâchées dépensent moins d'énergie.", so: "Souffler longuement aide à reprendre de l'air.", re: "Regarder loin ouvre la poitrine et aide à respirer.", ma: "Trottiner doucement aide à repartir sans se brusquer." }[k]; };
+    const rcMel = (L, g) => { let h = 7; for (let i = 0; i < g.length; i++) h = (h * 31 + g.charCodeAt(i)) % 9973; const R = L.slice(), o = []; while (R.length) { h = (h * 17 + 11) % 9973; o.push(R.splice(h % R.length, 1)[0]); } return o; };
+    function rcOpt(X, q) { const k = rcCle(X, q), O = ["ep", "so", "re", "ma"], ob = O.indexOf(k) >= 0, L = X.obs ? [k].concat(rcMel(["a", "o", "r", "ep", "so", "re"].filter(x => X.acc.indexOf(x) < 0), X.sid).slice(0, 2)) : ob ? [k].concat(rcMel(O.filter(x => x !== k), X.sid + k).slice(0, 2)) : ["a", "o", "r"]; return rcMel(L, X.sid + X.cle + (ob ? k : "")); }
+    const rcB = (k, t, c, v, d) => `<button class="${c || ""}" data-rc="${k}" ${v != null ? `data-v="${v}"` : ""} ${d ? "disabled" : ""}>${t}</button>`;
+
+    /* ---------- Le panneau, commun au coach, à l'observateur et à l'assistant ---------- */
+    function rcPan(sid, grand) {
+        const X = rcCtx(sid), q = rcQ(X), n = rcNiv(rcMoi()), k = rcCle(X, q), voir = X.obs ? "" : `<div class="rc-v">${ui.rcV === sid ? ["ep", "so", "re", "ma"].map(x => rcB("vu", RC_S[x].charAt(0).toUpperCase() + RC_S[x].slice(1), q.v === x ? "on" : "", x)).join("") : rcB("voir", q.v ? `Je vois : ${RC_S[q.v]}` : "Je vois autre chose", "li")}</div>`;
+        const nou = `<div class="rc-b">${rcB("nou", "Nouveau conseil", "")}</div>`;
+        let h = "";
+        if (q.f) h = `<p class="rc-ok">✓ Conseil donné</p>${nou}`;
+        else if (!k) h = `<p class="rc-i">${X.obs ? "Regarde d'abord, puis touche ce que tu vois au-dessus." : X.tot ? "Observe d'abord : le conseil arrive après 30 secondes de course." : "Touche ce que tu vois."}</p>${X.obs ? "" : X.tot || q.v ? voir : `<div class="rc-v">${["ep", "so", "re", "ma"].map(x => rcB("vu", RC_S[x].charAt(0).toUpperCase() + RC_S[x].slice(1), "", x)).join("")}</div>`}`;
+        else if (n === 1) h = `${rcBlo(rcForm(X, k, q.i))}<div class="rc-b">${rcB("dit", "Je l'ai dit", "go")}${(rcT(X)[k] || RC_F[k]).length > 1 && !X.fin ? rcB("alt", "Autre formule") : ""}</div>${voir}`;
+        else if (n === 2) h = q.done ? `${rcBlo(rcForm(X, q.k, 0))}<p class="rc-i"><b>✓ Bon choix${q.t.length > 1 ? `, au ${q.t.length}e essai` : ""}.</b> ${rcWhy(X, q.k)}</p><div class="rc-b">${rcB("dit", "Je l'ai dit", "go")}</div>` : `<p class="rc-i"><b>Quel conseil va l'aider maintenant ?</b></p><div class="rc-o">${rcOpt(X, q).map(x => rcB("ch", `« ${rcTxt(rcForm(X, x, 0))} »`, q.t.indexOf(x) >= 0 ? "no" : "", x, q.t.indexOf(x) >= 0)).join("")}</div>${q.t.length ? `<p class="rc-i"><b>Regarde encore.</b> ${X.obs || q.v ? "Relis ce que tu as vu, puis cherche la consigne qui y répond." : "Compare ses plots au temps déjà passé."}</p>` : ""}${voir}`;
+        else if (!q.j && !q.v && !X.obs) h = `<p class="rc-i"><b>1. Où en est-il ?</b></p><div class="rc-3">${["a", "o", "r"].map(x => rcB("juge", { a: "En avance", o: "Dans le rythme", r: "En retard" }[x], "", x)).join("")}</div>${voir}`.replace("Où en est-il", `Où en est ${esc(elO(sid).prenom)}`);
+        else if (!q.said) h = `<p class="rc-i"><b>${X.obs ? "Je" : "2. Je"} donne mon conseil avec mes mots.</b></p>${rcRap()}<div class="rc-b">${rcB("said", "Je l'ai dit", "go")}</div>`;
+        else h = `${q.j ? `<p class="rc-i"><b>${q.ok ? "✓ Bien vu." : "Regarde encore la prochaine fois."}</b> ${rcWhy(X, q.k)}</p>` : ""}<p class="rc-i"><b>Dans mon conseil, il y avait :</b></p><div class="rc-c">${["Ce qui est réussi (R)", "Une seule consigne (A)", "À quoi elle sert (C)"].map((t, i) => `<button class="mi-ck" data-rc="mas" data-v="${i}" role="checkbox" aria-checked="${!!((q.m || 0) & 1 << i)}"><i>✓</i>${t}</button>`).join("")}</div>${q.m != null && q.m !== 7 ? `<p class="rc-i">${!(q.m & 1) ? "Commence par dire ce qui est réussi." : !(q.m & 2) ? "Donne une seule chose à faire, avec un verbe d'action." : "Dis à quoi sert ta consigne : « pour… »"}</p>` : ""}${q.sh ? rcBlo(rcForm(X, k, 0)) : ""}<div class="rc-b">${rcB("dit", "Terminer", "go")}${q.sh ? "" : rcB("sh", "Voir une formule")}</div>`;
+        return `<div class="rcp${grand ? " g" : ""}" data-rcs="${sid}">${h}</div>`;
+    }
+    function rcLog(X, q) {
+        const M = rcMm(), n = rcNiv(rcMoi()), k = rcCle(X, q);
+        M.cl = M.cl || [];
+        M.cl.push([X.sid, k, n, n === 2 ? q.t.length : 0, n === 3 ? q.m || 0 : -1, X.cid, X.p, n === 2 ? q.t.length > 1 ? q.t[0] : k : n === 3 ? q.j || "" : ""]);
+        if (M.cl.length > 60) M.cl.shift();
+        M.cs = M.cs || {};
+        M.cs[X.sid] = (M.cs[X.sid] || 0) + 1;
+    }
+    const rcRe = () => { const m = document.querySelector(".rc-mod"); if (m) rcMod(ui.rcA); if (ui.mi && !asM()) miRend(); if (asM()) { const o = $("#asC"); if (o) o._h = ""; asConseil(); } };
+    /* Assistant : choisir un élève de son groupe, puis le conseiller */
+    function rcMod(sid) {
+        ui.rcA = sid || null;
+        const G = runners(), s = sid && elO(sid);
+        modal(`<div class="mi rc-mod"><div class="an-aft"><h2>${s ? `Conseiller ${esc(s.prenom)}` : "Qui a besoin d'un conseil ?"}</h2><button class="btn primary" data-action="modalClose">Fermer</button></div>${s ? `<p>${rcPos(s)}</p>${rcPan(sid, 1)}<div class="btn-row">${rcB("liste", "Choisir un autre élève", "btn ghost")}</div>` : `<div class="mi-n">${G.map(x => `<button data-rc="eleve" data-v="${x.id}" style="--tc:${teamColor(x.equipe)}"><b>${esc(chN(x))}</b><small>${rcPos(x)}</small></button>`).join("")}</div>`}</div>`, "jx-modal mi-md");
+    }
+    const rcPos = s => { const c = foPour(foMaitre(), s); return withCourse(c.id, () => { if (isBal()) return "passage de balise"; if (isDist()) { const t = targetTime(s, 0); return t == null ? "" : `objectif ${mmss(Math.round(t))}`; } const L = locate(elapsed()), p = L.seg ? L.seg.p : P().length - 1, t = targetPlots(s, p); const n9 = countsOf(s.id)[p] || 0; return `${fp(n9)} plot${n9 >= 2 ? "s" : ""}${t == null ? "" : ` sur ${fp(t)}`}, série ${p + 1}`; }); };
+    window.addEventListener("click", e => {
+        const t = e.target.closest && e.target.closest("[data-rc]");
+        if (!t || t.disabled || !(ui.mi || ui.as)) return;
+        e.stopPropagation();
+        const k = t.dataset.rc, v = t.dataset.v, Z = t.closest("[data-rcs]");
+        if (k === "eleve") return rcMod(v);
+        if (k === "liste") return rcMod(null);
+        if (!Z) return;
+        const X = rcCtx(Z.dataset.rcs), q = rcQ(X), M = rcMm();
+        if (k === "voir") { ui.rcV = X.sid; return rcRe(); }
+        if (k === "vu") { q.v = q.v === v ? "" : v; q.t = []; q.done = 0; ui.rcV = null; }
+        else if (k === "alt") q.i = (q.i || 0) + 1;
+        else if (k === "ch") { q.t.push(v); if (q.v ? v === q.v : X.acc.indexOf(v) >= 0) { q.done = 1; q.k = v; } }
+        else if (k === "juge") { q.j = v; q.ok = X.acc.indexOf(v) >= 0 ? 1 : 0; q.k = q.ok ? v : X.k; }
+        else if (k === "said") { q.said = 1; q.k = q.k || rcCle(X, q); }
+        else if (k === "mas") q.m = (q.m || 0) ^ 1 << +v;
+        else if (k === "sh") q.sh = 1;
+        else if (k === "dit") { if (q.f) return; q.k = q.k || rcCle(X, q); rcLog(X, q); q.f = 1; anVib(); }
+        else if (k === "nou") M.rq[X.sid] = { c: X.cle, t: [], i: (q.i || 0) + 1 };
+        M.r = M.r || miRole(rcMoi());
+        M.ts = Date.now();
+        persist();
+        rcRe();
+    }, true);
+
+    /* ---------- Résultats, pour l'élève et pour l'enseignant ---------- */
+    function rcStat(M) {
+        const L = M && M.cl || [], n = L.length;
+        if (!n) return null;
+        const N = L[n - 1][2], A = L.filter(x => x[2] === N), m = A.length, cpt = f => { const o = {}; A.forEach(x => { const k = f(x); if (k) o[k] = (o[k] || 0) + 1; }); return Object.keys(o).sort((a, b) => o[b] - o[a]).map(k => [k, o[k]]); };
+        const S9 = { n, N, m, sit: cpt(x => x[1]) };
+        if (N === 2) { S9.bon = A.filter(x => x[3] === 1).length; S9.sur = m; S9.conf = cpt(x => x[3] > 1 && x[7] !== x[1] ? x[1] + ">" + x[7] : "")[0]; }
+        if (N === 3) { const J = A.filter(x => x[7]); S9.sur = J.length; S9.bon = J.filter(x => x[7] === x[1]).length; S9.conf = cpt(x => x[7] && x[7] !== x[1] ? x[1] + ">" + x[7] : "")[0]; S9.rac = [1, 2, 4].map(b => A.filter(x => x[4] & b).length); }
+        const t = S9.sur ? S9.bon / S9.sur : 1;
+        S9.pro = m < 4 || N > 1 && S9.sur < 4 ? null : N === 1 ? 2 : N === 2 ? t >= .75 ? 3 : t < .5 ? 1 : 2 : t < .5 ? 2 : 3;
+        return S9;
+    }
+    const rcMot = S9 => S9.N === 1 ? `${S9.n} conseil${pl(S9.n)} dit${pl(S9.n)}` : S9.N === 2 ? `${S9.bon} bon${pl(S9.bon)} choix sur ${S9.sur} du premier coup` : `${S9.sur ? `${S9.bon} situation${pl(S9.bon)} bien jugée${pl(S9.bon)} sur ${S9.sur}` : `${S9.m} conseil${pl(S9.m)}`}`;
+    const rcConf = S9 => { if (!S9.conf) return ""; const a = S9.conf[0].split(">"); return `Confond « ${RC_S[a[0]]} » avec « ${RC_S[a[1]]} » (${S9.conf[1]} fois).`; };
+    const rcDet = S9 => [`Situations : ${S9.sit.slice(0, 4).map(x => `${RC_S[x[0]] || x[0]} ${x[1]}`).join(", ")}.`, rcConf(S9), S9.rac ? `Il dit avoir mis : R ${S9.rac[0]}, A ${S9.rac[1]}, C ${S9.rac[2]} sur ${S9.m}.`.replace("Il dit", "L'élève dit") : ""].filter(Boolean).join(" ");
+    function rcRecap() {
+        const J = dayKey(), L = miL().filter(s => miA(s.id) && miA(s.id).ts), H = sid => Object.keys(cls().misR || {}).filter(d => d !== J && rcStat(cls().misR[d][sid])).sort().slice(-3).map(d => { const x = rcStat(cls().misR[d][sid]); return `${d.slice(8, 10)}/${d.slice(5, 7)} : ${RC_N[x.N].toLowerCase()}, ${rcMot(x)}`; });
+        const lig = s => { const S9 = rcStat(miA(s.id)), r = miRole(s.id), ch = (cls().cnN || {})[s.id], h = H(s.id); return `<div class="rk" style="--tc:${teamColor(s.equipe)}"><div><b>${esc(chN(s))}</b><small>${r ? MI_R[r][0] : ""}</small></div><div>${S9 ? `<b>${RC_N[S9.N]} : ${rcMot(S9)}</b><small>${rcDet(S9)}</small>` : `<b>${miStats(s.id).map(x => `${esc(String(x[0]))} ${x[1]}`).join(", ")}</b>`}${h.length ? `<small>Avant : ${h.join(" ; ")}</small>` : ""}</div><div>${rcRole(r) ? `<small>Prochaine leçon${S9 && S9.pro ? `, conseillé : ${RC_N[S9.pro].toLowerCase()}` : S9 ? ", encore trop peu de conseils" : ""}</small><div class="rg-sg n3">${[1, 2, 3].map(n => `<button data-action="jx" data-k="rcN" data-v="${s.id}|${n}" aria-pressed="${ch === n}">${n === 3 ? "Seul" : RC_N[n]}</button>`).join("")}</div>` : ""}</div></div>`; };
+        const R = rcRecus(), ids = Object.keys(R);
+        return `<div class="mi"><div class="an-aft"><h2>Récapitulatif des missions</h2><button class="btn primary" data-action="jx" data-k="mis">Retour aux missions</button></div>${L.length ? `<p>Le niveau que vous touchez sera proposé à la prochaine leçon.</p>${L.map(lig).join("")}` : `<p>Aucun bilan reçu. Scannez les QR codes des tablettes élèves à la fin du cours.</p>`}${ids.length ? `<h3 class="rk-h">Conseils reçus par les coureurs</h3><p>À regarder avec eux : la série suivante a pu changer pour d'autres raisons.</p>${ids.map(id => `<div class="rk c" style="--tc:${teamColor(elO(id).equipe)}"><div><b>${esc(chN(elO(id)))}</b></div><div>${R[id].map(x => `<p>${rcLu(id, x)}</p>`).join("")}</div></div>`).join("")}` : ""}</div>`;
+    }
+    /* Conseils reçus par chaque coureur : [situation, course, série, conseiller] */
+    function rcRecus(k, d) { k = k || cls(); const J = (k.misR || {})[d || dayKey()] || {}, o = {}; Object.keys(J).forEach(by => (J[by].cl || []).forEach(x => { if (elO(x[0])) (o[x[0]] = o[x[0]] || []).push([x[1], x[5], x[6], by]); })); return o; }
+    function rcLu(sid, x) { const c = x[1] && rgC(x[1]), by = elO(x[3]), a = c && rlOk(c) ? ofL(sid, c, x[2]) : null, b = c && rlOk(c) && x[2] + 1 < c.periods.length ? ofL(sid, c, x[2] + 1) : null, u = c && rlD(c) ? "course" : "série"; return `« ${RC_F[x[0]] ? RC_F[x[0]][0][1] : ""} »${by ? `, par ${esc(chN(by))}` : ""}${a != null ? ` : ${u} ${x[2] + 1}, ${rlVal(c, a)}${rlU(c, a)}${b != null ? `, puis ${u} ${x[2] + 2}, ${rlVal(c, b)}${rlU(c, b)}` : ""}` : ""}`; }
+    Object.assign(J1, {
+        rcap: () => { modal(rcRecap(), "jx-modal mi-md"); },
+        rcN: el => { const a = el.dataset.v.split("|"), b = document.querySelector(".mi"), y = b ? b.parentNode.scrollTop : 0; cls().cnN = cls().cnN || {}; if (cls().cnN[a[0]] === +a[1]) delete cls().cnN[a[0]]; else cls().cnN[a[0]] = +a[1]; persist(); J1.rcap(); const n = document.querySelector(".mi"); if (n) n.parentNode.scrollTop = y; },
+        rcL: el => { const a = el.dataset.v.split("|"); miPose(a[0], m => { m.n = +a[1]; }); miRe(); }
+    });
+    const rcRecuHtml = (sid, R) => { const L = (R || rcRecus())[sid]; return L && L.length ? L.slice(-6).map(x => `<p>${rcLu(sid, x)}</p>`).join("") : ""; };
+    const cnViewHtmlC = cnViewHtml;
+    cnViewHtml = function (sid) { const h = cnViewHtmlC.apply(this, arguments), r = rcRecuHtml(sid); return r ? h.replace("</h2>", `</h2><div class="cn-v"><b>Conseils reçus</b><div>${r}</div></div>`) : h; };
+    /* Le QR code de retour ramène aussi les conseils dans le bilan du coureur */
+    const rvPaquetC = rvPaquet;
+    rvPaquet = function (t) { const p = rvPaquetC(t), R = rcRecus(), o = {}; Object.keys(R).forEach(id => { o[id] = R[id].slice(-4); }); if (Object.keys(o).length) p.cr = o; return p; };
+    const applySeanceC = applySeance;
+    applySeance = function (p) { const r = applySeanceC.apply(this, arguments), k = p && p.rv && S.classes.find(x => x.id === p.cid); if (k) { k.cr = p.cr ? { d: dayKey(), o: p.cr } : null; persist(); } return r; };
+    const rcBil = s => { const a = cls().cr, h = a && a.d === dayKey() ? rcRecuHtml(s.id, a.o) : rcRecuHtml(s.id); return h ? `<h2>Les conseils que j'ai reçus</h2><div class="rc-bi">${h}</div>` : ""; };
+
+    /* =================================================================
+       TESTS VMA : un seul test sélectionné, un seul chrono à l'écran.
+       ================================================================= */
+    const xtActionV = xtAction, vmNom = k => TEST_LBL[k] || "Un test";
+    xtAction = function (key, a) { const r = a === "go" && /^test-/.test(key) && runningTest(); if (r && r[0] !== key) return confirmBox("Un autre test est en cours", `${vmNom(r[0])} tourne encore. Voulez-vous le mettre en pause et lancer ${vmNom(key)} ?`, "Lancer", () => { xtActionV(r[0], "stop"); xtActionV(key, a); }); return xtActionV(key, a); };
+    J1.vmR = el => go("vma", el.dataset.v);
+    const vmMaj = () => {
+        const d = $("#dock"), on = ui.view === "vma" && isProf(), st = on ? race().chrono.status : "", seul = on && st !== "running" && st !== "paused", co = (ui.tProto || "cooper") === "cooper", o = $("#vmB");
+        document.body.classList.toggle("vm-s", !!(seul && co));
+        document.body.classList.toggle("vm-n", !!(seul && !co));
+        if (seul && !co) document.body.classList.remove("has-dock", "show-track");
+        const r = on && runningTest(), au = r && r[0] !== "test-" + (ui.tProto || "cooper");
+        if (!au) { if (o) o.remove(); return; }
+        const h = `<b>${vmNom(r[0])} est en cours</b><span>${esc(r[1].name)}, ${mmss(Math.ceil(r[1].left))}</span><button class="btn" data-action="jx" data-k="vmR" data-v="${r[0].slice(5)}">Y revenir</button>`;
+        if (!o) { const T = $("#main .tabs"); if (T) T.insertAdjacentHTML("afterend", `<div class="vm-b" id="vmB">${h}</div>`); } else if (o._h !== h) { const s = o.querySelector("span"), v = `${r[1].name}, ${mmss(Math.ceil(r[1].left))}`; if (s && o.querySelector("button").dataset.v === r[0].slice(5)) s.textContent = v; else o.innerHTML = h; o._h = h; }
+        if (d) return;
+    };
+    const renderVm = render;
+    render = function () { const r = renderVm.apply(this, arguments); vmMaj(); return r; };
+    setInterval(() => { try { if (ui.view === "vma") vmMaj(); } catch (e) { } }, 500);
 
     render();
 })();
