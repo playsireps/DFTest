@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.39 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.40 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -30957,7 +30957,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.39", date: "30 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.40", date: "30 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -38780,7 +38780,7 @@ catch (e) { }
     const pris_ = (I, k) => dispo(I.F)[k] && (k === "no" || (I.pre === "perso" ? I.on : PRE[I.pre]).indexOf(k) >= 0);
     function ouvrir(F) {
         const I = IMP(), P0 = S.ntPref || {}, n = k => k.students.filter(s => s.nt && F.el.some(e => e.ref === s.nt)).length;
-        const L = S.classes.filter(k => !k.demo), b = F.src === "nt" ? L.slice().sort((x, y) => n(y) - n(x))[0] : null;
+        const L = S.classes.filter(k => !k.demo || F.src === "nt" && n(k)), b = F.src === "nt" ? L.slice().sort((x, y) => n(y) - n(x))[0] : null;
         const c = b && n(b) ? b : F.classe ? L.find(k => nz(k.name) === nz(F.classe)) : F.src === "csv" && !cls().demo ? cls() : null;
         I.F = F;
         I.step = "choix";
@@ -38961,8 +38961,8 @@ catch (e) { }
     const RET = () => (ui.ntRet = ui.ntRet || { pre: "cycle", on: [], src: "" });
     const PRR = { cycle: ["vma", "perf", "note"], seance: ["vma", "perf", "ecart"] };
     function colonnes() {
-        const k = cls(), Z = RET(), Q = sources(), q = Q.find(x => x.id === Z.src) || Q[0], St = k.students.filter(s => s.nt), r1_ = v => Math.round(v * 10) / 10, C = [];
-        const col = (id, t, d, o, f) => { const V = St.map(s => [s.nt, f(s)]).filter(x => x[1] != null && x[1] !== "" && x[1] === x[1]); C.push({ id, t, d, o, V }); };
+        const k = cls(), Z = RET(), Q = sources(), q = Q.find(x => x.id === Z.src) || Q[0], St = ntCr(k) ? k.students : k.students.filter(s => s.nt), r1_ = v => Math.round(v * 10) / 10, C = [];
+        const col = (id, t, d, o, f) => { const V = St.map(s => [s.nt || s.id, f(s)]).filter(x => x[1] != null && x[1] !== "" && x[1] === x[1]); C.push({ id, t, d, o, V }); };
         col("vma", "VMA", "Met à jour la VMA du carnet", { nom: "VMA", type: "nombre", cle: (k.ntx || {}).v || undefined }, s => s.vma || null);
         col("perf", q && q.dist ? "Temps réalisé" : "Distance réalisée", q ? q.lab : "Aucune course enregistrée", { nom: q ? q.nom : "", type: q && q.dist ? "temps" : "distance" }, s => { const e = q && q.get(s); return e && e.m > 0 ? (q.dist ? (e.sec ? r1_(e.sec) : null) : Math.round(e.m)) : null; });
         col("pct", "% de VMA réalisé", q ? q.lab : "Aucune course enregistrée", { nom: q ? "% VMA, " + q.nom : "", type: "pourcent" }, s => { const e = q && q.get(s); return e && e.m > 0 && e.pct != null ? r1_(e.pct) : null; });
@@ -38975,16 +38975,39 @@ catch (e) { }
     const retOn = (Z, c) => c.V.length > 0 && (Z.pre === "perso" ? Z.on : PRR[Z.pre]).indexOf(c.id) >= 0;
     function renderRet() {
         const k = cls(), Z = RET();
-        if (!k.ntx) {
-            $("#main").innerHTML = subNav() + `<div class="nte"><div class="nte-t"><h1>Envoyer à N'Teacher</h1></div><p class="nte-q">Cette classe ne vient pas de N'Teacher. Importez-la d'abord depuis Ma classe : les élèves seront reconnus et vos résultats conservés.</p><button class="btn green" data-action="nte" data-k="imp">Importer depuis N'Teacher</button></div>`;
-            return;
-        }
-        const X = colonnes(), n = X.C.filter(c => retOn(Z, c)).length, sans = k.students.length - X.St.length;
-        $("#main").innerHTML = subNav() + `<div class="nte"><div class="nte-t"><h1>Envoyer à N'Teacher</h1></div>${seg3("rpre", [["cycle", "Fin de cycle", "VMA, performance et note"], ["seance", "Fin de séance", "VMA, performance et écart au projet"], ["perso", "Je choisis", "Cocher ligne par ligne"]], Z.pre, "rp-")}
+        const X = colonnes(), n = X.C.filter(c => retOn(Z, c)).length, sans = k.students.length - X.St.length, cr = ntCr(k), nb = k.students.length;
+        $("#main").innerHTML = subNav() + `<div class="nte"><div class="nte-t"><h1>Envoyer à N'Teacher</h1></div>${cr ? `<p class="nte-q">${k.ntx ? "Le fichier de cette classe a déjà été créé. Si vous l'avez ouvert dans N'Teacher, continuez avec les résultats seuls." : "Cette classe n'est pas encore dans N'Teacher. Un seul fichier peut la créer là-bas, avec ses résultats."}</p><div class="nte-b">${k.ntx ? `<button class="btn green" data-action="nte" data-k="rcree">La classe est dans N'Teacher</button>` : `<button class="btn ghost" data-action="nte" data-k="imp">Elle y est déjà : l'importer</button>`}</div>` : ""}${seg3("rpre", [["cycle", "Fin de cycle", "VMA, performance et note"], ["seance", "Fin de séance", "VMA, performance et écart au projet"], ["perso", "Je choisis", "Cocher ligne par ligne"]], Z.pre, "rp-")}
       ${X.Q.length > 1 ? `<div class="nte-b"><label class="nte-att"><span>Course à envoyer</span><select id="nrS" data-nti="rsrc">${X.Q.map(x => `<option value="${esc(x.id)}" ${X.q === x ? "selected" : ""}>${esc(x.lab)}</option>`).join("")}</select></label></div>` : ""}
-      <div class="nte-cs">${X.C.map(c => caseL("ron", c.id, retOn(Z, c), !c.V.length, c.t, esc(c.d), c.V.length ? `${c.V.length} élève${pl(c.V.length)}` : "Aucune donnée")).join("")}</div>
-      <p class="nte-q">Le fichier ne contient aucun nom : seul votre N'Teacher sait à qui appartient chaque résultat. Il vous montre les colonnes avant de les ajouter au carnet.${sans ? ` ${sans} élève${pl(sans)} de cette classe ne vien${sans > 1 ? "nent" : "t"} pas de N'Teacher et ne ser${sans > 1 ? "ont" : "a"} pas envoyé${pl(sans)}.` : ""}</p>
-      <div class="nte-b fin"><p class="nte-q">Dans N'Teacher : la classe, « Envoyer vers Demi-fond », puis « Recevoir les résultats ».</p><span class="nte-sp"></span><button class="btn green" data-action="nte" data-k="rfait" ${n ? "" : "disabled"}>Créer le fichier</button></div></div>`;
+      <div class="nte-cs">${cr ? caseL("rno", "no", true, true, "Noms des élèves", "Toujours envoyés : ils servent à créer la classe", `${nb} élève${pl(nb)}`) + caseL("rcl", "sx", !Z.nsx, !k.students.some(s => s.sexe), "Fille ou garçon", "Pour les groupes et les barèmes", (x => x ? `${x} élève${pl(x)}` : "Aucune donnée")(k.students.filter(s => s.sexe).length)) + caseL("rcl", "eq", !Z.neq, !k.students.some(s => s.equipe), "Équipes", "Deviennent un groupe de la classe", (x => x ? `${x} équipe${pl(x)}` : "Aucune donnée")(classTeams().filter(t => t.key).length)) : ""}${X.C.map(c => caseL("ron", c.id, retOn(Z, c), !c.V.length, c.t, esc(c.d), c.V.length ? `${c.V.length} élève${pl(c.V.length)}` : "Aucune donnée")).join("")}</div>
+${cr ? `<div class="nte-2 l"><section><h2>Protéger le fichier</h2><label class="nte-ch"><span>Mot de passe, 8 caractères au moins</span><input type="password" id="nrP" autocomplete="new-password" value="${esc(Z.mp || "")}"></label><p class="nte-er" id="nrE" role="alert"></p></section><section><h2>Ensuite, dans N'Teacher</h2><p>« Mes classes », puis « Créer depuis Demi-fond ». Vous vérifiez la liste avant d'enregistrer.</p><p>Si la classe y existe déjà, vous pourrez la compléter.</p></section></div><div class="nte-b fin"><span class="nte-sp"></span><button class="btn ${k.ntx ? "ghost" : "green"}" data-action="nte" data-k="rcrea">${k.ntx ? "Refaire le fichier de la classe" : "Créer le fichier de la classe"}</button></div></div>` : `<p class="nte-q">Le fichier ne contient aucun nom : seul votre N'Teacher sait à qui appartient chaque résultat. Il vous montre les colonnes avant de les ajouter au carnet.${sans ? ` ${sans} élève${pl(sans)} de cette classe ne vien${sans > 1 ? "nent" : "t"} pas de N'Teacher et ne ser${sans > 1 ? "ont" : "a"} pas envoyé${pl(sans)}.` : ""}</p>
+      <div class="nte-b fin"><p class="nte-q">Dans N'Teacher : la classe, « Envoyer vers Demi-fond », puis « Recevoir les résultats ».</p><span class="nte-sp"></span><button class="btn green" data-action="nte" data-k="rfait" ${n ? "" : "disabled"}>Créer le fichier</button></div></div>`}`;
+    }
+    /* Classe inconnue de N'Teacher : un fichier protégé la crée là-bas, avec les résultats choisis */
+    function ntCr(k) { return !k.ntx || !!k.ntx.cr; }
+    const hex16 = () => Array.from(crypto.getRandomValues(new Uint8Array(8))).map(x => ("0" + x.toString(16)).slice(-2)).join("");
+    const b64n = u => { let t = ""; u.forEach(x => { t += String.fromCharCode(x); }); return btoa(t); };
+    function fermerNT(o, mp) {
+        const se = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12)), it = 600000;
+        return crypto.subtle.importKey("raw", new TextEncoder().encode(mp), "PBKDF2", false, ["deriveKey"])
+            .then(k => crypto.subtle.deriveKey({ name: "PBKDF2", hash: "SHA-256", salt: se, iterations: it }, k, { name: "AES-GCM", length: 256 }, false, ["encrypt"]))
+            .then(k => crypto.subtle.encrypt({ name: "AES-GCM", iv }, k, new TextEncoder().encode(JSON.stringify(o))))
+            .then(c => JSON.stringify({ f: "nteacher-coffre-1", i: it, s: b64n(se), n: b64n(iv), c: b64n(new Uint8Array(c)) }));
+    }
+    const nomFi = k => (k.name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "") || "classe") + "-" + todayKey() + ".json";
+    function creerCl() {
+        const k = cls(), Z = RET(), er = m => { const e = $("#nrE"); if (e) e.textContent = m; }, mp = ($("#nrP") || {}).value || "";
+        if (!k.students.length) return er("Cette classe est vide.");
+        if (k.students.length > 60) return er("N'Teacher accepte 60 élèves au plus par classe.");
+        if (mp.length < 8) return er("Choisissez un mot de passe d'au moins 8 caractères : ce fichier contient des noms.");
+        if (!(window.crypto && crypto.subtle)) return er("Ouvrez l'application depuis son adresse en ligne pour créer un fichier protégé.");
+        er("");
+        k.students.forEach(s => { if (!/^[a-f0-9]{16}$/.test(s.nt || "")) s.nt = hex16(); });
+        if (!k.ntx) k.ntx = { e: hex16(), le: todayKey(), v: "", cr: 1 };
+        const R = [], el = k.students.map(s => { const o = { ref: s.nt, prenom: s.prenom || "", nom: s.nom || "" }; if (!Z.nsx && s.sexe) o.sexe = s.sexe === "F" ? "F" : "M"; return o; }), T9 = classTeams().filter(t => t.key);
+        colonnes().C.filter(c => retOn(Z, c)).forEach(c => c.V.forEach(v => { const o = { ref: v[0], nom: c.o.nom, type: c.o.type, valeur: v[1] }; if (c.o.max) o.max = c.o.max; R.push(o); }));
+        const f = { format: "nconnect", version: 0, sens: "creer", echange: k.ntx.e, emetteur: "Demi-fond", cree: todayKey(), classe: k.name, eleves: el, resultats: R };
+        if (!Z.neq && T9.length) f.groupes = [{ nom: "Équipes de demi-fond", groupes: T9.map(t => ({ nom: t.label, eleves: k.students.filter(s => teamKey(s.equipe) === t.key).map(s => s.nt) })) }];
+        fermerNT(f, mp).then(t => { Z.mp = ""; persist(); download("Demi-fond-classe-" + nomFi(k), t); reN(); window.scrollTo(0, 0); }, () => er("Le fichier n'a pas pu être créé."));
     }
     function creerRet() {
         const k = cls(), Z = RET(), X = colonnes(), R = [];
@@ -39052,6 +39075,9 @@ catch (e) { }
         rpre: el => { const Z = RET(); if (el.dataset.v === "perso" && Z.pre !== "perso") Z.on = PRR[Z.pre].slice(); Z.pre = el.dataset.v; reN(); },
         ron: el => { const Z = RET(), k = el.dataset.v; if (Z.pre !== "perso") { Z.on = PRR[Z.pre].slice(); Z.pre = "perso"; } Z.on = Z.on.indexOf(k) >= 0 ? Z.on.filter(x => x !== k) : Z.on.concat(k); reN(); },
         rfait: creerRet,
+        rcrea: creerCl,
+        rcree: () => { delete cls().ntx.cr; persist(); reN(); },
+        rcl: el => { const Z = RET(), k = el.dataset.v === "sx" ? "nsx" : "neq"; Z[k] = !Z[k]; reN(); },
         ret: () => { ui._nteGo = true; NE().page = "ret"; NE().fiche = null; try { go("prep", "eleves"); } finally { ui._nteGo = false; } window.scrollTo(0, 0); },
         aller: el => { NE().tab = el.dataset.v; go("prep", "eleves"); }
     };
@@ -45995,6 +46021,8 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         if (isProf() && ui.unlocked && (ui.view === "home" || ui.view === "bilans" || ui.view === "carnetcfg" || ui.view === "prep" && ui.sub === "eleves") && !$("#main .vm-al")) { const h = vmBt(); if (h) $("#main").insertAdjacentHTML("afterbegin", h); }
         return r;
     };
+    /* Mot de passe du fichier N'Teacher : gardé seulement le temps de cocher les cases */
+    document.addEventListener("input", e => { if (e.target.id === "nrP") RET().mp = e.target.value; });
 
     render();
 })();
