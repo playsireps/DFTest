@@ -1773,7 +1773,7 @@ body.hc .rg-ind .it{background:#000;border-color:#fff}body.hc .rg-ind .l,body.hc
 <div id="cdOverlay" class="cd-overlay" hidden></div>
 <div id="soBoard" class="so-board" hidden></div>
 <div id="signature" title="Emilie BIDAULT et Quentin DELISLE">Emilie <b>BIDAULT</b> · Quentin <b>DELISLE</b></div>
-<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.41 · ⓘ</div>
+<div id="app-version" data-action="about" role="button" tabindex="0" title="À propos de l'application">Version 8.15.3-test.42 · ⓘ</div>
 <div id="modalRoot"></div>
 
 <script src="lib/zxing-reader.js"></script>
@@ -30962,7 +30962,7 @@ function askNewPin(next) {
     draw();
 }
 /* À propos : auteurs, version, référentiels */
-const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.41", date: "30 décembre 2026" };
+const APP_INFO = { name: "CA1 Demi-fond – N'EPS numérique", version: "8.15.3-test.42", date: "30 décembre 2026" };
 /* Tutoriel d'installation : proposé à la première ouverture si l'application n'est pas déjà installée */
 const isInstalled = () => { try {
     return !!(navigator.standalone || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches));
@@ -46102,6 +46102,74 @@ const sugManque = (st, eleves) => { const n = sugNoms(st, eleves).filter(x => (s
         if (C.length && b && isProf()) b.parentNode.insertAdjacentHTML("beforebegin", `<div class="dl-l">${C.map(c => dlChamp("c:" + c.id, C.length > 1 ? `Date de la leçon, ${c.name}` : "Date de la leçon", raceDay(k, c.id))).join("")}</div>`);
         return r;
     };
+
+    /* =====================================================================
+       ANCIENS IPAD : Safari y ignore les grilles posées sur un bouton, les éléments se chevauchent.
+       Le contenu du bouton est alors placé dans une boîte intérieure qui reprend la même grille.
+       Ailleurs, rien n'est changé.
+       ===================================================================== */
+    const vxNon = d => {
+        const b = document.createElement("button");
+        b.style.cssText = `position:absolute;visibility:hidden;left:0;top:0;width:200px;padding:0;border:0;display:${d};grid-template-columns:100px 100px;-webkit-justify-content:space-between;justify-content:space-between`;
+        b.innerHTML = "<span>a</span><span>b</span>";
+        document.body.appendChild(b);
+        const x = b.children[0].getBoundingClientRect(), y = b.children[1].getBoundingClientRect(), ok = Math.abs(x.top - y.top) < 2 && y.left - x.left > 90;
+        document.body.removeChild(b);
+        return !ok;
+    };
+    (function () {
+        const force = /[?&]vieux\b/.test(location.search), G = force || vxNon("grid"), F = force || vxNon("flex");
+        if (!G && !F) return;
+        const L = [], parts = t => { const o = []; let n = 0, c = ""; t.split("").forEach(x => { if (x === "(" || x === "[") n++; if (x === ")" || x === "]") n--; if (x === "," && !n) { o.push(c); c = ""; } else c += x; }); o.push(c); return o; };
+        const lire = (S, med) => {
+            for (let i = S.cssRules.length - 1; i >= 0; i--) {
+                const r = S.cssRules[i];
+                if (r.selectorText) {
+                    const d = r.style.display || "", k = /grid/.test(d) ? "g" : /flex/.test(d) ? "f" : "";
+                    if (k) L.push([r.selectorText, k, med]);
+                    /* « bouton > élément » doit aussi viser l'élément dans la boîte intérieure */
+                    if (r.selectorText.indexOf(">") > 0) {
+                        const V = [];
+                        parts(r.selectorText).forEach(q => { const z = q.split(">"); for (let j = 1; j < z.length; j++) V.push(z.slice(0, j).join(">") + ">gb-x>" + z.slice(j).join(">")); });
+                        try { S.insertRule(V.join(",") + "{" + r.style.cssText + "}", i + 1); } catch (e) { }
+                    }
+                }
+                else if (r.cssRules && r.media) lire(r, med.concat(r.media.mediaText));
+            }
+        };
+        [].slice.call(document.styleSheets).forEach(s => { try { lire(s, []); } catch (e) { } });
+        const st = document.createElement("style"), h = "-webkit-align-items:inherit;align-items:inherit;-webkit-justify-content:inherit;justify-content:inherit;-webkit-align-content:inherit;align-content:inherit;";
+        st.textContent = `gb-x{width:100%;min-width:0;box-sizing:border-box;${h}}gb-x.g{display:grid;grid-template-columns:inherit;grid-template-rows:inherit;grid-template-areas:inherit;grid-auto-flow:inherit;grid-auto-rows:inherit;grid-auto-columns:inherit;grid-column-gap:inherit;grid-row-gap:inherit;column-gap:inherit;row-gap:inherit;justify-items:inherit}gb-x.f{display:-webkit-flex;display:flex;-webkit-flex-direction:inherit;flex-direction:inherit;-webkit-flex-wrap:inherit;flex-wrap:inherit;column-gap:inherit;row-gap:inherit}${force ? "button.vx-t{display:block!important}" : ""}`;
+        document.head.appendChild(st);
+        const genre = b => {
+            const d = getComputedStyle(b).display;
+            if (d === "none") return "";
+            if (/grid/.test(d)) return "g";
+            if (/flex/.test(d)) return "f";
+            let k = "";
+            L.forEach(x => { if (k !== "g" && x[2].every(m => window.matchMedia(m).matches)) try { if (b.matches(x[0])) k = x[1]; } catch (e) { } });
+            return k;
+        };
+        const sansBoite = /[?&]vieux=brut/.test(location.search);
+        const faire = b => {
+            const n = b.childNodes, p = n[0];
+            if (!n.length || n.length === 1 && (p.nodeType === 3 || p.nodeName === "GB-X")) return;
+            const k = genre(b);
+            if (!k || (k === "g" ? !G : !F)) return;
+            if (force) b.classList.add("vx-t");
+            if (sansBoite) return;
+            const g = document.createElement("gb-x");
+            g.className = k;
+            [].slice.call(n).forEach(x => { if (x.nodeName === "GB-X") while (x.firstChild) g.appendChild(x.firstChild); else g.appendChild(x); });
+            b.appendChild(g);
+        };
+        const tout = z => { if (z.nodeType !== 1) return; if (z.nodeName === "BUTTON") faire(z); [].forEach.call(z.querySelectorAll("button"), faire); };
+        /* La page principale est traitée tout de suite, avant que les écrans ne mesurent leur hauteur */
+        const m = $("#main"), D = Object.getOwnPropertyDescriptor(Element.prototype, "innerHTML");
+        if (m && D && D.set) try { Object.defineProperty(m, "innerHTML", { configurable: true, get() { return D.get.call(m); }, set(v) { D.set.call(m, v); tout(m); } }); } catch (e) { }
+        new MutationObserver(M => M.forEach(x => { const b = x.target.closest && x.target.closest("button"); if (b && b.isConnected !== false) faire(b); [].forEach.call(x.addedNodes, tout); })).observe(document.body, { childList: true, subtree: true });
+        tout(document.body);
+    })();
 
     render();
 })();
